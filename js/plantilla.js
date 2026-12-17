@@ -2,37 +2,57 @@
 
 const previews = {
     instituto: {
-        title: { es: "Plantilla Instituto", en: "Institute Template", de: "Institut-Vorlage", it: "Template Istituto", fr: "Modèle Institut", hi: "संस्थान टेम्पलेट" },
+        title: { es: "Plantilla Instituto", en: "Institute Template", de: "Institut-Vorlage", it: "Template Istituto", fr: "Modèle Institut" },
         accent: "#5da5ff",
         src: "demos/instituto_arkas_plantilla/index.html"
     },
     restaurante: {
-        title: { es: "Plantilla Restaurante", en: "Restaurant Template", de: "Restaurant-Vorlage", it: "Template Ristorante", fr: "Modèle Restaurant", hi: "रेस्तरां टेम्पलेट" },
+        title: { es: "Plantilla Restaurante", en: "Restaurant Template", de: "Restaurant-Vorlage", it: "Template Ristorante", fr: "Modèle Restaurant" },
         accent: "#e6a85c",
         src: "demos/restaurante_arkas_plantilla/index.html"
     },
     merchandising: {
-        title: { es: "Plantilla Merchandising", en: "Merchandising Template", de: "Merchandising-Vorlage", it: "Template Merchandising", fr: "Modèle Produits dérivés", hi: "मर्चेंडाइज़ टेम्पलेट" },
+        title: { es: "Plantilla Merchandising", en: "Merchandising Template", de: "Merchandising-Vorlage", it: "Template Merchandising", fr: "Modèle Produits dérivés" },
         accent: "#d6ae54",
         src: "demos/merchandising_arkas_plantilla/index.html"
     },
     landing: {
-        title: { es: "Plantilla Landing Page", en: "Landing Page Template", de: "Landingpage-Vorlage", it: "Template Landing Page", fr: "Modèle Page d’atterrissage", hi: "लैंडिंग पेज टेम्पलेट" },
+        title: { es: "Plantilla Landing Page", en: "Landing Page Template", de: "Landingpage-Vorlage", it: "Template Landing Page", fr: "Modèle Page d’atterrissage" },
         accent: "#9b7bff",
         src: "demos/landing_page_arkas_plantilla/index.html"
     },
     gimnasio: {
-        title: { es: "Plantilla Gimnasio Templo Coba", en: "Templo Coba Gym Template", de: "Fitnessstudio-Vorlage Templo Coba", it: "Template Palestra Templo Coba", fr: "Modèle Salle de sport Templo Coba", hi: "Templo Coba जिम टेम्पलेट" },
+        title: { es: "Plantilla Gimnasio Templo Coba", en: "Templo Coba Gym Template", de: "Fitnessstudio-Vorlage Templo Coba", it: "Template Palestra Templo Coba", fr: "Modèle Salle de sport Templo Coba" },
         accent: "#ff704d",
         src: "demos/TemploCoba/index.html"
     },
     "fondos-animados": {
-        title: { es: "Fondos Animados Interactivos", en: "Interactive Animated Backgrounds", de: "Interaktive animierte Hintergründe", it: "Sfondi animati interattivi", fr: "Arrière-plans animés interactifs", hi: "इंटरैक्टिव एनिमेटेड बैकग्राउंड" },
+        title: { es: "Fondos Animados Interactivos", en: "Interactive Animated Backgrounds", de: "Interaktive animierte Hintergründe", it: "Sfondi animati interattivi", fr: "Arrière-plans animés interactifs" },
         accent: "#21d6c2",
         src: "demos/animated_backgrounds/index.html"
     },
+    concesionario: {
+        title: { es: "Plantilla Concesionario", en: "Dealership Template", de: "Autohaus-Vorlage", it: "Modello Concessionario", fr: "Modèle Concessionnaire" },
+        accent: "#df3b3b",
+        src: "demos/concesionario_arkas/index.html"
+    },
+    "cursos-online": {
+        title: { es: "Plantilla Cursos online", en: "Online Courses Template", de: "Online-Kursvorlage", it: "Modello Corsi online", fr: "Modèle de cours en ligne" },
+        accent: "#3d82db",
+        src: "demos/cursos_online_arkas/index.html"
+    },
+    "eventos-conciertos": {
+        title: { es: "Eventos y conciertos", en: "Events & Concerts", de: "Events & Konzerte", it: "Eventi e concerti", fr: "Événements et concerts" },
+        accent: "#f04b91",
+        src: "demos/eventos_conciertos/index.html"
+    },
+    "mini-juegos": {
+        title: { es: "Arkas Arcade", en: "Arkas Arcade", de: "Arkas Arcade", it: "Arkas Arcade", fr: "Arkas Arcade" },
+        accent: "#7565f4",
+        src: "demos/mini_games/index.html"
+    },
     cv: {
-        title: { es: "Currículum de Marco Antonio", en: "Marco Antonio's Resume", de: "Lebenslauf von Marco Antonio", it: "CV di Marco Antonio", fr: "CV de Marco Antonio", hi: "Marco Antonio का रिज़्यूमे" },
+        title: { es: "Currículum de Marco Antonio", en: "Marco Antonio's Resume", de: "Lebenslauf von Marco Antonio", it: "CV di Marco Antonio", fr: "CV de Marco Antonio" },
         accent: "#36c98b",
         src: "demos/curriculum_oculto/curriculum_oculto.html"
     }
@@ -43,13 +63,12 @@ previews.gimnasio.title = {
     en: "Gym Template",
     de: "Fitnessstudio-Vorlage",
     it: "Template Palestra",
-    fr: "Modèle Salle de sport",
-    hi: "जिम टेम्पलेट"
+    fr: "Modèle Salle de sport"
 };
 
 document.addEventListener("DOMContentLoaded", () => {
     const params = new URLSearchParams(window.location.search);
-    const keys = Object.keys(previews);
+    const keys = window.arkasTemplateOrder;
     let currentKey = params.get("demo");
     const viewerMain = document.getElementById("viewer-main");
     const frame = document.getElementById("template-frame");
@@ -89,8 +108,7 @@ document.addEventListener("DOMContentLoaded", () => {
         en: { close: "Fullscreen mode could not be closed.", open: "Fullscreen mode could not be opened. Check your browser permissions." },
         de: { close: "Der Vollbildmodus konnte nicht geschlossen werden.", open: "Der Vollbildmodus konnte nicht geöffnet werden. Prüfe die Browserberechtigungen." },
         it: { close: "Non è stato possibile chiudere la modalità a schermo intero.", open: "Non è stato possibile attivare lo schermo intero. Controlla le autorizzazioni del browser." },
-        fr: { close: "Impossible de quitter le mode plein écran.", open: "Impossible d’activer le plein écran. Vérifiez les autorisations du navigateur." },
-        hi: { close: "पूर्ण स्क्रीन मोड बंद नहीं हो सका।", open: "पूर्ण स्क्रीन मोड शुरू नहीं हो सका। ब्राउज़र की अनुमतियां जांचें।" }
+        fr: { close: "Impossible de quitter le mode plein écran.", open: "Impossible d’activer le plein écran. Vérifiez les autorisations du navigateur." }
     };
 
     function updatePreviewDetails(key, updateUrl = true) {
@@ -100,7 +118,11 @@ document.addEventListener("DOMContentLoaded", () => {
         const index = keys.indexOf(key);
         heading.textContent = preview.title[language] || preview.title.es;
         frame.title = preview.title[language] || preview.title.es;
-        position.textContent = `${index + 1} / ${keys.length}`;
+        const isCatalogPreview = index >= 0;
+        position.hidden = !isCatalogPreview;
+        previousButton.hidden = !isCatalogPreview;
+        nextButton.hidden = !isCatalogPreview;
+        if (isCatalogPreview) position.textContent = `${index + 1} / ${keys.length}`;
         document.title = `${preview.title[language] || preview.title.es} | ARKAS TEMPLATES`;
         if (updateUrl) {
             params.set("demo", key);
@@ -138,7 +160,7 @@ document.addEventListener("DOMContentLoaded", () => {
     function movePreview(direction) {
         if (isSwitching) return;
         const index = keys.indexOf(currentKey);
-        const nextIndex = (index + direction + keys.length) % keys.length;
+        const nextIndex = (index < 0 ? (direction > 0 ? 0 : keys.length - 1) : index + direction + keys.length) % keys.length;
         const nextKey = keys[nextIndex];
         const nextPreview = previews[nextKey];
 
@@ -147,8 +169,9 @@ document.addEventListener("DOMContentLoaded", () => {
             return;
         }
 
+        const animations = window.TemplateAnimations;
         const transition = window.arkasDemoTransition;
-        if (!transition?.cover || !transition?.reveal) {
+        if (!animations?.play && (!transition?.cover || !transition?.reveal)) {
             showPreview(nextKey);
             return;
         }
@@ -158,7 +181,6 @@ document.addEventListener("DOMContentLoaded", () => {
         const controls = [previousButton, nextButton].filter(Boolean);
         controls.forEach((button) => { button.disabled = true; });
         frameWrap.setAttribute("aria-busy", "true");
-        const transitionStartedAt = Date.now();
 
         const finishSwitch = () => {
             if (token !== switchToken) return;
@@ -167,6 +189,35 @@ document.addEventListener("DOMContentLoaded", () => {
             isSwitching = false;
         };
 
+        if (animations?.play) {
+            animations.play(nextKey, {
+                onReveal: () => {
+                    if (token !== switchToken) return;
+                    updatePreviewDetails(nextKey);
+                    return new Promise((resolve) => {
+                        let settled = false;
+                        let fallbackTimer = 0;
+                        const finishLoading = () => {
+                            if (settled) return;
+                            settled = true;
+                            window.clearTimeout(fallbackTimer);
+                            frame.removeEventListener("load", finishLoading);
+                            resolve();
+                        };
+                        frame.addEventListener("load", finishLoading, { once: true });
+                        fallbackTimer = window.setTimeout(finishLoading, 10000);
+                        frame.src = nextPreview.src;
+                    });
+                }
+            }).then(finishSwitch).catch(() => {
+                if (token !== switchToken) return;
+                showPreview(nextKey);
+                finishSwitch();
+            });
+            return;
+        }
+
+        const transitionStartedAt = Date.now();
         const sourceBounds = frameWrap.getBoundingClientRect();
         transition.cover(nextKey, sourceBounds).then((curtain) => {
             if (token !== switchToken) return;

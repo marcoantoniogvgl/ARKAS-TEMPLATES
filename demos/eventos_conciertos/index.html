@@ -1,0 +1,624 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0d0c10">
+  <meta name="color-scheme" content="dark">
+  <title>ARKAS Live · Conciertos y música en directo | Temporada 2027</title>
+  <meta name="description" content="ARKAS Live es una promotora de música en directo. Consulta la agenda de conciertos de la temporada 2027 en Madrid, Barcelona, Valencia, Sevilla y Bilbao y solicita tus entradas.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ARKAS Live">
+  <meta property="og:title" content="ARKAS Live · Conciertos y música en directo">
+  <meta property="og:description" content="Agenda de conciertos de la temporada 2027. Solicita tus entradas.">
+  <meta property="og:locale" content="es_ES">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230d0c10'/%3E%3Cpath d='M32 14v36M16.4 23l31.2 18M16.4 41l31.2-18' stroke='%23e8467f' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+
+<!--
+  Configuración rápida:
+  - data-contact-email: dirección que recibe solicitudes de entradas y consultas.
+  - data-newsletter-endpoint: URL de tu servicio de newsletter (Mailchimp, Brevo, etc.).
+    Si se deja vacío, la suscripción se envía como email.
+-->
+<body data-contact-email="marcoagvgl@gmail.com" data-newsletter-endpoint="">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- Aviso superior -->
+  <div class="notice" id="notice" role="region" aria-label="Aviso">
+    <p><strong>Temporada 2027.</strong> Ya están publicadas las primeras fechas. <a href="#agenda">Consultar agenda</a></p>
+    <button class="notice-close" type="button" aria-label="Cerrar aviso">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+
+  <!-- Cabecera -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="ARKAS Live, ir al inicio">
+        <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9"/></svg>
+        <span class="brand-name">ARKAS <span>Live</span></span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+        <a href="#agenda" data-nav>Agenda</a>
+        <a href="#nosotros" data-nav>Nosotros</a>
+        <a href="#informacion" data-nav>Información</a>
+        <a href="#contacto" data-nav>Contacto</a>
+        <a class="btn btn-primary btn-sm nav-cta" href="#agenda">Comprar entradas</a>
+      </nav>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- Evento destacado -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="kicker reveal"><span class="live-dot" aria-hidden="true"></span> <span data-hero-kicker>Próximo concierto</span></p>
+          <h1 id="hero-title" class="hero-title reveal" data-hero-title>Frecuencia Cero</h1>
+          <p class="hero-sub reveal" data-hero-sub>Electrónica en directo · Gira de presentación 2027</p>
+
+          <dl class="hero-facts reveal">
+            <div>
+              <dt>Fecha</dt>
+              <dd data-hero-date>Sábado, 16 de enero de 2027</dd>
+            </div>
+            <div>
+              <dt>Horario</dt>
+              <dd data-hero-time>Apertura de puertas 20:00 · Inicio 21:00</dd>
+            </div>
+            <div>
+              <dt>Recinto</dt>
+              <dd data-hero-venue>Sala Prisma, Madrid</dd>
+            </div>
+            <div>
+              <dt>Precio</dt>
+              <dd data-hero-price>Desde 28,00 €</dd>
+            </div>
+          </dl>
+
+          <div class="hero-actions reveal">
+            <a class="btn btn-primary" href="mailto:marcoagvgl@gmail.com?subject=Entradas%20-%20Frecuencia%20Cero" data-ticket="frecuencia-cero" data-hero-cta>
+              Solicitar entradas
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="#agenda">Ver agenda completa</a>
+          </div>
+
+          <div class="countdown reveal" data-countdown aria-label="Tiempo restante hasta el próximo concierto">
+            <div><span data-unit="d">--</span><small>Días</small></div>
+            <div><span data-unit="h">--</span><small>Horas</small></div>
+            <div><span data-unit="m">--</span><small>Minutos</small></div>
+            <div><span data-unit="s">--</span><small>Segundos</small></div>
+          </div>
+        </div>
+
+        <figure class="hero-media reveal">
+          <!--
+            Sustituye este cartel por la fotografía o el cartel oficial del artista:
+            <img src="img/frecuencia-cero.jpg" alt="Frecuencia Cero en directo" width="960" height="1200">
+          -->
+          <div class="poster poster--frecuencia poster--lg" data-hero-poster>
+            <span class="poster-tag" data-hero-genre>Electrónica</span>
+            <span class="poster-title" data-hero-poster-title>Frecuencia<br>Cero</span>
+            <span class="poster-foot" data-hero-poster-foot>16.01.2027 · Sala Prisma · Madrid</span>
+          </div>
+          <figcaption class="hero-caption">
+            <span data-hero-status class="status status--available">Entradas disponibles</span>
+            <span data-hero-age>Edad mínima: 18 años</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Datos de servicio -->
+    <section class="service-strip" aria-label="Información general">
+      <div class="container service-grid">
+        <div class="service-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9a2 2 0 0 0 0 6v3a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1v-3a2 2 0 0 1 0-6V6a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1z"/><path d="M14 5v14" stroke-dasharray="2 2"/></svg>
+          <div><strong>Venta oficial</strong><span>Entradas gestionadas directamente por la organización.</span></div>
+        </div>
+        <div class="service-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <div><strong>Respuesta en 48 h</strong><span>Atendemos las solicitudes en días laborables.</span></div>
+        </div>
+        <div class="service-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2"/><path d="M5 9h14M12 9v6m0 0-3 6m3-6 3 6"/></svg>
+          <div><strong>Accesibilidad</strong><span>Reserva de espacios adaptados bajo petición.</span></div>
+        </div>
+        <div class="service-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <div><strong>5 ciudades</strong><span>Madrid, Barcelona, Valencia, Sevilla y Bilbao.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Agenda -->
+    <section class="agenda section" id="agenda" aria-labelledby="agenda-title">
+      <div class="container">
+        <div class="section-head">
+          <div class="reveal">
+            <p class="kicker">Agenda</p>
+            <h2 id="agenda-title">Próximos conciertos</h2>
+          </div>
+          <p class="section-lead reveal">Fechas confirmadas para la temporada 2027. Los horarios y precios pueden variar; la información de cada ficha es la vigente.</p>
+        </div>
+
+        <form class="filters reveal" role="search" aria-label="Filtrar conciertos" data-filters>
+          <div class="filter-field filter-search">
+            <label for="f-search">Buscar</label>
+            <div class="input-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              <input id="f-search" name="q" type="search" placeholder="Artista o recinto" autocomplete="off">
+            </div>
+          </div>
+          <div class="filter-field">
+            <label for="f-city">Ciudad</label>
+            <select id="f-city" name="city">
+              <option value="">Todas las ciudades</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label for="f-genre">Estilo</label>
+            <select id="f-genre" name="genre">
+              <option value="">Todos los estilos</option>
+            </select>
+          </div>
+          <div class="filter-field filter-check">
+            <label class="check">
+              <input type="checkbox" name="available">
+              <span>Solo con entradas disponibles</span>
+            </label>
+          </div>
+        </form>
+
+        <p class="results-count" aria-live="polite" data-results></p>
+
+        <div class="event-list" data-event-list>
+          <!--
+            Cada concierto define sus datos en atributos data-*:
+            data-start / data-doors / data-end  → fecha y hora ISO con zona horaria
+            data-price                          → precio mínimo en euros
+            data-status                         → available | low | soldout
+          -->
+
+          <article class="event-row reveal" data-event
+                   data-id="frecuencia-cero" data-title="Frecuencia Cero" data-subtitle="Electrónica en directo · Gira de presentación 2027"
+                   data-genre="electronica" data-genre-label="Electrónica" data-poster="frecuencia"
+                   data-venue="Sala Prisma" data-city="Madrid" data-age="18"
+                   data-doors="2027-01-16T20:00:00+01:00" data-start="2027-01-16T21:00:00+01:00" data-end="2027-01-17T00:30:00+01:00"
+                   data-price="28" data-status="available">
+            <div class="row-date"><span class="row-day">16</span><span class="row-month">Ene</span><span class="row-weekday">Sáb</span></div>
+            <div class="row-thumb poster poster--frecuencia" aria-hidden="true"></div>
+            <div class="row-main">
+              <p class="row-genre">Electrónica <span>·</span> +18</p>
+              <h3 class="row-title">Frecuencia Cero</h3>
+              <p class="row-meta">Sala Prisma, Madrid <span>·</span> Puertas 20:00 <span>·</span> Inicio 21:00</p>
+            </div>
+            <div class="row-price"><small>Desde</small><strong>28,00 €</strong></div>
+            <div class="row-status"><span class="status status--available">Disponible</span></div>
+            <div class="row-actions">
+              <a class="btn btn-primary btn-sm" href="mailto:marcoagvgl@gmail.com?subject=Entradas%20-%20Frecuencia%20Cero" data-ticket="frecuencia-cero">Entradas</a>
+              <button class="icon-btn" type="button" data-ics aria-label="Añadir Frecuencia Cero al calendario"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></button>
+              <button class="icon-btn" type="button" data-share aria-label="Compartir Frecuencia Cero"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.2 10.8 7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button>
+            </div>
+          </article>
+
+          <article class="event-row reveal" data-event
+                   data-id="marea-baja" data-title="Marea Baja" data-subtitle="Presentación del álbum «Litoral»"
+                   data-genre="indie" data-genre-label="Indie / Pop" data-poster="marea"
+                   data-venue="Sala Órbita" data-city="Bilbao" data-age="16"
+                   data-doors="2027-01-30T20:30:00+01:00" data-start="2027-01-30T21:30:00+01:00" data-end="2027-01-30T23:30:00+01:00"
+                   data-price="22" data-status="low">
+            <div class="row-date"><span class="row-day">30</span><span class="row-month">Ene</span><span class="row-weekday">Sáb</span></div>
+            <div class="row-thumb poster poster--marea" aria-hidden="true"></div>
+            <div class="row-main">
+              <p class="row-genre">Indie / Pop <span>·</span> +16</p>
+              <h3 class="row-title">Marea Baja</h3>
+              <p class="row-meta">Sala Órbita, Bilbao <span>·</span> Puertas 20:30 <span>·</span> Inicio 21:30</p>
+            </div>
+            <div class="row-price"><small>Desde</small><strong>22,00 €</strong></div>
+            <div class="row-status"><span class="status status--low">Últimas entradas</span></div>
+            <div class="row-actions">
+              <a class="btn btn-primary btn-sm" href="mailto:marcoagvgl@gmail.com?subject=Entradas%20-%20Marea%20Baja" data-ticket="marea-baja">Entradas</a>
+              <button class="icon-btn" type="button" data-ics aria-label="Añadir Marea Baja al calendario"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></button>
+              <button class="icon-btn" type="button" data-share aria-label="Compartir Marea Baja"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.2 10.8 7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button>
+            </div>
+          </article>
+
+          <article class="event-row reveal" data-event
+                   data-id="vertigo" data-title="Vértigo" data-subtitle="Gira «Ruido blanco»"
+                   data-genre="rock" data-genre-label="Rock" data-poster="vertigo"
+                   data-venue="Sala Prisma" data-city="Madrid" data-age="16"
+                   data-doors="2027-02-13T20:00:00+01:00" data-start="2027-02-13T21:00:00+01:00" data-end="2027-02-13T23:15:00+01:00"
+                   data-price="25" data-status="available">
+            <div class="row-date"><span class="row-day">13</span><span class="row-month">Feb</span><span class="row-weekday">Sáb</span></div>
+            <div class="row-thumb poster poster--vertigo" aria-hidden="true"></div>
+            <div class="row-main">
+              <p class="row-genre">Rock <span>·</span> +16</p>
+              <h3 class="row-title">Vértigo</h3>
+              <p class="row-meta">Sala Prisma, Madrid <span>·</span> Puertas 20:00 <span>·</span> Inicio 21:00</p>
+            </div>
+            <div class="row-price"><small>Desde</small><strong>25,00 €</strong></div>
+            <div class="row-status"><span class="status status--available">Disponible</span></div>
+            <div class="row-actions">
+              <a class="btn btn-primary btn-sm" href="mailto:marcoagvgl@gmail.com?subject=Entradas%20-%20Vertigo" data-ticket="vertigo">Entradas</a>
+              <button class="icon-btn" type="button" data-ics aria-label="Añadir Vértigo al calendario"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></button>
+              <button class="icon-btn" type="button" data-share aria-label="Compartir Vértigo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.2 10.8 7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button>
+            </div>
+          </article>
+
+          <article class="event-row reveal" data-event
+                   data-id="luna-electrica" data-title="Luna Eléctrica" data-subtitle="Indie pop · Gira de primavera"
+                   data-genre="indie" data-genre-label="Indie / Pop" data-poster="luna"
+                   data-venue="La Mutant" data-city="Valencia" data-age="16"
+                   data-doors="2027-03-06T20:00:00+01:00" data-start="2027-03-06T21:00:00+01:00" data-end="2027-03-06T23:00:00+01:00"
+                   data-price="24" data-status="available">
+            <div class="row-date"><span class="row-day">06</span><span class="row-month">Mar</span><span class="row-weekday">Sáb</span></div>
+            <div class="row-thumb poster poster--luna" aria-hidden="true"></div>
+            <div class="row-main">
+              <p class="row-genre">Indie / Pop <span>·</span> +16</p>
+              <h3 class="row-title">Luna Eléctrica</h3>
+              <p class="row-meta">La Mutant, Valencia <span>·</span> Puertas 20:00 <span>·</span> Inicio 21:00</p>
+            </div>
+            <div class="row-price"><small>Desde</small><strong>24,00 €</strong></div>
+            <div class="row-status"><span class="status status--available">Disponible</span></div>
+            <div class="row-actions">
+              <a class="btn btn-primary btn-sm" href="mailto:marcoagvgl@gmail.com?subject=Entradas%20-%20Luna%20Electrica" data-ticket="luna-electrica">Entradas</a>
+              <button class="icon-btn" type="button" data-ics aria-label="Añadir Luna Eléctrica al calendario"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></button>
+              <button class="icon-btn" type="button" data-share aria-label="Compartir Luna Eléctrica"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.2 10.8 7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button>
+            </div>
+          </article>
+
+          <article class="event-row reveal" data-event
+                   data-id="cuarteto-norte" data-title="Cuarteto Norte" data-subtitle="Jazz contemporáneo · Ciclo Noches de Teatro"
+                   data-genre="jazz" data-genre-label="Jazz" data-poster="cuarteto"
+                   data-venue="Teatro Lumen" data-city="Sevilla" data-age="0"
+                   data-doors="2027-03-20T20:00:00+01:00" data-start="2027-03-20T20:30:00+01:00" data-end="2027-03-20T22:15:00+01:00"
+                   data-price="30" data-status="available">
+            <div class="row-date"><span class="row-day">20</span><span class="row-month">Mar</span><span class="row-weekday">Sáb</span></div>
+            <div class="row-thumb poster poster--cuarteto" aria-hidden="true"></div>
+            <div class="row-main">
+              <p class="row-genre">Jazz <span>·</span> Todos los públicos</p>
+              <h3 class="row-title">Cuarteto Norte</h3>
+              <p class="row-meta">Teatro Lumen, Sevilla <span>·</span> Puertas 20:00 <span>·</span> Inicio 20:30</p>
+            </div>
+            <div class="row-price"><small>Desde</small><strong>30,00 €</strong></div>
+            <div class="row-status"><span class="status status--available">Disponible</span></div>
+            <div class="row-actions">
+              <a class="btn btn-primary btn-sm" href="mailto:marcoagvgl@gmail.com?subject=Entradas%20-%20Cuarteto%20Norte" data-ticket="cuarteto-norte">Entradas</a>
+              <button class="icon-btn" type="button" data-ics aria-label="Añadir Cuarteto Norte al calendario"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></button>
+              <button class="icon-btn" type="button" data-share aria-label="Compartir Cuarteto Norte"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.2 10.8 7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button>
+            </div>
+          </article>
+
+          <article class="event-row reveal" data-event
+                   data-id="ritual-de-verano" data-title="Ritual de Verano" data-subtitle="Festival al aire libre · Cartel por anunciar"
+                   data-genre="festival" data-genre-label="Festival" data-poster="ritual"
+                   data-venue="Parc del Fòrum" data-city="Barcelona" data-age="18"
+                   data-doors="2027-04-17T17:00:00+02:00" data-start="2027-04-17T18:00:00+02:00" data-end="2027-04-18T02:00:00+02:00"
+                   data-price="55" data-status="available">
+            <div class="row-date"><span class="row-day">17</span><span class="row-month">Abr</span><span class="row-weekday">Sáb</span></div>
+            <div class="row-thumb poster poster--ritual" aria-hidden="true"></div>
+            <div class="row-main">
+              <p class="row-genre">Festival <span>·</span> +18</p>
+              <h3 class="row-title">Ritual de Verano</h3>
+              <p class="row-meta">Parc del Fòrum, Barcelona <span>·</span> Puertas 17:00 <span>·</span> Inicio 18:00</p>
+            </div>
+            <div class="row-price"><small>Desde</small><strong>55,00 €</strong></div>
+            <div class="row-status"><span class="status status--available">Disponible</span></div>
+            <div class="row-actions">
+              <a class="btn btn-primary btn-sm" href="mailto:marcoagvgl@gmail.com?subject=Entradas%20-%20Ritual%20de%20Verano" data-ticket="ritual-de-verano">Entradas</a>
+              <button class="icon-btn" type="button" data-ics aria-label="Añadir Ritual de Verano al calendario"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></button>
+              <button class="icon-btn" type="button" data-share aria-label="Compartir Ritual de Verano"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.2 10.8 7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button>
+            </div>
+          </article>
+
+          <article class="event-row reveal" data-event
+                   data-id="ana-velasco" data-title="Ana Velasco" data-subtitle="Gira «Cartas al mar»"
+                   data-genre="pop" data-genre-label="Pop" data-poster="velasco"
+                   data-venue="Sala Prisma" data-city="Madrid" data-age="0"
+                   data-doors="2027-05-08T20:00:00+02:00" data-start="2027-05-08T21:00:00+02:00" data-end="2027-05-08T23:00:00+02:00"
+                   data-price="32" data-status="soldout">
+            <div class="row-date"><span class="row-day">08</span><span class="row-month">May</span><span class="row-weekday">Sáb</span></div>
+            <div class="row-thumb poster poster--velasco" aria-hidden="true"></div>
+            <div class="row-main">
+              <p class="row-genre">Pop <span>·</span> Todos los públicos</p>
+              <h3 class="row-title">Ana Velasco</h3>
+              <p class="row-meta">Sala Prisma, Madrid <span>·</span> Puertas 20:00 <span>·</span> Inicio 21:00</p>
+            </div>
+            <div class="row-price"><small>Desde</small><strong>32,00 €</strong></div>
+            <div class="row-status"><span class="status status--soldout">Agotado</span></div>
+            <div class="row-actions">
+              <a class="btn btn-ghost btn-sm" href="mailto:marcoagvgl@gmail.com?subject=Lista%20de%20espera%20-%20Ana%20Velasco" data-ticket="ana-velasco">Lista de espera</a>
+              <button class="icon-btn" type="button" data-ics aria-label="Añadir Ana Velasco al calendario"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></button>
+              <button class="icon-btn" type="button" data-share aria-label="Compartir Ana Velasco"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.2 10.8 7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button>
+            </div>
+          </article>
+        </div>
+
+        <div class="empty-state" data-empty hidden>
+          <p><strong>No hay conciertos que coincidan con tu búsqueda.</strong></p>
+          <p>Prueba con otros filtros o suscríbete a la newsletter para conocer las nuevas fechas.</p>
+          <button class="btn btn-ghost btn-sm" type="button" data-reset-filters>Restablecer filtros</button>
+        </div>
+
+        <p class="fine-print">Precios por persona, IVA incluido. Pueden aplicarse gastos de gestión. La organización se reserva el derecho de modificar el horario por causas de producción; cualquier cambio se comunicará por email a los asistentes.</p>
+      </div>
+    </section>
+
+    <!-- Nosotros -->
+    <section class="about section section--alt" id="nosotros" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-intro">
+          <p class="kicker reveal">Nosotros</p>
+          <h2 id="about-title" class="reveal">Programación y producción de música en directo.</h2>
+          <p class="reveal">ARKAS Live organiza conciertos en salas, teatros y espacios al aire libre. Trabajamos con artistas emergentes y consolidados para ofrecer una programación cuidada y una experiencia de calidad para el público.</p>
+          <p class="reveal">Nos ocupamos de cada fase del evento: contratación, producción técnica, venta de entradas y atención a los asistentes.</p>
+        </div>
+        <ul class="pillars">
+          <li class="reveal">
+            <span class="pillar-num">01</span>
+            <h3>Programación</h3>
+            <p>Selección de artistas y fechas con criterio artístico y una oferta variada de estilos.</p>
+          </li>
+          <li class="reveal">
+            <span class="pillar-num">02</span>
+            <h3>Producción</h3>
+            <p>Sonido, iluminación y logística coordinados con cada recinto y cada equipo técnico.</p>
+          </li>
+          <li class="reveal">
+            <span class="pillar-num">03</span>
+            <h3>Atención al público</h3>
+            <p>Información clara antes del evento y un canal directo para cualquier consulta.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Información práctica -->
+    <section class="info section" id="informacion" aria-labelledby="info-title">
+      <div class="container info-grid">
+        <div>
+          <p class="kicker reveal">Información práctica</p>
+          <h2 id="info-title" class="reveal">Preguntas frecuentes</h2>
+          <p class="section-lead reveal">Si no encuentras la respuesta que buscas, escríbenos y te atenderemos lo antes posible.</p>
+          <a class="btn btn-ghost reveal" href="#contacto">Contactar</a>
+        </div>
+        <div class="faq">
+          <details class="reveal">
+            <summary>¿Cómo puedo comprar entradas?</summary>
+            <p>Pulsa «Entradas» en el concierto que te interese y completa el formulario. Te responderemos por email con la confirmación, el importe final y las instrucciones de pago.</p>
+          </details>
+          <details class="reveal">
+            <summary>¿Cómo recibo mis entradas?</summary>
+            <p>Las entradas se envían en formato digital al email facilitado en la solicitud. Puedes mostrarlas desde el móvil en el acceso; no es necesario imprimirlas.</p>
+          </details>
+          <details class="reveal">
+            <summary>¿Hay edad mínima de acceso?</summary>
+            <p>Depende de cada concierto y se indica en su ficha. En los eventos para mayores de 16 o 18 años se podrá solicitar un documento de identidad en el acceso.</p>
+          </details>
+          <details class="reveal">
+            <summary>¿Puedo cambiar o devolver mi entrada?</summary>
+            <p>Solo se realizan devoluciones en caso de cancelación o cambio de fecha del concierto. Si no puedes asistir, consúltanos la posibilidad de cambiar el titular de la entrada.</p>
+          </details>
+          <details class="reveal">
+            <summary>¿Los recintos son accesibles?</summary>
+            <p>Disponemos de espacios reservados para personas con movilidad reducida y sus acompañantes. Indícalo en el campo de observaciones al solicitar tus entradas.</p>
+          </details>
+          <details class="reveal">
+            <summary>¿Qué ocurre si se cancela un concierto?</summary>
+            <p>Te informaremos por email y procederemos al reembolso íntegro del importe de la entrada o, si el concierto se aplaza, podrás conservarla para la nueva fecha.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter y contacto -->
+    <section class="contact section section--alt" id="contacto" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="kicker reveal">Contacto</p>
+          <h2 id="contact-title" class="reveal">¿En qué podemos ayudarte?</h2>
+          <p class="section-lead reveal">Para entradas, prensa o propuestas de contratación, utiliza el formulario o escríbenos directamente.</p>
+
+          <ul class="contact-list reveal">
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              <div><span>Email</span><a href="mailto:marcoagvgl@gmail.com" data-email-link>marcoagvgl@gmail.com</a></div>
+              <button class="icon-btn" type="button" data-copy-email aria-label="Copiar dirección de email"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a1 1 0 0 1 1-1h10"/></svg></button>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              <div><span>Horario de atención</span><p>Lunes a viernes, de 10:00 a 18:00</p></div>
+            </li>
+          </ul>
+
+          <div class="newsletter reveal">
+            <h3>Newsletter</h3>
+            <p>Recibe las nuevas fechas y la apertura de venta antes que nadie. Un email al mes, como máximo.</p>
+            <form class="newsletter-form" data-newsletter novalidate>
+              <label class="visually-hidden" for="nl-email">Email</label>
+              <input id="nl-email" name="email" type="email" autocomplete="email" placeholder="tu@email.com" required>
+              <button class="btn btn-primary" type="submit">Suscribirme</button>
+              <p class="form-msg" data-form-msg role="status"></p>
+            </form>
+            <p class="legal-note">Puedes darte de baja en cualquier momento. Consulta nuestra <a href="#">política de privacidad</a>.</p>
+          </div>
+        </div>
+
+        <form class="contact-form card reveal" data-contact-form novalidate>
+          <h3>Envíanos un mensaje</h3>
+          <div class="field-row">
+            <div class="field">
+              <label for="cf-name">Nombre y apellidos</label>
+              <input id="cf-name" name="fullname" type="text" autocomplete="name" required maxlength="80">
+              <span class="field-error" data-error-for="fullname"></span>
+            </div>
+            <div class="field">
+              <label for="cf-email">Email</label>
+              <input id="cf-email" name="email" type="email" autocomplete="email" required maxlength="120">
+              <span class="field-error" data-error-for="email"></span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="cf-topic">Motivo de la consulta</label>
+            <select id="cf-topic" name="topic">
+              <option>Entradas y atención al público</option>
+              <option>Prensa y acreditaciones</option>
+              <option>Contratación artística</option>
+              <option>Patrocinio y colaboraciones</option>
+              <option>Otros</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="cf-msg">Mensaje</label>
+            <textarea id="cf-msg" name="message" rows="5" required maxlength="1500"></textarea>
+            <span class="field-error" data-error-for="message"></span>
+          </div>
+          <label class="check">
+            <input type="checkbox" name="privacy" required>
+            <span>He leído y acepto la <a href="#">política de privacidad</a>.</span>
+          </label>
+          <span class="field-error" data-error-for="privacy"></span>
+          <button class="btn btn-primary btn-block" type="submit">Enviar mensaje</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#inicio" aria-label="ARKAS Live, volver al inicio">
+          <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9"/></svg>
+          <span class="brand-name">ARKAS <span>Live</span></span>
+        </a>
+        <p>Promotora de conciertos y música en directo.</p>
+      </div>
+      <nav class="footer-col" aria-label="Explorar">
+        <h4>Explorar</h4>
+        <a href="#agenda">Agenda</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#informacion">Preguntas frecuentes</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <nav class="footer-col" aria-label="Legal">
+        <h4>Legal</h4>
+        <a href="#">Aviso legal</a>
+        <a href="#">Política de privacidad</a>
+        <a href="#">Política de cookies</a>
+        <a href="#">Condiciones de compra</a>
+      </nav>
+      <div class="footer-col">
+        <h4>Atención al público</h4>
+        <a href="mailto:marcoagvgl@gmail.com" data-email-link>marcoagvgl@gmail.com</a>
+        <p>Lunes a viernes<br>10:00 – 18:00</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <small>© <span id="current-year">2026</span> ARKAS Live. Todos los derechos reservados.</small>
+      <small>Precios con IVA incluido.</small>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="Volver arriba" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <!-- Solicitud de entradas -->
+  <dialog class="dialog" id="ticket-dialog" aria-labelledby="ticket-title">
+    <form class="ticket-form" data-ticket-form novalidate>
+      <header class="dialog-head">
+        <div>
+          <p class="kicker" data-dialog-kicker>Solicitud de entradas</p>
+          <h2 id="ticket-title" data-dialog-title>Frecuencia Cero</h2>
+          <p class="dialog-meta" data-dialog-meta></p>
+        </div>
+        <button class="icon-btn" type="button" data-close aria-label="Cerrar">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </header>
+
+      <div class="dialog-body" data-step="form">
+        <div class="field">
+          <label for="tf-event">Concierto</label>
+          <select id="tf-event" name="event"></select>
+        </div>
+
+        <div class="qty-row" data-qty-row>
+          <div class="field">
+            <span class="label" id="tf-qty-label">Número de entradas</span>
+            <div class="stepper" role="group" aria-labelledby="tf-qty-label">
+              <button type="button" data-qty="-1" aria-label="Quitar una entrada">−</button>
+              <input id="tf-qty" name="qty" type="number" inputmode="numeric" min="1" max="8" value="2" aria-labelledby="tf-qty-label">
+              <button type="button" data-qty="1" aria-label="Añadir una entrada">+</button>
+            </div>
+            <small class="hint">Máximo 8 entradas por solicitud.</small>
+          </div>
+          <div class="summary" aria-live="polite">
+            <span>Importe estimado</span>
+            <strong data-total>56,00 €</strong>
+            <small data-unit-price>2 × 28,00 €</small>
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="tf-name">Nombre y apellidos</label>
+            <input id="tf-name" name="fullname" type="text" autocomplete="name" required maxlength="80">
+            <span class="field-error" data-error-for="fullname"></span>
+          </div>
+          <div class="field">
+            <label for="tf-email">Email</label>
+            <input id="tf-email" name="email" type="email" autocomplete="email" required maxlength="120">
+            <span class="field-error" data-error-for="email"></span>
+          </div>
+        </div>
+        <div class="field">
+          <label for="tf-phone">Teléfono <small>(opcional)</small></label>
+          <input id="tf-phone" name="phone" type="tel" autocomplete="tel" maxlength="20">
+        </div>
+        <div class="field">
+          <label for="tf-msg">Observaciones <small>(opcional)</small></label>
+          <textarea id="tf-msg" name="message" rows="3" maxlength="600" placeholder="Accesibilidad, facturación u otras consultas"></textarea>
+        </div>
+        <label class="check">
+          <input type="checkbox" name="privacy" required>
+          <span>He leído y acepto la <a href="#">política de privacidad</a> y las <a href="#">condiciones de compra</a>.</span>
+        </label>
+        <span class="field-error" data-error-for="privacy"></span>
+      </div>
+
+      <div class="dialog-body dialog-done" data-step="done" hidden>
+        <div class="done-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></div>
+        <h3>Solicitud preparada</h3>
+        <p>Se ha abierto tu aplicación de correo con la solicitud. Envía el mensaje y te responderemos en un plazo máximo de 48 horas laborables.</p>
+        <p class="hint">Si no se ha abierto, escríbenos a <a href="mailto:marcoagvgl@gmail.com" data-email-link>marcoagvgl@gmail.com</a>.</p>
+      </div>
+
+      <footer class="dialog-foot">
+        <p class="hint" data-foot-hint>Precio orientativo, IVA incluido. Los gastos de gestión, si los hay, se indicarán en la confirmación.</p>
+        <button class="btn btn-primary" type="submit" data-submit>Enviar solicitud</button>
+        <button class="btn btn-ghost" type="button" data-close data-done-close hidden>Cerrar</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <div class="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>

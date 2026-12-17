@@ -1,0 +1,515 @@
+body.arcade-game-theme {
+  --arcade-sidebar-width: clamp(210px, 23vw, 300px);
+  --arcade-accent: #65e9b1;
+  --arcade-gradient-one: #10152e;
+  --arcade-gradient-two: #301a50;
+  --arcade-gradient-three: #123849;
+  --arcade-select-background: color-mix(in srgb, var(--arcade-gradient-two) 86%, #080b14);
+  --arcade-select-color: #f5f7ff;
+  width: 100%;
+  height: 100%;
+  min-width: 320px;
+  min-height: 0;
+  overflow: hidden;
+  color: #f5f7ff;
+  background: linear-gradient(125deg, var(--arcade-gradient-one), var(--arcade-gradient-two), var(--arcade-gradient-three), var(--arcade-gradient-one));
+  background-size: 300% 300%;
+  animation: arcade-gradient-drift 24s ease-in-out infinite;
+}
+
+body.arcade-game-theme::before {
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 12% 18%, color-mix(in srgb, var(--arcade-accent) 24%, transparent), transparent 42%),
+    radial-gradient(ellipse at 78% 82%, color-mix(in srgb, var(--arcade-accent) 16%, transparent), transparent 38%);
+  content: "";
+  pointer-events: none;
+}
+
+body.arcade-game-theme[data-arcade-game="merge"] { --arcade-accent: #ff83bf; --arcade-gradient-one: #321341; --arcade-gradient-two: #57205d; --arcade-gradient-three: #18415c; }
+body.arcade-game-theme[data-arcade-game="breaker"] { --arcade-accent: #ffb34e; --arcade-gradient-one: #401b3c; --arcade-gradient-two: #70274d; --arcade-gradient-three: #244b70; }
+body.arcade-game-theme[data-arcade-game="snake"] { --arcade-accent: #48f0a8; --arcade-gradient-one: #073c46; --arcade-gradient-two: #164b69; --arcade-gradient-three: #25513d; }
+body.arcade-game-theme[data-arcade-game="pong"] { --arcade-accent: #7ce5ff; --arcade-gradient-one: #12335a; --arcade-gradient-two: #28467b; --arcade-gradient-three: #165767; }
+body.arcade-game-theme[data-arcade-game="memory"] { --arcade-accent: #ff8ea8; --arcade-gradient-one: #512849; --arcade-gradient-two: #773858; --arcade-gradient-three: #554285; }
+body.arcade-game-theme[data-arcade-game="tictactoe"] { --arcade-accent: #ffcf69; --arcade-gradient-one: #4a2d4d; --arcade-gradient-two: #80404b; --arcade-gradient-three: #56438a; }
+body.arcade-game-theme[data-arcade-game="2048"] { --arcade-accent: #ffd26b; --arcade-gradient-one: #4a351d; --arcade-gradient-two: #784427; --arcade-gradient-three: #724a72; }
+body.arcade-game-theme[data-arcade-game="tetris"] { --arcade-accent: #69e9ff; --arcade-gradient-one: #142c60; --arcade-gradient-two: #34286d; --arcade-gradient-three: #155969; }
+body.arcade-game-theme[data-arcade-game="blockblast"] { --arcade-accent: #86f09d; --arcade-gradient-one: #19493c; --arcade-gradient-two: #286362; --arcade-gradient-three: #475b25; }
+body.arcade-game-theme[data-arcade-game="mines"] { --arcade-accent: #ffd171; --arcade-gradient-one: #56351f; --arcade-gradient-two: #75463e; --arcade-gradient-three: #4b466f; }
+body.arcade-game-theme[data-arcade-game="simon"] { --arcade-accent: #8dffbb; --arcade-gradient-one: #174536; --arcade-gradient-two: #1b6557; --arcade-gradient-three: #31527a; }
+body.arcade-game-theme[data-arcade-game="doom"] { --arcade-accent: #ff765e; --arcade-gradient-one: #301817; --arcade-gradient-two: #5d2621; --arcade-gradient-three: #402d25; }
+body.arcade-game-theme[data-arcade-game="invaders"] { --arcade-accent: #77e9d2; --arcade-gradient-one: #101e38; --arcade-gradient-two: #123d48; --arcade-gradient-three: #264333; }
+body.arcade-game-theme[data-arcade-game="maze"] { --arcade-accent: #ba9aff; --arcade-gradient-one: #211a42; --arcade-gradient-two: #38285c; --arcade-gradient-three: #202c53; }
+body.arcade-game-theme[data-arcade-game="bubble"] { --arcade-accent: #e59aff; --arcade-gradient-one: #301944; --arcade-gradient-two: #512654; --arcade-gradient-three: #332654; }
+body.arcade-game-theme[data-arcade-game="whack"] { --arcade-accent: #ffac78; --arcade-gradient-one: #4c284d; --arcade-gradient-two: #864247; --arcade-gradient-three: #665027; }
+body.arcade-game-theme[data-arcade-game="wordle"] { --arcade-accent: #a7f078; --arcade-gradient-one: #244a35; --arcade-gradient-two: #315d50; --arcade-gradient-three: #535087; }
+body.arcade-game-theme[data-arcade-game="mahjong"] { --arcade-accent: #f0d17a; --arcade-gradient-one: #214a39; --arcade-gradient-two: #3a6948; --arcade-gradient-three: #52642c; }
+body.arcade-game-theme[data-arcade-game="sudoku"] { --arcade-accent: #85d9ff; --arcade-gradient-one: #1f4063; --arcade-gradient-two: #345b7a; --arcade-gradient-three: #285d56; }
+body.arcade-game-theme[data-arcade-game="chess"] { --arcade-accent: #e6ca8b; --arcade-gradient-one: #3c302b; --arcade-gradient-two: #695044; --arcade-gradient-three: #415b4a; }
+body.arcade-game-theme[data-arcade-game="crosswords"] { --arcade-accent: #ffad86; --arcade-gradient-one: #472b32; --arcade-gradient-two: #75404b; --arcade-gradient-three: #4b526f; }
+body.arcade-game-theme[data-arcade-game="wordsearch"] { --arcade-accent: #80e2b4; --arcade-gradient-one: #16483e; --arcade-gradient-two: #28695d; --arcade-gradient-three: #315275; }
+body.arcade-game-theme[data-arcade-game="crossword"] { --arcade-accent: #a9bdff; --arcade-gradient-one: #27345f; --arcade-gradient-two: #454675; --arcade-gradient-three: #285d68; }
+body.arcade-game-theme[data-arcade-game="colorbynumber"] { --arcade-accent: #e8b6ff; --arcade-gradient-one: #46315e; --arcade-gradient-two: #70456f; --arcade-gradient-three: #31566b; }
+
+body.arcade-game-theme[data-arcade-theme="white"] {
+  --arcade-select-background: #fff;
+  --arcade-select-color: #19221e;
+  color-scheme: light;
+  color: #19221e;
+  background: #fff;
+  animation: none;
+}
+body.arcade-game-theme[data-arcade-theme="white"]::before,
+body.arcade-game-theme[data-arcade-theme="black"]::before { background: none; }
+body.arcade-game-theme[data-arcade-theme="black"] {
+  --arcade-select-background: #000;
+  --arcade-select-color: #f5f7ff;
+  color-scheme: dark;
+  color: #f5f7ff;
+  background: #000;
+  animation: none;
+}
+body.arcade-game-theme[data-arcade-theme="neon"] {
+  --arcade-gradient-one: #090016;
+  --arcade-gradient-two: #190044;
+  --arcade-gradient-three: #003d48;
+  --arcade-accent: #ff3ef2;
+  color-scheme: dark;
+}
+body.arcade-game-theme[data-arcade-theme="custom"] {
+  --arcade-gradient-one: color-mix(in srgb, var(--arcade-custom-color) 25%, #10152e);
+  --arcade-gradient-two: color-mix(in srgb, var(--arcade-custom-color) 44%, #10152e);
+  --arcade-gradient-three: color-mix(in srgb, var(--arcade-custom-color) 20%, #123849);
+  --arcade-accent: var(--arcade-custom-color);
+  color-scheme: dark;
+}
+
+body.arcade-game-theme select {
+  color-scheme: inherit;
+}
+body.arcade-game-theme select option {
+  background-color: var(--arcade-select-background);
+  color: var(--arcade-select-color);
+}
+body.arcade-game-theme select option:checked {
+  background-color: var(--arcade-accent);
+  color: #111526;
+}
+
+.arcade-theme-trigger {
+  position: fixed;
+  z-index: 100;
+  top: max(14px, env(safe-area-inset-top));
+  right: max(14px, env(safe-area-inset-right));
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border: 1px solid color-mix(in srgb, var(--arcade-accent) 55%, #ffffff40);
+  border-radius: 12px;
+  background: color-mix(in srgb, #111526 78%, transparent);
+  color: var(--arcade-accent);
+  font-size: 20px;
+  cursor: pointer;
+  backdrop-filter: blur(14px);
+  box-shadow: 0 8px 26px #0003;
+}
+.arcade-menu-trigger {
+  position: fixed;
+  z-index: 101;
+  top: max(66px, calc(env(safe-area-inset-top) + 56px));
+  left: max(14px, env(safe-area-inset-left));
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border: 1px solid #ffffff45;
+  border-radius: 12px;
+  background: #111526b8;
+  color: #f5f7ff;
+  font-size: 21px;
+  cursor: pointer;
+  backdrop-filter: blur(14px);
+}
+.arcade-theme-menu {
+  position: fixed;
+  z-index: 100;
+  top: max(66px, calc(env(safe-area-inset-top) + 56px));
+  right: max(14px, env(safe-area-inset-right));
+  width: min(260px, calc(100vw - 28px));
+  padding: 14px;
+  border: 1px solid color-mix(in srgb, var(--arcade-accent) 45%, #ffffff30);
+  border-radius: 16px;
+  background: color-mix(in srgb, #111526 94%, transparent);
+  color: #f5f7ff;
+  box-shadow: 0 18px 48px #0008;
+  backdrop-filter: blur(18px);
+}
+.arcade-theme-menu[hidden] { display: none; }
+.arcade-theme-menu h2 { margin: 0 0 12px; font-size: 14px; }
+.arcade-theme-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; }
+.arcade-theme-options button {
+  min-height: 36px;
+  border: 1px solid #ffffff30;
+  border-radius: 9px;
+  background: #ffffff10;
+  color: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+.arcade-theme-options button[aria-pressed="true"] { border-color: var(--arcade-accent); box-shadow: inset 0 0 0 1px var(--arcade-accent); }
+.arcade-custom-color { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 12px; color: #e8ecf5; font-size: 12px; }
+.arcade-custom-color input { width: 42px; height: 34px; padding: 2px; border: 1px solid #ffffff40; border-radius: 8px; background: transparent; cursor: pointer; }
+.arcade-theme-menu [data-arcade-custom-panel][hidden] { display: none; }
+
+body.arcade-game-theme .game-shell {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  padding: 0;
+}
+body.arcade-game-theme .game-heading {
+  position: static;
+  width: auto;
+  height: 0;
+  text-align: left;
+}
+body.arcade-game-theme .game-heading > a { z-index: 90; }
+body.arcade-game-theme .game-heading > p,
+body.arcade-game-theme .game-heading > h1 { display: none; }
+body.arcade-game-theme .game-panel { display: contents; }
+.arcade-game-back {
+  position: fixed;
+  z-index: 90;
+  top: max(14px, env(safe-area-inset-top));
+  left: max(14px, env(safe-area-inset-left));
+  padding: 10px 13px;
+  border: 1px solid #ffffff35;
+  border-radius: 12px;
+  background: #111526b8;
+  color: #f5f7ff;
+  font-size: 12px;
+  text-decoration: none;
+  backdrop-filter: blur(14px);
+}
+.arcade-board-area {
+  position: fixed;
+  inset: 0 var(--arcade-sidebar-width) 0 0;
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  justify-content: center;
+  overflow: auto;
+  padding: 20px;
+}
+.arcade-game-sidebar {
+  position: fixed;
+  z-index: 20;
+  inset: 14px 14px 14px auto;
+  display: flex;
+  width: calc(var(--arcade-sidebar-width) - 28px);
+  flex-direction: column;
+  gap: 12px;
+  overflow: auto;
+  padding: 18px 14px;
+  border: 1px solid #ffffff2b;
+  border-radius: 18px;
+  background: #0c1323a8;
+  box-shadow: 0 18px 50px #0002;
+  backdrop-filter: blur(18px);
+}
+.arcade-game-sidebar > h1 { margin: 0; color: inherit; font-size: clamp(21px, 2.2vw, 30px); line-height: 1.05; letter-spacing: -.05em; }
+.arcade-game-sidebar > .game-instructions { min-height: 0; margin: 0; color: color-mix(in srgb, currentColor 76%, transparent); font-size: 12px; line-height: 1.5; }
+.arcade-game-sidebar > .game-hud { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 0; }
+.arcade-game-sidebar .game-hud span,
+.arcade-game-sidebar .block-score,
+.arcade-game-sidebar .tetris-score-card,
+.arcade-game-sidebar .tetris-next-card {
+  min-width: 0;
+  padding: 10px;
+  border: 1px solid #ffffff24;
+  border-radius: 11px;
+  background: #ffffff0d;
+}
+.arcade-game-sidebar .game-hud b,
+.arcade-game-sidebar .block-score strong,
+.arcade-game-sidebar .tetris-score-card strong { color: var(--arcade-accent); }
+.arcade-game-sidebar .game-status,
+.arcade-game-sidebar .block-status,
+.arcade-game-sidebar .tetris-status,
+.arcade-game-sidebar .classic-status {
+  display: block !important;
+  min-height: 0;
+  margin: 0;
+  color: color-mix(in srgb, currentColor 78%, transparent);
+  font-size: 12px;
+  line-height: 1.5;
+  text-align: left;
+}
+.arcade-game-sidebar .control-hint,
+.arcade-game-sidebar .block-hint,
+.arcade-game-sidebar .tetris-hint {
+  display: block;
+  margin: 0;
+  color: color-mix(in srgb, currentColor 67%, transparent);
+  font-size: 11px;
+  line-height: 1.5;
+  text-align: left;
+}
+.arcade-game-sidebar .game-actions,
+.arcade-game-sidebar .simon-footer,
+.arcade-game-sidebar .tetris-sidebar,
+.arcade-game-sidebar .tetris-touch,
+.arcade-game-sidebar .direction-pad,
+.arcade-game-sidebar .pong-touch-controls {
+  position: static;
+  display: flex !important;
+  width: 100%;
+  flex-wrap: wrap;
+  justify-content: stretch;
+  gap: 8px;
+  margin: 0;
+}
+.arcade-game-sidebar .game-actions button,
+.arcade-game-sidebar .simon-footer button,
+.arcade-game-sidebar .tetris-sidebar button,
+.arcade-game-sidebar .direction-pad button,
+.arcade-game-sidebar .pong-touch-controls button {
+  flex: 1 1 auto;
+  min-height: 38px;
+  border: 1px solid #ffffff35;
+  border-radius: 10px;
+  background: #ffffff12;
+  color: inherit;
+  font-size: 11px;
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+}
+.arcade-game-sidebar .game-actions .primary-button { border-color: var(--arcade-accent); background: var(--arcade-accent); color: #111526; }
+.arcade-game-sidebar .game-actions .primary-button:hover { filter: brightness(1.08); }
+.arcade-game-sidebar .direction-pad { display: grid !important; grid-template-columns: repeat(3, 42px); justify-content: start; }
+.arcade-game-sidebar .direction-pad button:nth-child(1) { grid-column: 2; }
+.arcade-game-sidebar .direction-pad button:nth-child(2) { grid-column: 1; }
+.arcade-game-sidebar .direction-pad button:nth-child(3) { grid-column: 2; }
+.arcade-game-sidebar .direction-pad button:nth-child(4) { grid-column: 3; }
+.arcade-game-sidebar .tetris-sidebar { display: grid !important; grid-template-columns: repeat(2, minmax(0,1fr)); }
+.arcade-game-sidebar .tetris-next-card { grid-column: 1 / -1; }
+.arcade-game-sidebar .block-tray { display: grid; width: 100%; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 6px; }
+.arcade-game-sidebar .block-piece { min-width: 0; min-height: 76px; padding: 5px; }
+.arcade-game-sidebar .block-piece-grid { width: 42px; height: 42px; }
+.arcade-game-sidebar .wordle-answer { margin: 0; color: inherit; }
+.arcade-game-sidebar .whack-count-setting { display: grid; gap: 6px; color: color-mix(in srgb, currentColor 76%, transparent); font-size: 11px; font-weight: 700; }
+.arcade-game-sidebar .whack-count-setting select {
+  min-height: 38px;
+  padding: 0 10px;
+  border: 1px solid #ffffff35;
+  border-radius: 9px;
+  background: #ffffff12;
+  color: inherit;
+  font: inherit;
+}
+.arcade-game-sidebar .chess-difficulty-setting,
+.arcade-game-sidebar .chess-piece-style-setting { color: color-mix(in srgb, currentColor 76%, transparent); }
+.arcade-game-sidebar .chess-difficulty,
+.arcade-game-sidebar .chess-piece-style {
+  min-height: 38px;
+  padding: 0 10px;
+  border: 1px solid #ffffff35;
+  border-radius: 9px;
+  background: #ffffff12;
+  color: inherit;
+  font: inherit;
+}
+.arcade-game-sidebar .classic-title { text-align: left; }
+.arcade-game-sidebar .classic-title h1 { margin: 0; color: inherit; font-size: clamp(21px, 2.2vw, 30px); }
+.arcade-game-sidebar .classic-title p { margin: 0 0 5px; }
+.arcade-game-sidebar .classic-new-game,
+.arcade-game-sidebar .classic-controls button {
+  min-height: 38px;
+  border: 1px solid #ffffff35;
+  border-radius: 10px;
+  background: #ffffff12;
+  color: inherit;
+  font-size: 11px;
+  cursor: pointer;
+}
+.arcade-game-sidebar .classic-controls { flex-wrap: wrap; justify-content: flex-start; }
+.arcade-board-area > canvas { width: min(100%, 90dvh, 1200px); max-width: none; max-height: 94dvh; margin: 0; }
+.arcade-board-area #snakeCanvas { width: min(100%, 90dvh, 960px); }
+.arcade-board-area #pongCanvas { width: min(100%, calc(90dvh * 16 / 9), 1600px); aspect-ratio: 16 / 9; }
+.arcade-board-area .tile-board,
+.arcade-board-area .memory-board,
+.arcade-board-area .tic-tac-toe-board,
+.arcade-board-area .mines-board,
+.arcade-board-area .whack-board,
+.arcade-board-area .simon-wrap,
+.arcade-board-area #simonBoard {
+  width: min(100%, 90dvh, 960px);
+  max-width: none;
+  margin: 0;
+}
+.arcade-board-area .tile-board { gap: clamp(4px, .7vmin, 10px); padding: clamp(6px, 1vmin, 12px); }
+.arcade-board-area .tile-cell { min-height: 0; aspect-ratio: 1; font-size: clamp(18px, 5vmin, 64px); }
+.arcade-board-area .memory-board { gap: clamp(5px, 1.2vmin, 14px); }
+.arcade-board-area .memory-card { min-height: 0; aspect-ratio: 1.25; font-size: clamp(16px, 5vmin, 62px); }
+.arcade-board-area .tic-tac-toe-board { gap: clamp(5px, 1.2vmin, 14px); }
+.arcade-board-area .tic-tac-toe-board button { aspect-ratio: 1; font-size: clamp(40px, 14vmin, 150px); }
+.arcade-board-area .mines-board { gap: clamp(2px, .5vmin, 6px); }
+.arcade-board-area .mines-board button { aspect-ratio: 1; font-size: clamp(12px, 3.5vmin, 34px); }
+.arcade-board-area .whack-board { gap: clamp(8px, 2vmin, 18px); }
+.arcade-board-area .whack-hole { aspect-ratio: 1; font-size: clamp(24px, 8vmin, 96px); }
+.arcade-board-area .simon-wrap,
+.arcade-board-area #simonBoard { max-width: min(100%, 90dvh, 760px); }
+body.arcade-game-theme .arcade-board-area .simon-wrap {
+  width: min(100%, 90dvh, 760px) !important;
+  max-width: min(100%, 90dvh, 760px) !important;
+  margin: 0 !important;
+}
+.arcade-board-area .block-board { width: min(100%, 90dvh, 900px); max-width: none; }
+.arcade-board-area .tetris-board { width: min(46vw, 46dvh, 520px); max-width: none; }
+.arcade-board-area .wordle-board { width: min(64dvh, 440px); max-width: 100%; }
+.arcade-board-area .wordle-keyboard { width: min(100%, 680px); max-width: 100%; }
+.arcade-board-area--wordle { flex-direction: column; gap: clamp(8px, 1.5vh, 16px); }
+.arcade-board-area .classic-board { width: 100%; height: 100%; min-height: 0; overflow: auto; }
+.arcade-board-area .sudoku-board,
+.arcade-board-area .chess-board { width: min(100%, 90dvh, 960px); max-width: none; }
+.arcade-board-area .mahjong-layout { width: min(100%, 1100px); height: min(90dvh, 900px); max-height: 100%; }
+.arcade-board-area .card-game { width: min(100%, 1200px); height: 100%; }
+
+body.arcade-game-theme[data-arcade-theme="white"] .arcade-game-sidebar {
+  border-color: #18251f24;
+  background: #fffffff0;
+  box-shadow: 0 18px 50px #17281b1a;
+}
+body.arcade-game-theme[data-arcade-theme="white"] .arcade-game-sidebar > .game-instructions,
+body.arcade-game-theme[data-arcade-theme="white"] .arcade-game-sidebar .game-status,
+body.arcade-game-theme[data-arcade-theme="white"] .arcade-game-sidebar .control-hint,
+body.arcade-game-theme[data-arcade-theme="white"] .arcade-game-sidebar .block-hint,
+body.arcade-game-theme[data-arcade-theme="white"] .arcade-game-sidebar .tetris-hint,
+body.arcade-game-theme[data-arcade-theme="white"] .arcade-game-sidebar .whack-count-setting,
+body.arcade-game-theme[data-arcade-theme="white"] .arcade-game-sidebar .chess-difficulty-setting,
+body.arcade-game-theme[data-arcade-theme="white"] .arcade-game-sidebar .chess-piece-style-setting,
+body.arcade-game-theme[data-arcade-theme="white"] .arcade-game-sidebar .classic-note { color: #59645d; }
+body.arcade-game-theme[data-arcade-theme="white"] .arcade-game-sidebar .game-hud span,
+body.arcade-game-theme[data-arcade-theme="white"] .arcade-game-sidebar .block-score,
+body.arcade-game-theme[data-arcade-theme="white"] .arcade-game-sidebar .tetris-score-card,
+body.arcade-game-theme[data-arcade-theme="white"] .arcade-game-sidebar .tetris-next-card,
+body.arcade-game-theme[data-arcade-theme="white"] .arcade-game-sidebar .game-actions button,
+body.arcade-game-theme[data-arcade-theme="white"] .arcade-game-sidebar .simon-footer button,
+body.arcade-game-theme[data-arcade-theme="white"] .arcade-game-sidebar .tetris-sidebar button,
+body.arcade-game-theme[data-arcade-theme="white"] .arcade-game-sidebar .direction-pad button,
+body.arcade-game-theme[data-arcade-theme="white"] .arcade-game-sidebar .pong-touch-controls button { border-color: #18251f30; background: #f1f5f2; color: #19221e; }
+body.arcade-game-theme[data-arcade-theme="white"] .arcade-theme-menu { background: #ffffffed; color: #19221e; }
+body.arcade-game-theme[data-arcade-theme="white"] .arcade-theme-options button { border-color: #18251f30; background: #f1f5f2; color: #19221e; }
+body.arcade-game-theme[data-arcade-theme="white"] .arcade-custom-color { color: #19221e; }
+body.arcade-game-theme[data-arcade-theme="white"] .arcade-menu-trigger,
+body.arcade-game-theme[data-arcade-theme="white"] .arcade-game-sidebar .whack-count-setting select,
+body.arcade-game-theme[data-arcade-theme="white"] .arcade-game-sidebar .chess-difficulty,
+body.arcade-game-theme[data-arcade-theme="white"] .arcade-game-sidebar .chess-piece-style {
+  border-color: #18251f30;
+  background: #f1f5f2;
+  color: #19221e;
+}
+body.arcade-game-theme[data-arcade-theme="black"] .arcade-game-sidebar { border-color: #ffffff26; background: #050505e8; }
+body.arcade-game-theme[data-arcade-theme="black"] .arcade-game-sidebar .game-hud span,
+body.arcade-game-theme[data-arcade-theme="black"] .arcade-game-sidebar .block-score,
+body.arcade-game-theme[data-arcade-theme="black"] .arcade-game-sidebar .tetris-score-card,
+body.arcade-game-theme[data-arcade-theme="black"] .arcade-game-sidebar .tetris-next-card { background: #ffffff0a; }
+body.arcade-game-theme[data-arcade-game="pong"] .arcade-board-area { inset: 0; padding: 0; }
+body.arcade-game-theme[data-arcade-game="pong"] .arcade-board-area #pongCanvas {
+  width: min(100vw, calc(100dvh * 16 / 9), 1800px);
+  max-width: none;
+  max-height: 100dvh;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+}
+body.arcade-game-theme[data-arcade-game="pong"] .arcade-game-sidebar {
+  z-index: 100;
+  transform: translateX(calc(100% + 24px));
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: transform .32s cubic-bezier(.2,.8,.2,1), opacity .24s ease, visibility 0s linear .32s;
+}
+body.arcade-game-theme[data-arcade-game="pong"].arcade-game-menu-open .arcade-game-sidebar {
+  transform: translateX(0);
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transition: transform .32s cubic-bezier(.2,.8,.2,1), opacity .24s ease, visibility 0s;
+}
+
+body.arcade-game-theme.game-mode .stage {
+  background: linear-gradient(125deg, var(--arcade-gradient-one), var(--arcade-gradient-two), var(--arcade-gradient-three), var(--arcade-gradient-one)) !important;
+  background-size: 300% 300% !important;
+  animation: arcade-gradient-drift 24s ease-in-out infinite;
+}
+body.arcade-game-theme.game-mode[data-arcade-theme="white"] .stage { background: #fff !important; }
+body.arcade-game-theme.game-mode[data-arcade-theme="black"] .stage { background: #000 !important; }
+body.arcade-game-theme.game-mode[data-arcade-theme="neon"] .stage {
+  background: linear-gradient(125deg, #090016, #260044, #004a56, #090016) !important;
+  background-size: 300% 300% !important;
+}
+body.arcade-game-theme.game-mode[data-arcade-theme="custom"] .stage {
+  background: linear-gradient(125deg, color-mix(in srgb, var(--arcade-custom-color) 25%, #10152e), color-mix(in srgb, var(--arcade-custom-color) 44%, #10152e), color-mix(in srgb, var(--arcade-custom-color) 20%, #123849)) !important;
+  background-size: 300% 300% !important;
+}
+body.arcade-game-theme.game-mode[data-arcade-theme="white"] .stage::before,
+body.arcade-game-theme.game-mode[data-arcade-theme="black"] .stage::before { box-shadow: none; }
+
+@media (max-width: 720px) {
+  body.arcade-game-theme { --arcade-sidebar-width: 0px; }
+  .arcade-board-area { inset: 0 0 min(34dvh, 260px); padding: 12px; }
+  .arcade-game-sidebar {
+    inset: auto 8px max(8px, env(safe-area-inset-bottom)) 8px;
+    width: auto;
+    height: min(33dvh, 250px);
+    gap: 8px;
+    padding: 10px;
+    border-radius: 14px;
+  }
+  .arcade-game-sidebar > h1 { font-size: 18px; }
+  .arcade-game-sidebar .classic-title h1 { font-size: 18px; }
+  .arcade-game-sidebar > .game-instructions { font-size: 10px; }
+  .arcade-game-sidebar .game-hud { display: flex; flex-wrap: wrap; }
+  .arcade-game-sidebar .game-hud span { padding: 6px 8px; font-size: 9px; }
+  .arcade-game-sidebar .game-hud b { font-size: 12px; }
+  .arcade-game-sidebar .control-hint,
+  .arcade-game-sidebar .block-hint,
+  .arcade-game-sidebar .tetris-hint { display: none; }
+  .arcade-board-area .tile-board,
+  .arcade-board-area .memory-board,
+  .arcade-board-area .tic-tac-toe-board,
+  .arcade-board-area .mines-board,
+  .arcade-board-area .whack-board,
+  .arcade-board-area .simon-wrap,
+  .arcade-board-area #simonBoard { width: min(100%, 62dvh, 600px); }
+  .arcade-board-area .tetris-board { width: min(58vw, 30dvh, 330px); }
+  .arcade-board-area .wordle-board { width: min(48dvh, 350px); }
+  .arcade-game-sidebar .tetris-touch { display: grid !important; grid-template-columns: repeat(5, minmax(32px, 1fr)); }
+  .arcade-game-sidebar .tetris-touch button { min-width: 0; min-height: 32px; }
+  .arcade-game-sidebar .block-tray { max-height: 90px; }
+  .arcade-game-sidebar .block-piece { min-height: 58px; }
+  .arcade-game-sidebar .block-piece-grid { width: 34px; height: 34px; }
+}
+@media (max-width: 720px) {
+  body.arcade-game-theme[data-arcade-game="pong"] .arcade-board-area { inset: 0; padding: 0; }
+  body.arcade-game-theme[data-arcade-game="pong"] .arcade-game-sidebar {
+    inset: 14px 8px 8px auto;
+    width: min(86vw, 310px);
+    height: auto;
+  }
+}
+
+@keyframes arcade-gradient-drift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body.arcade-game-theme { animation: none; }
+  body.arcade-game-theme *, body.arcade-game-theme *::before, body.arcade-game-theme *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+  body.arcade-game-theme.game-mode .stage { animation: none; }
+}

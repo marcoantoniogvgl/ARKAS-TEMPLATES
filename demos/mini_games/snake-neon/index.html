@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d16">
+  <title>Snake Neon &mdash; Arkas Play</title>
+  <link rel="stylesheet" href="../extra-games.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../game-theme.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="game-heading">
+      <a href="../index.html#juegos">&larr; Arkas Arcade</a>
+      <p>ARKAS PLAY <span aria-hidden="true">&#10038;</span> ARCADE</p>
+      <h1 id="gameTitle">Snake Neon</h1>
+      <p id="gameInstructions" class="game-instructions">Gu&#237;a la serpiente por el tablero y recoge la energ&#237;a sin chocar.</p>
+    </header>
+    <section class="game-panel" id="snakePanel" aria-labelledby="gameTitle">
+      <div class="game-hud"><span>PUNTOS <b id="snakeScore">0</b></span><span>RÉCORD <b id="snakeBest">0</b></span></div>
+      <canvas id="snakeCanvas" width="480" height="480" aria-label="Tablero de Snake Neon"></canvas>
+      <p class="game-status" id="snakeStatus" role="status" aria-live="polite">Pulsa «Empezar» cuando quieras jugar.</p>
+      <div class="game-actions"><button class="primary-button" id="snakeStart" type="button">Empezar</button><button id="snakeReset" type="button">Reiniciar</button></div>
+      <div class="direction-pad" aria-label="Controles de dirección">
+        <button type="button" data-snake-direction="up" aria-label="Arriba">↑</button>
+        <button type="button" data-snake-direction="left" aria-label="Izquierda">←</button>
+        <button type="button" data-snake-direction="down" aria-label="Abajo">↓</button>
+        <button type="button" data-snake-direction="right" aria-label="Derecha">→</button>
+      </div>
+      <p class="control-hint">Flechas o WASD para moverte. También puedes usar los controles táctiles.</p>
+    </section>
+  </main>
+  <script src="game.js"></script>
+  <script src="../game-theme.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+.doom-panel { display: grid; justify-items: center; gap: 8px; }
+.doom-hud { display: flex; width: min(100%, 960px); justify-content: space-between; gap: 14px; color: #e6c6ad; font-size: 10px; font-weight: 850; letter-spacing: .16em; }
+.doom-hud strong { margin-left: 6px; color: #ff886d; font-size: 15px; }
+#doomCanvas { width: min(100%, 960px); aspect-ratio: 16 / 9; border: 0; border-radius: 0; background: transparent; image-rendering: auto; cursor: crosshair; filter: drop-shadow(0 16px 28px rgba(0,0,0,.72)); }
+.doom-status { width: min(100%, 960px); margin: 3px 0; color: #e4cabb; }
+.doom-actions { flex-wrap: wrap; }
+.doom-actions .primary-button { border-color: #ef795d; background: #ef795d; color: #21110f; }
+.doom-actions .primary-button:hover { border-color: #ffad87; background: #ffad87; }
+.doom-touch-pad { display: grid; grid-template-columns: repeat(4, minmax(40px, 52px)); gap: 6px; }
+.doom-touch-pad button { min-height: 36px; border: 1px solid #db866e66; border-radius: 6px; background: #321b1a; color: #ffe2cc; font-weight: 900; touch-action: none; }
+.doom-touch-pad button:active { background: #74402e; }
+.arcade-board-area #doomCanvas { width: min(100%, 1100px); max-height: 84dvh; }
+.arcade-game-sidebar .doom-hud { flex-direction: column; gap: 8px; }
+.arcade-game-sidebar .doom-touch-pad { grid-template-columns: repeat(2, minmax(40px, 1fr)); }
+.arcade-game-sidebar .doom-actions { display: grid; grid-template-columns: 1fr; }
+@media (max-width: 700px) {
+  .doom-touch-pad { grid-template-columns: repeat(4, minmax(38px, 1fr)); }
+  .arcade-board-area #doomCanvas { max-height: 60dvh; }
+}

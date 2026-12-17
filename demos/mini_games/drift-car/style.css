@@ -1,0 +1,3 @@
+/* Estilos propios del juego de coches. */
+[data-effect="drift"] .stage{background:linear-gradient(180deg,#121a2b,#080d17)}
+[data-effect="drift"] .css-layer{background:radial-gradient(ellipse at 50% 10%,rgba(83,216,255,.06),transparent 42%)}

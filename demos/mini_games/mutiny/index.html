@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pirate King</title>
+  <script>if (new URLSearchParams(location.search).get('cover') === '1') document.documentElement.classList.add('cover-mode');</script>
+  <style>html.cover-mode #app{display:none!important}html.cover-mode body{background:transparent!important}html.cover-mode #cover-art{position:fixed;inset:0;overflow:hidden;background:transparent}html.cover-mode #cover-art canvas{display:block;width:100%;height:100%;image-rendering:pixelated}</style>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Alegreya+Sans:wght@500;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="app">
+    <header id="hud-top">
+      <div class="team team-0"><b id="name-0"></b><div class="bar"><i id="hp-0"></i></div></div>
+      <div id="turn-box"><span id="turn-label"></span><span id="wind"></span><button id="btn-sound" title="Sonido" aria-label="Sonido">🔊</button></div>
+      <div class="team team-1"><b id="name-1"></b><div class="bar"><i id="hp-1"></i></div></div>
+    </header>
+
+    <main id="stage">
+      <div id="game"></div>
+      <div id="map-box"><span id="map-name"></span><canvas id="minimap" width="200" height="113"></canvas></div>
+      <div id="banner"></div>
+      <div id="ambient"></div>
+      <div id="cine"></div>
+      <div id="tuto"></div>
+      <div id="action-menu"></div>
+      <div id="dock">
+        <span id="prompt" hidden></span>
+        <button id="btn-cancel" hidden>✕ Cancelar</button>
+        <button id="btn-drop" hidden>💥 Soltar</button>
+      </div>
+      <button id="btn-end" hidden title="Intro">Fin de turno</button>
+      <button id="btn-follow" hidden title="C">◎ Seguir acción</button>
+      <section id="welcome" role="dialog" aria-modal="true" aria-labelledby="welcome-title">
+        <div class="welcome-card">
+          <div class="welcome-emblem" aria-hidden="true">☠</div>
+          <p class="welcome-kicker">Una aventura de Arkas Play</p>
+          <h1 id="welcome-title">PIRATE<br>KING</h1>
+          <p class="welcome-copy">El mar aguarda a quien se atreva a conquistarlo.</p>
+          <button id="welcome-start" type="button">IZAR LAS VELAS <span aria-hidden="true">→</span></button>
+          <p class="welcome-hint">Pulsa Intro o toca para continuar</p>
+        </div>
+      </section>
+      <div id="menu" class="visible">
+        <div class="scroll">
+          <div class="flag" aria-hidden="true">☠</div>
+          <h1 id="menu-title">Pirate King</h1>
+          <p id="menu-sub">Cargando…</p>
+          <div id="menu-body"></div>
+        </div>
+      </div>
+    </main>
+
+  </div>
+
+  <div id="cover-art" aria-hidden="true"></div>
+  <!-- Phaser 3 incluye Matter.js -->
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.80.1/dist/phaser.min.js"></script>
+  <!-- Scripts clásicos para que funcione con doble clic, sin servidor -->
+  <script src="js/config.js"></script>
+  <script src="js/data/maps.js"></script>
+  <script src="js/data/levels.js"></script>
+  <script src="js/weapons/registry.js"></script>
+  <script src="js/physics/ballistics.js"></script>
+  <script src="js/physics/explosion.js"></script>
+  <script src="js/systems/TurnManager.js"></script>
+  <script src="js/systems/Inventory.js"></script>
+  <script src="js/systems/setup.js"></script>
+  <script src="js/systems/art.js"></script>
+  <script src="js/systems/menuart.js"></script>
+  <script src="js/systems/scenery.js"></script>
+  <script src="js/systems/themes.js"></script>
+  <script src="js/systems/Level.js"></script>
+  <script src="js/entities/Pirate.js"></script>
+  <script src="js/entities/Props.js"></script>
+  <script src="js/weapons/Projectile.js"></script>
+  <script src="js/ai/AI.js"></script>
+  <script src="js/ai/AIController.js"></script>
+  <script src="js/weapons/actions.js"></script>
+  <script src="js/systems/audio.js"></script>
+  <script src="js/systems/controls.js"></script>
+  <script src="js/ui/ActionMenu.js"></script>
+  <script src="js/ui/Hud.js"></script>
+  <script src="js/ui/Menu.js"></script>
+  <script src="js/ui/effects.js"></script>
+  <script src="js/ui/Cine.js"></script>
+  <script src="js/scenes/BattleScene.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

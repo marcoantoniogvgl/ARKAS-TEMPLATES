@@ -5,6 +5,16 @@
         es: { selectLanguage: "Seleccionar idioma" },
         en: {
             selectLanguage: "Choose language",
+            navServices: "Services",
+            servicesLabel: "ARKAS SERVICES",
+            servicesTitle: "Two ways to bring your website to life.",
+            servicesDescription: "Choose whether I build your website from a template or you request the files and customize it yourself.",
+            serviceBuildTitle: "I'll build your website",
+            serviceBuildDescription: "I'll adapt the template to your brand and handle the development, delivering a website ready to publish. Tell me about your idea and I'll prepare a proposal.",
+            serviceBuildAction: "Have ARKAS build my website",
+            serviceTemplateTitle: "I'd rather use the template",
+            serviceTemplateDescription: "Request the files for your chosen template and adapt the text, images, and colors to your project whenever you like.",
+            serviceTemplateAction: "Request a template",
             navTemplates: "Templates",
             navCategories: "Categories",
             navProcess: "How it works",
@@ -120,6 +130,16 @@
         },
         de: {
             selectLanguage: "Sprache auswählen",
+            navServices: "Services",
+            servicesLabel: "ARKAS SERVICES",
+            servicesTitle: "Zwei Wege zu deiner eigenen Website.",
+            servicesDescription: "Entscheide, ob ich deine Website auf Basis einer Vorlage entwickle oder du die Dateien anforderst und selbst anpasst.",
+            serviceBuildTitle: "Ich erstelle deine Website",
+            serviceBuildDescription: "Ich passe die Vorlage an deine Marke an und entwickle deine Website bis zur Veröffentlichung. Erzähle mir von deiner Idee und ich erstelle ein Angebot.",
+            serviceBuildAction: "ARKAS soll meine Website erstellen",
+            serviceTemplateTitle: "Ich möchte die Vorlage selbst nutzen",
+            serviceTemplateDescription: "Fordere die Dateien deiner Wunschvorlage an und passe Texte, Bilder und Farben selbst an.",
+            serviceTemplateAction: "Vorlage anfragen",
             navTemplates: "Vorlagen", navProcess: "So funktioniert es", navAbout: "Über ARKAS", navAboutMe: "Über mich", navExplore: "Entdecken",
             heroTitleFirst: "Erstelle eine Website", heroTitleSecond: "die heraussticht", heroDescription: "Professionelle Website-Vorlagen, gestaltet und entwickelt, damit dein Projekt ein solides Fundament erhält.", heroExplore: "Vorlagen entdecken", heroHow: "So funktioniert es",
             statTemplates: "Vorlagen", statCustomizable: "Anpassbar", statPossibilities: "Möglichkeiten",
@@ -133,6 +153,16 @@
         },
         it: {
             selectLanguage: "Seleziona lingua",
+            navServices: "Servizi",
+            servicesLabel: "SERVIZI ARKAS",
+            servicesTitle: "Due modi per realizzare il tuo sito.",
+            servicesDescription: "Scegli se vuoi che realizzi il tuo sito partendo da un template o se preferisci richiedere i file e personalizzarli da solo.",
+            serviceBuildTitle: "Realizzo io il tuo sito",
+            serviceBuildDescription: "Adatto il template al tuo brand e mi occupo dello sviluppo, consegnandoti un sito pronto per la pubblicazione. Raccontami la tua idea e preparo una proposta.",
+            serviceBuildAction: "Voglio che ARKAS realizzi il mio sito",
+            serviceTemplateTitle: "Preferisco usare il template",
+            serviceTemplateDescription: "Richiedi i file del template che preferisci e personalizza testi, immagini e colori in base al tuo progetto.",
+            serviceTemplateAction: "Richiedi un template",
             navTemplates: "Template", navProcess: "Come funziona", navAbout: "Su ARKAS", navAboutMe: "Su di me", navExplore: "Esplora",
             heroTitleFirst: "Crea un sito web", heroTitleSecond: "che si distingue", heroDescription: "Template web professionali, progettati e sviluppati per dare al tuo progetto basi solide.", heroExplore: "Esplora i template", heroHow: "Come funziona",
             statTemplates: "Template", statCustomizable: "Personalizzabili", statPossibilities: "Possibilità",
@@ -146,6 +176,16 @@
         },
         fr: {
             selectLanguage: "Choisir la langue",
+            navServices: "Services",
+            servicesLabel: "SERVICES ARKAS",
+            servicesTitle: "Deux façons de concrétiser votre site web.",
+            servicesDescription: "Choisissez si je crée votre site à partir d’un modèle ou si vous préférez demander les fichiers et le personnaliser vous-même.",
+            serviceBuildTitle: "Je crée votre site web",
+            serviceBuildDescription: "J’adapte le modèle à votre marque et je développe votre site, prêt à être publié. Parlez-moi de votre projet et je vous proposerai une offre.",
+            serviceBuildAction: "Confier mon site à ARKAS",
+            serviceTemplateTitle: "Je préfère utiliser le modèle",
+            serviceTemplateDescription: "Demandez les fichiers du modèle choisi et adaptez les textes, les images et les couleurs à votre projet.",
+            serviceTemplateAction: "Demander un modèle",
             navTemplates: "Modèles", navProcess: "Comment ça marche", navAbout: "À propos d’ARKAS", navAboutMe: "À propos de moi", navExplore: "Explorer",
             heroTitleFirst: "Créez un site web", heroTitleSecond: "qui se démarque", heroDescription: "Des modèles de sites web professionnels, conçus pour donner à votre projet des bases solides.", heroExplore: "Explorer les modèles", heroHow: "Comment ça marche",
             statTemplates: "Modèles", statCustomizable: "Personnalisables", statPossibilities: "Possibilités",
@@ -156,19 +196,6 @@
             aboutMeLabel: "À PROPOS DE MOI", aboutMeTitleFirst: "Bonjour, je suis", aboutMeTitleSecond: "Marco.", aboutMeDescription: "J’étudie le développement d’applications web et je cherche un stage pour contribuer à des projets réels et continuer à apprendre.", aboutMeDescriptionSecondary: "Je m’intéresse particulièrement au développement frontend tout en continuant à progresser en backend. J’aime apprendre par moi-même, résoudre des problèmes et créer des interfaces claires et faciles à utiliser.", aboutResume: "Voir mon CV caché", aboutGift: "Recevez mon modèle gratuitement",
             ctaLabel: "ARKAS TEMPLATES", ctaTitleFirst: "Votre projet.", ctaTitleSecond: "Votre identité.", ctaDescription: "Commencez avec un modèle professionnel.", footerDescription: "Des modèles de sites web professionnels pour les projets numériques.", footerProduct: "PRODUIT", footerArkas: "ARKAS", footerAbout: "À propos", footerResume: "Voir le CV", footerContact: "Contact", footerLicenses: "Demander des informations sur les licences", copyright: "© 2026 ARKAS TEMPLATES", credits: "Conçu et développé par ARKAS",
             backToTemplates: "← Retour aux modèles", fullscreenButton: "Plein écran", fullscreen: "Voir la démo en plein écran", exitFullscreen: "Quitter le plein écran", previewNotFound: "Aperçu introuvable", previewNotFoundDescription: "Revenez à la collection pour choisir un autre modèle.", viewTemplates: "Voir les modèles", previousDemo: "Démo précédente", nextDemo: "Démo suivante"
-        },
-        hi: {
-            selectLanguage: "भाषा चुनें",
-            navTemplates: "वेबसाइट टेम्पलेट", navProcess: "कैसे काम करता है", navAbout: "ARKAS के बारे में", navAboutMe: "मेरे बारे में", navExplore: "देखें",
-            heroTitleFirst: "एक वेबसाइट बनाएं", heroTitleSecond: "जो सबसे अलग दिखे", heroDescription: "पेशेवर वेबसाइट टेम्पलेट, जिन्हें आपके प्रोजेक्ट को मजबूत आधार देने के लिए डिज़ाइन और विकसित किया गया है।", heroExplore: "टेम्पलेट देखें", heroHow: "कैसे काम करता है",
-            statTemplates: "टेम्पलेट", statCustomizable: "अनुकूलित किए जा सकते हैं", statPossibilities: "संभावनाएं",
-            collectionLabel: "ARKAS संग्रह", featuredTemplates: "चुनिंदा टेम्पलेट", collectionDescription: "आपकी अगली वेबसाइट के लिए तैयार डिज़ाइन।",
-            categoryEducation: "शिक्षा", templateInstitute: "संस्थान", descriptionInstitute: "शिक्षा के लिए पेशेवर वेबसाइट।", categoryRestaurant: "रेस्तरां", templateRestaurant: "रेस्तरां", descriptionRestaurant: "खाने-पीने के व्यवसायों के लिए आधुनिक वेबसाइट।", categoryMerchandising: "मर्चेंडाइज़", templateMerchandising: "मर्चेंडाइज़", descriptionMerchandising: "ब्रांड और कलाकारों के लिए ऑनलाइन स्टोर।", categoryLanding: "लैंडिंग पेज", templateLanding: "लैंडिंग पेज", descriptionLanding: "कन्वर्ज़न पर केंद्रित लैंडिंग पेज।", categoryGym: "जिम", templateGym: "Templo Coba", descriptionGym: "खेल केंद्र के लिए पूरी वेबसाइट।", categoryBackgrounds: "एनिमेटेड बैकग्राउंड", templateBackgrounds: "एनिमेटेड बैकग्राउंड", descriptionBackgrounds: "वेबसाइट को जीवंत बनाने वाले इंटरैक्टिव विज़ुअल इफेक्ट।", includes: "शामिल है", includesGym: "6 कक्षाएं", includesBackgrounds: "12 इफेक्ट", viewDemo: "डेमो देखें", requestTemplate: "यह टेम्पलेट मांगें",
-            processLabel: "कैसे काम करता है", processTitleFirst: "चुनें।", processTitleSecond: "अनुकूलित करें।", processTitleThird: "प्रकाशित करें।", processDescription: "आपको शुरुआत शून्य से करने की ज़रूरत नहीं है। एक पेशेवर आधार चुनें और उसे अपने अनुसार बनाएं।", processChoose: "चुनें", processChooseDescription: "अपने प्रोजेक्ट के लिए सही टेम्पलेट खोजें।", processBuy: "खरीदें", processBuyDescription: "टेम्पलेट के साथ शामिल सभी फ़ाइलें पाएं।", processCustomize: "अनुकूलित करें", processCustomizeDescription: "टेक्स्ट, चित्र, रंग और सामग्री बदलें।", processPublish: "प्रकाशित करें", processPublishDescription: "अपनी वेबसाइट शुरू करें और प्रोजेक्ट को अगले स्तर तक ले जाएं।",
-            aboutLabel: "ARKAS के बारे में", aboutTitleFirst: "बनाया गया", aboutTitleSecond: "रचने के लिए।", aboutDescription: "ARKAS TEMPLATES की शुरुआत एक सरल विचार से हुई: पेशेवर वेबसाइट टेम्पलेट बनाना, जो हर प्रोजेक्ट को मजबूत आधार दें।", aboutDescriptionSecondary: "हर डिज़ाइन में सुंदरता, उपयोगिता, रिस्पॉन्सिव डिज़ाइन और आसान अनुकूलन का मेल है।", aboutExplore: "टेम्पलेट देखें",
-            aboutMeLabel: "मेरे बारे में", aboutMeTitleFirst: "नमस्ते, मैं", aboutMeTitleSecond: "Marco हूं।", aboutMeDescription: "मैं वेब एप्लिकेशन डेवलपमेंट की पढ़ाई कर रहा हूं और ऐसी इंटर्नशिप खोज रहा हूं जहां वास्तविक प्रोजेक्ट पर योगदान देकर सीखता रहूं।", aboutMeDescriptionSecondary: "मुझे खास तौर पर फ्रंटएंड डेवलपमेंट में रुचि है और मैं बैकएंड कौशल भी बढ़ा रहा हूं। मुझे खुद सीखना, समस्याएं सुलझाना और साफ़ व आसान इंटरफेस बनाना पसंद है।", aboutResume: "मेरा छिपा हुआ रिज़्यूमे देखें", aboutGift: "मेरा टेम्पलेट मुफ्त पाएं",
-            ctaLabel: "ARKAS TEMPLATES", ctaTitleFirst: "आपका प्रोजेक्ट।", ctaTitleSecond: "आपकी पहचान।", ctaDescription: "एक पेशेवर टेम्पलेट से शुरुआत करें।", footerDescription: "डिजिटल प्रोजेक्ट के लिए पेशेवर वेबसाइट टेम्पलेट।", footerProduct: "उत्पाद", footerArkas: "ARKAS", footerAbout: "हमारे बारे में", footerResume: "रिज़्यूमे देखें", footerContact: "संपर्क", footerLicenses: "लाइसेंस के बारे में पूछें", copyright: "© 2026 ARKAS TEMPLATES", credits: "ARKAS द्वारा डिज़ाइन और विकसित",
-            backToTemplates: "← टेम्पलेट पर वापस जाएं", fullscreenButton: "पूर्ण स्क्रीन", fullscreen: "डेमो पूर्ण स्क्रीन में देखें", exitFullscreen: "पूर्ण स्क्रीन से बाहर निकलें", previewNotFound: "यह प्रीव्यू नहीं मिला", previewNotFoundDescription: "दूसरा टेम्पलेट चुनने के लिए संग्रह पर लौटें।", viewTemplates: "टेम्पलेट देखें", previousDemo: "पिछला डेमो", nextDemo: "अगला डेमो"
         }
     };
 
@@ -177,8 +204,22 @@
     translations.de.templateGym = "Fitnessstudio";
     translations.it.templateGym = "Palestra";
     translations.fr.templateGym = "Salle de sport";
-    translations.hi.templateGym = "जिम";
-
+    translations.en.categoryEvents = "Events";
+    translations.en.templateEvents = "Events & concerts";
+    translations.en.descriptionEvents = "A starting point for concerts, festivals, and live events.";
+    translations.en.previewEvents = "View the Events & Concerts template demo";
+    translations.de.categoryEvents = "Veranstaltungen";
+    translations.de.templateEvents = "Events & Konzerte";
+    translations.de.descriptionEvents = "Eine Basis für Konzerte, Festivals und Live-Veranstaltungen.";
+    translations.de.previewEvents = "Demo der Vorlage für Events und Konzerte ansehen";
+    translations.it.categoryEvents = "Eventi";
+    translations.it.templateEvents = "Eventi e concerti";
+    translations.it.descriptionEvents = "Una base per annunciare concerti, festival ed eventi.";
+    translations.it.previewEvents = "Guarda la demo del template per eventi e concerti";
+    translations.fr.categoryEvents = "Événements";
+    translations.fr.templateEvents = "Événements et concerts";
+    translations.fr.descriptionEvents = "Une base pour annoncer des concerts, festivals et événements.";
+    translations.fr.previewEvents = "Voir la démo du modèle d’événements et de concerts";
     const textElements = [...document.querySelectorAll("[data-i18n]")];
     const ariaElements = [...document.querySelectorAll("[data-i18n-aria]")];
     const originalTexts = new WeakMap();
@@ -188,16 +229,14 @@
         en: { flag: "🇬🇧", code: "EN" },
         de: { flag: "🇩🇪", code: "DE" },
         it: { flag: "🇮🇹", code: "IT" },
-        fr: { flag: "🇫🇷", code: "FR" },
-        hi: { flag: "🇮🇳", code: "HI" }
+        fr: { flag: "🇫🇷", code: "FR" }
     };
     const pageMetadata = {
-        es: { title: "ARKAS TEMPLATES | Plantillas Web", description: "ARKAS TEMPLATES - Plantillas web profesionales listas para utilizar.", viewerDescription: "Explora una plantilla dentro de ARKAS TEMPLATES." },
-        en: { title: "ARKAS TEMPLATES | Website Templates", description: "ARKAS TEMPLATES - Professional website templates ready to use.", viewerDescription: "Explore a template in the ARKAS TEMPLATES viewer." },
-        de: { title: "ARKAS TEMPLATES | Website-Vorlagen", description: "ARKAS TEMPLATES – Professionelle Website-Vorlagen, sofort einsatzbereit.", viewerDescription: "Entdecke eine Vorlage in der ARKAS TEMPLATES Vorschau." },
-        it: { title: "ARKAS TEMPLATES | Template Web", description: "ARKAS TEMPLATES – Template web professionali pronti all'uso.", viewerDescription: "Esplora un template nella raccolta ARKAS TEMPLATES." },
-        fr: { title: "ARKAS TEMPLATES | Modèles Web", description: "ARKAS TEMPLATES – Des modèles de sites web professionnels prêts à l'emploi.", viewerDescription: "Explorez un modèle dans l'aperçu ARKAS TEMPLATES." },
-        hi: { title: "ARKAS TEMPLATES | वेबसाइट टेम्पलेट", description: "ARKAS TEMPLATES - उपयोग के लिए तैयार पेशेवर वेबसाइट टेम्पलेट।", viewerDescription: "ARKAS TEMPLATES प्रीव्यू में एक टेम्पलेट देखें।" }
+        es: { title: "ARKAS TEMPLATES | Plantillas Web", description: "ARKAS TEMPLATES: plantillas web profesionales y desarrollo a medida a partir de ellas.", viewerDescription: "Explora una plantilla dentro de ARKAS TEMPLATES." },
+        en: { title: "ARKAS TEMPLATES | Website Templates", description: "ARKAS TEMPLATES: professional website templates and custom development based on them.", viewerDescription: "Explore a template in the ARKAS TEMPLATES viewer." },
+        de: { title: "ARKAS TEMPLATES | Website-Vorlagen", description: "ARKAS TEMPLATES: professionelle Website-Vorlagen und individuelle Entwicklung auf ihrer Basis.", viewerDescription: "Entdecke eine Vorlage in der ARKAS TEMPLATES Vorschau." },
+        it: { title: "ARKAS TEMPLATES | Template Web", description: "ARKAS TEMPLATES: template web professionali e sviluppo personalizzato a partire da essi.", viewerDescription: "Esplora un template nella raccolta ARKAS TEMPLATES." },
+        fr: { title: "ARKAS TEMPLATES | Modèles Web", description: "ARKAS TEMPLATES : modèles professionnels et création de sites personnalisés à partir de ces modèles.", viewerDescription: "Explorez un modèle dans l'aperçu ARKAS TEMPLATES." }
     };
 
     function updateLanguageSwitcher(language) {

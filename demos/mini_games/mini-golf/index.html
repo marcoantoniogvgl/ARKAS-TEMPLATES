@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mini Golf &mdash; Salta Islas</title>
+<script>const COVER_MODE=new URLSearchParams(location.search).get('cover')==='1';if(COVER_MODE)document.documentElement.classList.add('cover-mode')</script>
+<style>
+html.cover-mode,html.cover-mode body{width:100%;height:100%;margin:0;padding:0;gap:0;overflow:hidden;background:transparent}
+html.cover-mode body{display:block}
+html.cover-mode header,html.cover-mode footer,html.cover-mode #capa{display:none!important}
+html.cover-mode #juego{position:fixed;inset:0;width:100vw!important;height:100vh!important;max-width:none;border:0;outline:0;box-shadow:none;animation:none}
+html.cover-mode #c{display:block;width:100%!important;height:100%!important}
+html.cover-mode #ct{display:none!important}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="chip" id="hNivel"></div>
+  <div class="chip" id="hCh2">Golpes <b id="hGolpes">0</b> / par <b id="hPar">0</b></div>
+  <div class="chip">Gemas <b id="hGemas">0</b></div>
+  <div class="chip" id="hViento">Viento <span id="vFlecha">→</span> <b id="vFuerza">0</b></div>
+</header>
+<main id="juego"><canvas id="c" width="336" height="252" aria-label="Campo de minigolf"></canvas><canvas id="ct" aria-hidden="true"></canvas></main>
+<footer>
+  <button id="bReiniciar">Reiniciar</button>
+  <button id="bDeshacer" class="azul">Deshacer</button>
+  <button id="bPista" class="verde">Pista</button>
+  <button id="bMenu" class="rosa">Mapa</button>
+  <button id="bPelotas" class="azul">Pelotas</button>
+  <button id="bAjustes">Ajustes</button>
+  <button id="bBorrar" class="rojo" hidden>Borrar progreso</button>
+  <small id="pista"></small>
+</footer>
+<div id="capa" hidden></div>
+<script src="js/niveles.js"></script>
+<script src="js/pares.js"></script>
+<script src="js/fisica.js"></script>
+<script src="js/arte.js"></script>
+<script src="js/mapa.js"></script>
+<script src="js/juego.js"></script>
+<script src="js/extras.js"></script>
+<script src="js/inicio.js"></script>
+
+</body>
+</html>

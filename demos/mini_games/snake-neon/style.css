@@ -1,0 +1,11 @@
+.direction-pad button { min-height: 42px; padding: 0 18px; border: 1px solid rgba(206,225,238,.18); border-radius: 7px; background: #1a2534; color: #eef4f7; cursor: pointer; touch-action: manipulation; }
+.direction-pad button:hover { border-color: #6be6b2; }
+.direction-pad { display: none; grid-template-columns: repeat(3, 48px); grid-template-rows: repeat(2, 44px); justify-content: center; gap: 6px; margin: 15px auto 0; }
+.direction-pad button { padding: 0; font-size: 20px; }
+.direction-pad [data-snake-direction="up"] { grid-column: 2; grid-row: 1; }
+.direction-pad [data-snake-direction="left"] { grid-column: 1; grid-row: 2; }
+.direction-pad [data-snake-direction="down"] { grid-column: 2; grid-row: 2; }
+.direction-pad [data-snake-direction="right"] { grid-column: 3; grid-row: 2; }
+@media (max-width: 600px) {
+.direction-pad { display: grid; }
+}

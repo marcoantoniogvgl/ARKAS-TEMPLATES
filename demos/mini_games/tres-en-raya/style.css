@@ -1,0 +1,8 @@
+.tic-tac-toe-board { display: grid; width: min(100%, 390px); grid-template-columns: repeat(3, 1fr); gap: 9px; margin: 25px auto; }
+.tic-tac-toe-board button { display: grid; aspect-ratio: 1; place-items: center; border: 1px solid rgba(206,225,238,.16); border-radius: 10px; background: #151f2d; color: #6be6b2; font-size: clamp(44px, 12vw, 74px); font-weight: 800; cursor: pointer; }
+.tic-tac-toe-board button:hover:enabled { border-color: #6be6b2; background: #1b2b37; }
+.tic-tac-toe-board button[data-mark="O"] { color: #f3cb73; }
+.tic-tac-toe-board button:disabled { cursor: default; }
+@media (min-width: 760px) and (min-height: 800px) {
+.tic-tac-toe-board { width: min(50vh, 480px); margin-block: 12px; }
+}

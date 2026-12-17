@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d16">
+  <title>Block Blast — Arkas Play</title>
+  <link rel="stylesheet" href="../extra-games.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../game-theme.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="game-heading">
+      <a href="../index.html#juegos">&larr; Arkas Arcade</a>
+      <p>ARKAS PLAY <span aria-hidden="true">&#10038;</span> ARCADE</p>
+      <h1 id="gameTitle">Block Blast</h1>
+      <p class="game-instructions">Coloca piezas para completar filas y columnas.</p>
+    </header>
+    <section class="game-panel block-panel" aria-labelledby="gameTitle">
+      <div class="block-layout">
+        <div class="block-hud">
+          <div class="block-score"><span>PUNTOS</span><strong id="blockScore">0</strong></div>
+          <div class="block-score"><span>RÉCORD</span><strong id="blockBest">0</strong></div>
+        </div>
+        <div class="block-board" id="blockBoard" role="grid" aria-label="Tablero Block Blast"></div>
+        <p class="block-status" id="blockStatus" role="status" aria-live="polite">Elige una pieza y toca dónde colocarla.</p>
+        <div class="block-tray" id="blockTray" aria-label="Piezas disponibles"></div>
+        <p class="block-hint">Elige una de las tres piezas y toca una casilla para colocarla. Las filas y columnas completas desaparecen.</p>
+      </div>
+      <div class="game-actions block-actions"><button class="primary-button" id="blockReset" type="button">Nueva partida</button></div>
+    </section>
+  </main>
+  <script src="game.js"></script>
+  <script src="../game-theme.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d16">
+  <title>Golpea al topo &mdash; Arkas Play</title>
+  <link rel="stylesheet" href="../extra-games.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../game-theme.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="game-heading">
+      <a href="../index.html#juegos">&larr; Arkas Arcade</a>
+      <p>ARKAS PLAY <span aria-hidden="true">&#10038;</span> ARCADE</p>
+      <h1 id="gameTitle">Golpea al topo</h1>
+      <p id="gameInstructions" class="game-instructions">Pulsa los topos que aparecen y suma tantos puntos como puedas.</p>
+    </header>
+    <section class="game-panel" id="whackPanel" aria-labelledby="gameTitle">
+      <div class="game-hud"><span>TIEMPO <b id="whackTime">30</b></span><span>PUNTOS <b id="whackScore">0</b></span></div>
+      <label class="whack-count-setting" for="whackHoleCount">
+        Agujeros permitidos
+        <select id="whackHoleCount">
+          <option value="4">4 agujeros</option>
+          <option value="9" selected>9 agujeros</option>
+          <option value="16">16 agujeros</option>
+          <option value="25">25 agujeros</option>
+        </select>
+      </label>
+      <div class="whack-board" id="whackBoard" aria-label="Tablero de topos"></div>
+      <p class="game-status" id="whackStatus" role="status" aria-live="polite">Tienes 30 segundos. ¡A por ellos!</p>
+      <div class="game-actions"><button class="primary-button" id="whackStart" type="button">Empezar</button></div>
+    </section>
+  </main>
+  <script src="game.js"></script>
+  <script src="../game-theme.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d16">
+  <title>Crucigrama — Arkas Play</title>
+  <link rel="stylesheet" href="../extra-games.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../game-theme.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="game-heading">
+      <a href="../index.html#juegos">&larr; Arkas Arcade</a>
+      <p>ARKAS PLAY <span aria-hidden="true">&#10038;</span> ARCADE</p>
+      <h1>Crucigrama</h1>
+      <p class="game-instructions">Resuelve las pistas horizontales y verticales. Las palabras se cruzan.</p>
+    </header>
+    <section class="game-panel crossword-panel" aria-label="Crucigrama">
+      <p class="game-status crossword-status" id="crosswordStatus" role="status" aria-live="polite">
+        Completa la palabra horizontal y las palabras verticales que la cruzan.
+      </p>
+      <div class="clue-crossword-board" id="crosswordBoard" role="grid" aria-label="Cuadrícula del crucigrama"></div>
+      <div class="crossword-clues">
+        <section aria-labelledby="acrossCluesTitle">
+          <h2 id="acrossCluesTitle">Horizontales</h2>
+          <p id="crosswordAcrossClue"></p>
+        </section>
+        <section aria-labelledby="downCluesTitle">
+          <h2 id="downCluesTitle">Verticales</h2>
+          <ol id="crosswordDownClues"></ol>
+        </section>
+      </div>
+      <div class="game-actions crossword-actions">
+        <label for="crosswordLevel">Nivel
+          <select id="crosswordLevel"></select>
+        </label>
+        <button id="crosswordDirection" type="button" aria-label="Cambiar dirección de escritura">Horizontal</button>
+        <button id="crosswordReset" type="button">Borrar tablero</button>
+        <button class="primary-button" id="crosswordNext" type="button">Siguiente nivel</button>
+      </div>
+    </section>
+  </main>
+  <script src="game.js"></script>
+  <script src="../game-theme.js"></script>
+</body>
+</html>

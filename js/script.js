@@ -10,8 +10,7 @@ function updateMenuLabel(isOpen) {
         en: ["Open menu", "Close menu"],
         de: ["Menü öffnen", "Menü schließen"],
         it: ["Apri menu", "Chiudi menu"],
-        fr: ["Ouvrir le menu", "Fermer le menu"],
-        hi: ["मेन्यू खोलें", "मेन्यू बंद करें"]
+        fr: ["Ouvrir le menu", "Fermer le menu"]
     };
     const label = labels[language] || labels.es;
     menuButton?.setAttribute("aria-expanded", String(isOpen));

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d16">
+  <title>Palabra oculta — Arkas Play</title>
+  <link rel="stylesheet" href="../extra-games.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../game-theme.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="game-heading">
+      <a href="../index.html#juegos">&larr; Arkas Arcade</a>
+      <p>ARKAS PLAY <span aria-hidden="true">&#10038;</span> ARCADE</p>
+      <h1 id="gameTitle">Palabra oculta</h1>
+      <p class="game-instructions">Adivina la palabra de cinco letras en seis intentos.</p>
+    </header>
+    <section class="game-panel wordle-panel" aria-labelledby="gameTitle">
+      <p class="game-status wordle-status" id="wordleStatus" role="status" aria-live="polite">
+        Escribe una palabra de cinco letras y pulsa INTRO.
+      </p>
+      <div class="wordle-board" id="wordleBoard" role="grid" aria-label="Tablero de palabras"></div>
+      <div class="wordle-keyboard" id="wordleKeyboard" aria-label="Teclado en pantalla"></div>
+      <p class="wordle-answer" id="wordleAnswer" role="status" aria-live="polite" hidden></p>
+      <div class="game-actions wordle-actions">
+        <button class="primary-button" id="wordleReset" type="button">Nueva partida</button>
+      </div>
+    </section>
+  </main>
+  <script src="game.js"></script>
+  <script src="../game-theme.js"></script>
+</body>
+</html>

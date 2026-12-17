@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#102438">
+<link rel="stylesheet" href="style.css"><meta name="description" content="Aventura de acción y plataformas con 15 criaturas con expresiones dinámicas, reacciones corporales, físicas suaves, puntos débiles y combate final contra la cabeza.">
+<title>Sky Serpents — Living Creatures Edition</title>
+
+</head>
+<body>
+<main class="cabinet">
+<header class="masthead"><div class="brand"><div class="brand-mark">✦</div><div>SKY SERPENTS<small>LIVING CREATURES</small></div></div><div class="head-actions"><span class="chapter">15 CRIATURAS · COMBATES EN 3 FASES</span><button id="sound" class="icon-btn" aria-label="Activar o desactivar sonido">♫</button></div></header>
+<section class="frame">
+<div class="frame-top"><span>◆ REINO CELESTE / <b id="realmTag">MAR DE NUBES</b></span><span>CRÓNICA DEL CAZADOR <b>001</b></span></div>
+<div class="viewport">
+<canvas id="game" width="960" height="540" aria-label="Juego de plataformas Sky Serpents"></canvas>
+<div class="overlay" id="menu"><div class="menu-layout"><div class="menu-copy"><div class="kicker">AVENTURA DE ACCIÓN · FANTASÍA</div><h1>SKY<span>SERPENTS</span></h1><p>Tu padre venció a quince bestias legendarias. Corre por sus lomos, agárrate a sus escamas y destruye sus puntos débiles. ¡Cuidado con las embestidas: ahora vuelan con todo su cuerpo en ocho direcciones!</p><button id="start" class="primary">NUEVA CACERÍA　↗</button><button id="continueCamp" class="secondary hidden">CONTINUAR CAMPAÑA</button><button id="how" class="secondary">CÓMO JUGAR</button><div id="help" class="help-grid hidden"><div><span class="key">← →</span> Correr / agarrarse al lateral</div><div><span class="key">↑</span> Saltar / agarrarse desde debajo del cuerpo</div><div><span class="key">↓</span> Sujetarse al lomo</div><div><span class="key">ESPACIO</span> Corte lateral (en el aire, giratorio)</div><div><span class="key">AGARRADO + ESPACIO</span> Puñalada hacia abajo</div><div><span class="key">SHIFT</span> Esquiva rápida e invulnerable</div><div><span class="key">EXTREMOS</span> Puedes caer por detrás, junto a la cola, o por delante, junto a la cabeza</div><div><span class="key">VUELO</span> Los dragones cargan y embisten arriba, abajo, a los lados y en diagonal</div><div><span class="key">FINAL</span> Destruye todos los puntos y corta el núcleo junto a la cabeza</div><div><span class="key">FASES</span> Cada serpiente se enfurece al perder sus segmentos</div><div><span class="key">CONTRAATAQUE</span> Una esquiva perfecta durante la furia abre una ventana para golpear</div><div><span class="key">COMBOS</span> Encadena golpes sin recibir daño para sumar puntos</div><div><span class="key">ESC</span> Pausa</div></div><div class="menu-foot">15 COMBATES · VUELO DIRECCIONAL EN 8 SENTIDOS · COLISIONES DE CABEZA · CAMPAÑA GUARDADA</div></div><div class="art-panel"><div class="moon"></div><svg class="art-serpent" viewBox="0 0 520 360" aria-hidden="true" focusable="false">
+ <defs>
+  <linearGradient id="artBody" x1="0" y1="0" x2="0.85" y2="1"><stop offset="0" stop-color="#b9d98e"/><stop offset=".34" stop-color="#5eaa91"/><stop offset=".72" stop-color="#347a79"/><stop offset="1" stop-color="#234e60"/></linearGradient>
+  <linearGradient id="artBelly" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1e2b4"/><stop offset="1" stop-color="#bdc89d"/></linearGradient>
+  <radialGradient id="artHead"><stop offset="0" stop-color="#a9d795"/><stop offset="1" stop-color="#397568"/></radialGradient>
+ </defs>
+ <path d="M38 278 C66 204 115 148 193 159 C263 169 296 254 365 233 C428 214 455 165 422 110" fill="none" stroke="#183c49" stroke-width="82" stroke-linecap="round"/>
+ <path d="M38 268 C66 194 115 138 193 149 C263 159 296 244 365 223 C428 204 455 155 422 100" fill="none" stroke="url(#artBody)" stroke-width="66" stroke-linecap="round"/>
+ <path d="M42 253 C76 184 121 152 188 159 C254 166 294 235 360 214 C407 199 438 157 423 119" fill="none" stroke="#e1e9b18a" stroke-width="13" stroke-linecap="round"/>
+ <path d="M41 295 C82 224 130 196 194 207 C262 218 302 290 371 263" fill="none" stroke="url(#artBelly)" stroke-width="18" stroke-linecap="round" opacity=".9"/>
+ <g fill="#d5e0a1" opacity=".9"><path d="M90 208l-9-24 23 10z"/><path d="M140 166l-3-27 21 18z"/><path d="M202 158l9-24 13 27z"/><path d="M269 202l18-21 7 28z"/><path d="M334 231l20-19 4 25z"/></g>
+ <g transform="translate(421 97) rotate(-36)"><path d="M-44 1 C-35-38 11-56 49-31 C77-13 78 21 46 37 C13 54-29 34-44 1Z" fill="#234b57"/><path d="M-39-5 C-28-39 14-50 47-27 C70-11 67 15 43 29 C13 44-23 27-39-5Z" fill="url(#artHead)"/><path d="M14 13 Q48 35 73 15 Q64 48 30 43Z" fill="url(#artBelly)"/><path d="M-24-29 Q-43-67-58-83 Q-19-76-5-42Z" fill="#d7d99a"/><path d="M11-37 Q29-72 47-87 Q55-48 31-29Z" fill="#b7d88e"/><ellipse cx="13" cy="-9" rx="8" ry="10" fill="#fff1cc"/><ellipse cx="16" cy="-9" rx="3.5" ry="6" fill="#203c47"/><circle cx="17" cy="-12" r="1.7" fill="#fff"/><path d="M40 11 Q55 18 68 10" fill="none" stroke="#244c55" stroke-width="3" stroke-linecap="round"/></g>
+ <g fill="#e9d39b"><circle cx="190" cy="145" r="5"/><circle cx="272" cy="183" r="4"/><circle cx="350" cy="218" r="4"/></g>
+</svg><div class="art-slayer"></div><div class="art-caption">LAS BESTIAS<br>DOMINAN EL CIELO</div></div></div></div>
+<div class="overlay hidden" id="pause"><div class="dialog"><div class="kicker">LA CACERÍA SE HA DETENIDO</div><h2>PAUSA</h2><p>La serpiente sigue ahí fuera. Prepárate para continuar.</p><button id="resume" class="primary">VOLVER A LA CACERÍA</button><button id="restart" class="secondary">REINICIAR SERPIENTE</button><button id="toMenu" class="secondary">VOLVER AL MENÚ</button></div></div>
+<div class="overlay hidden" id="result"><div class="dialog"><div class="kicker" id="resultEyebrow">SERPIENTE DERROTADA</div><h2 id="resultTitle">¡VICTORIA!</h2><p id="resultText"></p><div class="stats"><div><b id="statScore">0</b><small>PUNTOS</small></div><div><b id="statTime">00:00</b><small>TIEMPO</small></div><div><b id="statRank">A</b><small>RANGO</small></div></div><button id="next" class="primary">SIGUIENTE SERPIENTE ↗</button><button id="back" class="secondary">MENÚ PRINCIPAL</button></div></div>
+<div id="toast" class="toast hidden"></div>
+<div class="touch-controls"><div class="touch-group"><button data-key="left">◀</button><button data-key="right">▶</button></div><div class="touch-group"><button data-key="grab" aria-label="Agarrarse">▼</button><button data-key="jump">▲</button><button data-key="attack">⚔</button><button data-key="dash" aria-label="Esquivar">»</button></div></div>
+</div>
+<div class="frame-bottom"><span><i style="color:#a7d6a5">●</i> CAZADOR EN LÍNEA</span><span id="levelLabel">SERPIENTE DEL MAR</span><span><b>◆</b> FLUIDO</span></div>
+</section>
+<footer class="bottom-note"><span>← → MOVER　 ·　 ↑ SALTAR　 ·　 ↓ AGARRARSE　 ·　 ESPACIO CORTAR　 ·　 SHIFT ESQUIVAR · EXTREMOS = CAÍDA　 ·　 ESC PAUSA</span><span><b>15</b> SERPIENTES POR DERROTAR</span></footer>
+</main>
+
+<script src="script.js" defer></script>
+</body>
+</html>

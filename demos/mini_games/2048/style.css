@@ -1,0 +1,14 @@
+.tile-board { display: grid; width: min(100%, 440px); grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin: 20px auto; padding: 9px; border-radius: 9px; background: #27313d; touch-action: none; user-select: none; }
+.tile-cell { display: grid; min-height: clamp(58px, 17vw, 96px); place-items: center; border-radius: 6px; background: #19222d; color: #dce5eb; font-size: clamp(20px, 6vw, 34px); font-weight: 800; }
+.tile-cell[data-value="2"] { background: #dbe3e9; color: #27313d; }
+.tile-cell[data-value="4"] { background: #b7dacc; color: #18372e; }
+.tile-cell[data-value="8"] { background: #67cba0; color: #08251a; }
+.tile-cell[data-value="16"] { background: #59b7c7; color: #06272c; }
+.tile-cell[data-value="32"] { background: #568fe0; color: #fff; }
+.tile-cell[data-value="64"] { background: #8971df; color: #fff; }
+.tile-cell[data-value="128"], .tile-cell[data-value="256"], .tile-cell[data-value="512"] { background: #e8ba57; color: #28200d; }
+.tile-cell[data-value="1024"], .tile-cell[data-value="2048"] { background: #f18d54; color: #271307; font-size: clamp(17px, 5vw, 28px); }
+@media (min-width: 760px) and (min-height: 800px) {
+.tile-board { width: min(48vh, 480px); gap: 8px; padding: 10px; margin-block: 10px; }
+.tile-cell { min-height: clamp(64px, 9vh, 120px); font-size: clamp(26px, 4vh, 44px); }
+}

@@ -1,0 +1,9 @@
+.whack-board { display: grid; width: min(100%, 390px); grid-template-columns: repeat(var(--whack-columns, 3), minmax(0, 1fr)); gap: 13px; margin: 22px auto; }
+.whack-hole { display: grid; aspect-ratio: 1.25; place-items: center; overflow: hidden; border: 1px solid rgba(206,225,238,.1); border-radius: 50%; background: radial-gradient(ellipse, #080c12 35%, #263649 38%, #111a26 70%); color: #f3cb73; font-size: clamp(26px, 8vw, 44px); cursor: pointer; touch-action: manipulation; }
+.whack-hole.has-mole::after { content: "🐹"; animation: mole-pop .14s ease-out; }
+@keyframes mole-pop { from { transform: translateY(12px) scale(.7); } to { transform: translateY(0) scale(1); } }
+@media (min-width: 760px) and (min-height: 800px) {
+.whack-board { width: min(52vh, 580px); gap: 12px; margin-block: 12px; }
+}
+.whack-count-setting { display: grid; gap: 6px; color: #a4afbd; font-size: 11px; font-weight: 700; }
+.whack-count-setting select { min-height: 38px; padding: 0 10px; border: 1px solid rgba(206,225,238,.18); border-radius: 8px; background: #1a2534; color: #eef4f7; font: inherit; }

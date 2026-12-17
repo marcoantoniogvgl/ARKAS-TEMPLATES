@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07172b">
+  <title>Alien Breaker — Ice Rescue</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="game-shell" aria-label="Alien Breaker">
+    <canvas id="gameCanvas" aria-label="Zona de juego. Arrastra para cortar el hielo."></canvas>
+
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Alien Breaker">
+        <span class="brand-mark"><span></span><span></span><span></span></span>
+        <span class="brand-name">ALIEN<span>BREAKER</span></span>
+      </a>
+
+      <div class="mission-card">
+        <div class="mission-kicker">MISIÓN DE RESCATE</div>
+        <div class="mission-title" id="levelTitle">El accidente</div>
+        <div class="mission-subtitle" id="levelSubtitle">Recupera a la tripulación y la nave</div>
+      </div>
+
+      <div class="top-actions">
+        <button class="icon-button" id="soundButton" type="button" aria-label="Activar o desactivar sonido" title="Sonido">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h4l5 4V6l-5 4H4Z"/><path d="M16 9a5 5 0 0 1 0 6M18.5 6.5a8.5 8.5 0 0 1 0 11"/></svg>
+        </button>
+        <button class="icon-button" id="pauseButton" type="button" aria-label="Pausar" title="Pausar">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5h3v14H8zM15 5h3v14h-3z"/></svg>
+        </button>
+        <button class="icon-button" id="restartButton" type="button" aria-label="Reiniciar nivel" title="Reiniciar nivel">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7v5h-5M4.8 9A7.5 7.5 0 1 1 5 15"/><path d="M4 5v4h4"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <nav class="level-nav" aria-label="Seleccionar nivel">
+      <span class="nav-label">SECTOR</span>
+      <button class="level-tab active" data-level="0" type="button"><span>01</span><small>Accidente</small></button>
+      <button class="level-tab" data-level="1" type="button"><span>02</span><small>Caverna</small></button>
+      <button class="level-tab" data-level="2" type="button"><span>03</span><small>Último rescate</small></button>
+    </nav>
+
+    <section class="objective-panel" aria-live="polite">
+      <div class="objective-group">
+        <span class="objective-icon alien-icon">✦</span>
+        <span class="objective-label">ALIENÍGENAS</span>
+        <strong id="alienCount">0 / 2</strong>
+      </div>
+      <div class="objective-divider"></div>
+      <div class="objective-group">
+        <span class="objective-icon ship-icon">⌁</span>
+        <span class="objective-label">PIEZA DE NAVE</span>
+        <strong id="shipCount">0 / 1</strong>
+      </div>
+    </section>
+
+    <div class="cut-hint" id="cutHint">
+      <span class="hint-dot"></span>
+      <span>DESLIZA PARA CORTAR EL HIELO</span>
+    </div>
+
+    <div class="bottom-bar">
+      <div class="progress-wrap">
+        <div class="progress-label"><span>RESCATE</span><strong id="progressText">0%</strong></div>
+        <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      </div>
+      <div class="bottom-tip" id="bottomTip">Corta las plataformas para liberar a la tripulación.</div>
+    </div>
+
+    <section class="screen-overlay intro-overlay" id="introOverlay">
+      <div class="overlay-card intro-card">
+        <div class="eyebrow"><span class="eyebrow-line"></span> SEÑAL DE EMERGENCIA DETECTADA</div>
+        <div class="title-lockup">
+          <div class="title-orb"><span class="orb-eye eye-left"></span><span class="orb-eye eye-right"></span><span class="orb-mouth"></span></div>
+          <h1>ALIEN<span>BREAKER</span></h1>
+        </div>
+        <p class="intro-copy">Una expedición ha quedado atrapada en un planeta helado. Abre camino, libera a los alienígenas y recupera el núcleo de la nave.</p>
+        <div class="intro-objectives">
+          <div><span class="mini-alien">●</span><span>Rescata a toda la tripulación</span></div>
+          <div><span class="mini-core">✧</span><span>Recupera la pieza de la nave</span></div>
+          <div><span class="mini-cut">／</span><span>Corta el hielo deslizando</span></div>
+        </div>
+        <button class="primary-button" id="startButton" type="button">INICIAR RESCATE <span>↗</span></button>
+        <div class="overlay-foot">3 SECTORES · FÍSICAS 2D · OPERACIÓN ALIEN BREAKER</div>
+      </div>
+    </section>
+
+    <section class="screen-overlay message-overlay hidden" id="messageOverlay">
+      <div class="overlay-card message-card">
+        <div class="message-symbol" id="messageSymbol">✦</div>
+        <div class="eyebrow" id="messageEyebrow">SECTOR COMPLETADO</div>
+        <h2 id="messageTitle">Tripulación recuperada</h2>
+        <p id="messageText">Todos los objetivos están a salvo.</p>
+        <button class="primary-button" id="messageButton" type="button">SIGUIENTE SECTOR <span>↗</span></button>
+        <button class="text-button" id="replayButton" type="button">Repetir este nivel</button>
+      </div>
+    </section>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/matter-js@0.20.0/build/matter.min.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>

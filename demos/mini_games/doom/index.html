@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#180f10">
+  <title>Doom — Arkas Play</title>
+  <link rel="stylesheet" href="../extra-games.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../game-theme.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="game-heading">
+      <a href="../index.html#juegos">&larr; Arkas Arcade</a>
+      <p>ARKAS PLAY <span aria-hidden="true">&#10038;</span> CLÁSICOS</p>
+      <h1>Doom</h1>
+      <p class="game-instructions">Supera diez arenas, esquiva los proyectiles y despeja cada nivel.</p>
+    </header>
+    <section class="game-panel doom-panel" aria-label="Arena retro en primera persona">
+      <div class="doom-hud" aria-live="polite">
+        <span>NIVEL <strong id="doomLevel">1 / 10</strong></span>
+        <span>OBJETIVOS <strong id="doomTargets">0</strong></span>
+        <span>MUNICIÓN <strong id="doomAmmo">0</strong></span>
+        <span>BLINDAJE <strong id="doomHealth">100%</strong></span>
+      </div>
+      <canvas id="doomCanvas" width="960" height="540" tabindex="0" aria-label="Vista de la arena en primera persona. Usa W A S D para moverte, las flechas para girar, esquiva proyectiles y dispara con espacio."></canvas>
+      <p class="game-status doom-status" id="doomStatus" role="status" aria-live="polite">Pulsa sobre la arena para apuntar y disparar.</p>
+      <div class="game-actions doom-actions">
+        <button class="primary-button" id="doomFire" type="button">Disparar</button>
+        <button id="doomNextLevel" type="button" hidden>Siguiente nivel</button>
+        <button id="doomReload" type="button">Recargar</button>
+        <button id="doomRestart" type="button">Reiniciar arena</button>
+      </div>
+      <div class="doom-touch-pad" aria-label="Controles de movimiento">
+        <button type="button" data-doom-key="arrowup" aria-label="Avanzar">▲</button>
+        <button type="button" data-doom-key="arrowleft" aria-label="Girar a la izquierda">◀</button>
+        <button type="button" data-doom-key="arrowdown" aria-label="Retroceder">▼</button>
+        <button type="button" data-doom-key="arrowright" aria-label="Girar a la derecha">▶</button>
+      </div>
+      <p class="control-hint">W A S D para moverte · ← → para girar · Esquiva los disparos rivales · Espacio o clic para disparar · R para recargar.</p>
+    </section>
+  </main>
+  <script src="game.js"></script>
+  <script src="../game-theme.js"></script>
+</body>
+</html>

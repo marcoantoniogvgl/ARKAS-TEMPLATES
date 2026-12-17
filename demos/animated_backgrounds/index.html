@@ -22,10 +22,11 @@
   <link rel="stylesheet" href="animations/sakura-drift/style.css">
   <link rel="stylesheet" href="animations/liquid-prism/style.css">
   <link rel="stylesheet" href="animations/geometric-orbits/style.css">
-  <link rel="stylesheet" href="animations/merge-drop/style.css">
-  <link rel="stylesheet" href="animations/catch-dodge/style.css">
-  <link rel="stylesheet" href="animations/block-breaker/style.css">
-  <link rel="stylesheet" href="animations/falling-blocks/style.css">
+  <link rel="stylesheet" href="../mini_games/fusion-de-bolas/style.css">
+  <link rel="stylesheet" href="../mini_games/laberinto-circular/style.css">
+  <link rel="stylesheet" href="../mini_games/rompebloques/style.css">
+  <link rel="stylesheet" href="../mini_games/drift-car/style.css">
+  <link rel="stylesheet" href="../mini_games/game-theme.css">
 </head>
 <body>
 <main class="app">
@@ -55,27 +56,9 @@
       <button class="breaker-game-reset" id="resetBlockBreaker" type="button" aria-label="Reiniciar Rompebloques">
         Reiniciar
       </button>
-      <div class="tetris-game-controls" id="tetrisGameControls" aria-label="Controles del juego">
-        <button class="tetris-game-button" id="clearTetrisGame" type="button">Vaciar</button>
-        <button class="tetris-game-button" id="toggleTetrisGame" type="button" aria-pressed="false">Pausa</button>
-        <button class="tetris-game-button tetris-restart" id="restartTetrisGame" type="button" hidden>Reiniciar</button>
-      </div>
-      <section class="tetris-next-piece" id="tetrisNextPiece" aria-label="Siguiente pieza">
-        <span>SIGUIENTE</span>
-        <canvas id="tetrisNextCanvas" aria-hidden="true"></canvas>
-      </section>
-      <div class="tetris-game-over" id="tetrisGameOver" role="alert" aria-live="assertive" hidden>
-        <h2 id="tetrisGameOverTitle">Fin de la partida</h2>
-        <p>Las piezas han llegado al borde. ¿Quieres volver a intentarlo?</p>
-        <div>
-          <button class="tetris-game-button" id="dismissTetrisAlert" type="button">Vale</button>
-          <button class="tetris-game-button tetris-game-button-primary" id="restartTetrisFromAlert" type="button">Reiniciar</button>
-        </div>
-      </div>
       <p class="visually-hidden" id="fullscreenStatus" role="status" aria-live="polite"></p>
       <p class="visually-hidden" id="mergeGameStatus" role="status" aria-live="polite"></p>
       <p class="visually-hidden" id="catchGameStatus" role="status" aria-live="polite"></p>
-      <p class="visually-hidden" id="tetrisGameStatus" role="status" aria-live="polite"></p>
       <div class="cursor-ring" id="cursorRing"></div>
     </div>
   </section>
@@ -165,10 +148,10 @@
 <script src="animations/sakura-drift/animation.js"></script>
 <script src="animations/liquid-prism/animation.js"></script>
 <script src="animations/geometric-orbits/animation.js"></script>
-<script src="animations/merge-drop/animation.js"></script>
-<script src="animations/catch-dodge/animation.js"></script>
-<script src="animations/block-breaker/animation.js"></script>
-<script src="animations/falling-blocks/animation.js"></script>
+<script src="../mini_games/fusion-de-bolas/animation.js"></script>
+<script src="../mini_games/laberinto-circular/animation.js"></script>
+<script src="../mini_games/rompebloques/animation.js"></script>
+<script src="../mini_games/drift-car/animation.js"></script>
 <script src="animations/experience-settings.js"></script>
 <script src="animations/aurora-borealis/settings.js"></script>
 <script src="animations/bubbles/settings.js"></script>
@@ -182,11 +165,12 @@
 <script src="animations/sakura-drift/settings.js"></script>
 <script src="animations/liquid-prism/settings.js"></script>
 <script src="animations/geometric-orbits/settings.js"></script>
-<script src="animations/merge-drop/settings.js"></script>
-<script src="animations/catch-dodge/settings.js"></script>
-<script src="animations/block-breaker/settings.js"></script>
-<script src="animations/falling-blocks/settings.js"></script>
+<script src="../mini_games/fusion-de-bolas/settings.js"></script>
+<script src="../mini_games/laberinto-circular/settings.js"></script>
+<script src="../mini_games/rompebloques/settings.js"></script>
+<script src="../mini_games/drift-car/settings.js"></script>
 <script src="animations/background-interactions.js"></script>
 <script src="animations/experience-menu.js"></script>
+<script src="../mini_games/game-theme.js"></script>
 </body>
 </html>

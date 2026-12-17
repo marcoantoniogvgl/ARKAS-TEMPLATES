@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d16">
+  <title>2048 &mdash; Arkas Play</title>
+  <link rel="stylesheet" href="../extra-games.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../game-theme.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="game-heading">
+      <a href="../index.html#juegos">&larr; Arkas Arcade</a>
+      <p>ARKAS PLAY <span aria-hidden="true">&#10038;</span> ARCADE</p>
+      <h1 id="gameTitle">2048</h1>
+      <p id="gameInstructions" class="game-instructions">Desliza las fichas en el tablero y combina los n&#250;meros iguales.</p>
+    </header>
+    <section class="game-panel" id="2048Panel" aria-labelledby="gameTitle">
+      <div class="game-hud"><span>PUNTOS <b id="2048Score">0</b></span><span>RÉCORD <b id="2048Best">0</b></span></div>
+      <div class="tile-board" id="tileBoard" aria-label="Tablero de 2048"></div>
+      <p class="game-status" id="2048Status" role="status" aria-live="polite">Usa las flechas o WASD para combinar las fichas.</p>
+      <div class="game-actions"><button class="primary-button" id="2048Reset" type="button">Nueva partida</button></div>
+      <p class="control-hint">Mueve las fichas con las flechas o WASD. Une dos números iguales para sumarlos.</p>
+    </section>
+  </main>
+  <script src="game.js"></script>
+  <script src="../game-theme.js"></script>
+</body>
+</html>

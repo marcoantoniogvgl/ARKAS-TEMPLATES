@@ -1,0 +1,257 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #eef4f7;
+  background: #090d16;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+html, body { width: 100%; height: 100%; overflow: hidden; overscroll-behavior: none; }
+body { min-width: 300px; min-height: 0; margin: 0; background: radial-gradient(ellipse at 50% 0, rgba(42, 133, 111, .16), transparent 50%), #090d16; }
+button { font: inherit; }
+button:focus-visible, a:focus-visible { outline: 3px solid #6be6b2; outline-offset: 3px; }
+[hidden] { display: none !important; }
+.game-shell { display: flex; width: min(760px, 100%); height: 100%; min-height: 0; flex-direction: column; justify-content: center; overflow: hidden; margin: 0 auto; padding: 12px clamp(16px, 5vw, 40px); }
+.game-heading { text-align: center; }
+.game-heading > a { display: block; width: fit-content; color: #98a7b3; font-size: 13px; text-decoration: none; }
+.game-heading > a:hover { color: #6be6b2; }
+.game-heading > p:not(.game-instructions) { margin: 20px 0 7px; color: #6be6b2; font-size: 10px; font-weight: 800; letter-spacing: .2em; }
+.game-heading > p span { padding: 0 5px; color: #f3cb73; }
+h1 { margin: 0; font-size: clamp(30px, 7vw, 48px); letter-spacing: -.06em; }
+.game-instructions { min-height: 20px; margin: 10px auto 22px; color: #a4afbd; font-size: 14px; line-height: 1.6; }
+.game-panel { padding: clamp(14px, 4vw, 25px); border: 1px solid rgba(206, 225, 238, .13); border-radius: 12px; background: rgba(17, 24, 37, .88); box-shadow: 0 22px 65px rgba(0,0,0,.24); }
+.game-hud { display: flex; justify-content: center; gap: clamp(18px, 8vw, 64px); margin-bottom: 15px; color: #98a7b3; font-size: 11px; font-weight: 700; letter-spacing: .1em; }
+.game-hud b { margin-left: 5px; color: #f3cb73; font-size: 15px; }
+.game-status { min-height: 24px; margin: 13px 0; color: #c9d4db; font-size: 13px; text-align: center; }
+canvas { display: block; width: min(100%, 480px); height: auto; margin: 0 auto; border: 1px solid rgba(107,230,178,.2); border-radius: 8px; background: #0c1420; }
+.game-actions { display: flex; justify-content: center; gap: 10px; }
+.game-actions button { min-height: 42px; padding: 0 18px; border: 1px solid rgba(206,225,238,.18); border-radius: 7px; background: #1a2534; color: #eef4f7; cursor: pointer; touch-action: manipulation; }
+.game-actions button:hover { border-color: #6be6b2; }
+.game-actions .primary-button { border-color: #52d49e; background: #52d49e; color: #06140e; font-weight: 800; }
+.game-actions .primary-button:hover { background: #77e7b6; }
+.control-hint { margin: 15px 0 0; color: #8695a3; font-size: 11px; line-height: 1.5; text-align: center; }
+@media (max-width: 600px) {
+.game-shell { padding-top: 16px; }
+.game-instructions { font-size: 12px; }
+.game-hud { gap: 14px; font-size: 9px; }
+}
+@media (min-width: 760px) and (min-height: 800px) {
+.game-shell { display: flex; width: min(1100px, 100%); min-height: 100vh; flex-direction: column; justify-content: center; padding-block: 12px; }
+.game-heading > p:not(.game-instructions) { margin: 10px 0 4px; }
+.game-instructions { min-height: 0; margin: 5px auto 10px; }
+.game-panel { width: 100%; }
+.game-panel { padding: 14px; }
+.game-hud { margin-bottom: 8px; }
+.game-status { margin-block: 7px; }
+canvas { width: min(58vh, 640px); max-width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+*, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+}
+@media (max-height: 800px) {
+.game-shell { padding-block: 8px; }
+.game-heading > a { margin-bottom: 4px; }
+.game-heading > p:not(.game-instructions) { margin: 7px 0 3px; }
+h1 { font-size: clamp(24px, 5vh, 38px); }
+.game-instructions { min-height: 0; margin: 6px auto 8px; font-size: 12px; line-height: 1.35; }
+.game-panel { padding: 10px; }
+.game-hud { margin-bottom: 8px; }
+.game-status { min-height: 16px; margin: 6px 0; font-size: 12px; }
+.game-actions button { min-height: 36px; }
+.control-hint { margin-top: 7px; font-size: 10px; }
+.game-shell .tile-board,
+.game-shell .memory-board,
+.game-shell .tic-tac-toe-board,
+.game-shell .mines-board,
+.game-shell .whack-board,
+.game-shell .simon-board { width: min(100%, 40vh, 320px); margin-block: 6px; }
+.game-shell #snakeCanvas { width: min(100%, 38vh, 360px); }
+.game-shell .memory-board { width: min(100%, 34vh, 280px); }
+.game-shell .memory-card { min-height: 0; padding: 0; font-size: clamp(14px, 4vh, 24px); line-height: 1; }
+.game-shell .simon-wrap { max-width: min(100%, 33vh, 240px); }
+.game-shell .tile-cell { min-height: clamp(40px, 8vh, 64px); }
+.game-shell canvas { width: min(100%, 42vh, 360px); }
+.game-shell #pongCanvas { width: min(100%, 42vh, 360px); }
+}
+
+.game-shell {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  padding: 0;
+}
+.game-shell .game-heading {
+  height: 0;
+  flex: 0 0 0;
+}
+.game-shell .game-heading > a {
+  position: fixed;
+  z-index: 30;
+  top: max(12px, env(safe-area-inset-top));
+  left: max(12px, env(safe-area-inset-left));
+  margin: 0;
+  padding: 9px 12px;
+  border: 1px solid rgba(206, 225, 238, .2);
+  border-radius: 999px;
+  background: rgba(9, 13, 22, .78);
+  backdrop-filter: blur(12px);
+}
+.game-shell .game-heading > p,
+.game-shell .game-heading > h1 {
+  display: none;
+}
+.game-shell .game-panel {
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  flex: 1 1 auto;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.game-shell .game-hud,
+.game-shell .game-options,
+.game-shell .game-status,
+.game-shell .control-hint,
+.game-shell .game-stats,
+.game-shell .simon-dots,
+.game-shell .simon-timebar,
+.game-shell .simon-hub,
+.game-shell .simon-status {
+  display: none !important;
+}
+.game-shell .game-actions,
+.game-shell .simon-footer {
+  position: fixed;
+  z-index: 30;
+  right: max(12px, env(safe-area-inset-right));
+  bottom: max(12px, env(safe-area-inset-bottom));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+  margin: 0;
+}
+.game-shell .game-actions button,
+.game-shell .simon-footer .game-chip {
+  min-height: 40px;
+  padding: 8px 12px;
+  border: 1px solid rgba(206, 225, 238, .24);
+  border-radius: 999px;
+  background: rgba(9, 13, 22, .82);
+  color: #eef4f7;
+  font-size: 12px;
+  white-space: nowrap;
+  backdrop-filter: blur(12px);
+}
+.game-shell .game-actions .primary-button {
+  border-color: rgba(82, 212, 158, .85);
+  background: rgba(82, 212, 158, .92);
+  color: #06140e;
+}
+.game-shell .simon-footer .simon-buttons {
+  display: flex;
+  gap: 8px;
+}
+.game-shell .direction-pad,
+.game-shell .pong-touch-controls {
+  position: fixed;
+  z-index: 30;
+  bottom: max(12px, env(safe-area-inset-bottom));
+  left: max(12px, env(safe-area-inset-left));
+  margin: 0;
+}
+.game-shell .direction-pad {
+  padding: 6px;
+  border-radius: 12px;
+  background: rgba(9, 13, 22, .72);
+  backdrop-filter: blur(12px);
+}
+.game-shell #snakeCanvas {
+  width: min(96vw, 96dvh, 960px);
+  max-width: none;
+}
+.game-shell #pongCanvas {
+  width: min(100vw, 150vh, 1600px);
+  max-width: none;
+  aspect-ratio: 16 / 9;
+}
+.game-shell .memory-board,
+.game-shell .tic-tac-toe-board,
+.game-shell .tile-board,
+.game-shell .mines-board,
+.game-shell .whack-board,
+.game-shell .simon-wrap {
+  width: min(96vw, 96dvh, 960px);
+  max-width: none;
+  flex: 0 0 auto;
+  margin: 0;
+}
+.game-shell .memory-card {
+  font-size: clamp(24px, 6vmin, 72px);
+}
+.game-shell .tic-tac-toe-board button {
+  font-size: clamp(44px, 18vmin, 160px);
+}
+.game-shell .tile-cell {
+  min-height: 0;
+  aspect-ratio: 1;
+  font-size: clamp(28px, 6vmin, 72px);
+}
+.game-shell .mines-board button {
+  font-size: clamp(12px, 4vmin, 40px);
+}
+.game-shell .whack-hole {
+  font-size: clamp(24px, 8vmin, 100px);
+}
+.game-shell .simon-wrap {
+  position: relative;
+  margin: 0 auto;
+}
+.game-shell .simon-footer .simon-status {
+  display: none;
+}
+@media (max-width: 360px) {
+  .game-shell .game-actions,
+  .game-shell .simon-footer {
+    top: max(56px, calc(env(safe-area-inset-top) + 44px));
+    bottom: auto;
+    flex-direction: column;
+    align-items: flex-end;
+  }
+}
+
+.game-shell .game-panel {
+  animation: arcade-game-panel-in .55s ease-out both;
+}
+.game-shell .game-panel > canvas {
+  box-shadow: 0 18px 48px rgba(0,0,0,.32), 0 0 24px rgba(107,230,178,.08);
+}
+.game-shell .game-panel button {
+  transition: transform .16s ease, filter .16s ease, box-shadow .16s ease;
+}
+.game-shell .game-panel button:hover:not(:disabled) {
+  filter: brightness(1.12);
+}
+.game-shell .game-panel button:active:not(:disabled) {
+  transform: translateY(1px) scale(.98);
+}
+.game-shell .game-actions button:hover:not(:disabled),
+.game-shell .direction-pad button:hover:not(:disabled),
+.game-shell .pong-touch-controls button:hover:not(:disabled) {
+  transform: translateY(-2px);
+}
+@keyframes arcade-game-panel-in {
+  from { opacity: 0; filter: brightness(1.25); }
+  to { opacity: 1; filter: brightness(1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .game-shell .game-panel { animation: none; }
+}

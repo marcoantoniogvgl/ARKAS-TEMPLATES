@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101028">
+  <title>Laberinto voraz — Arkas Play</title>
+  <link rel="stylesheet" href="../extra-games.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../game-theme.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="game-heading">
+      <a href="../index.html#juegos">&larr; Arkas Arcade</a>
+      <p>ARKAS PLAY <span aria-hidden="true">&#10038;</span> CLÁSICOS</p>
+      <h1>Laberinto voraz</h1>
+      <p class="game-instructions">Busca rutas alternativas, recoge núcleos y usa los pulsos dorados para ahuyentar a los centinelas.</p>
+    </header>
+    <section class="game-panel maze-panel" aria-label="Laberinto arcade">
+      <div class="maze-hud">
+        <span>NÚCLEOS <strong id="mazePellets">0</strong></span>
+        <span>PULSO <strong id="mazePower">—</strong></span>
+        <span>V-IDAS <strong id="mazeLives">3</strong></span>
+      </div>
+      <canvas id="mazeCanvas" width="608" height="480" tabindex="0" aria-label="Laberinto con rutas alternativas y pulsos de energía. Usa las flechas o W A S D para moverte."></canvas>
+      <p class="game-status maze-status" id="mazeStatus" role="status" aria-live="polite">Recoge todos los núcleos y no dejes que te atrapen.</p>
+      <div class="game-actions maze-actions">
+        <button class="primary-button" id="mazeRestart" type="button">Nuevo laberinto</button>
+      </div>
+      <div class="maze-controls" aria-label="Controles táctiles">
+        <button type="button" data-maze-key="ArrowUp" aria-label="Mover arriba">▲</button>
+        <button type="button" data-maze-key="ArrowLeft" aria-label="Mover a la izquierda">◀</button>
+        <button type="button" data-maze-key="ArrowDown" aria-label="Mover abajo">▼</button>
+        <button type="button" data-maze-key="ArrowRight" aria-label="Mover a la derecha">▶</button>
+      </div>
+      <p class="control-hint">Flechas o W A S D para moverte · Los controles también funcionan en pantalla táctil.</p>
+    </section>
+  </main>
+  <script src="game.js"></script>
+  <script src="../game-theme.js"></script>
+</body>
+</html>

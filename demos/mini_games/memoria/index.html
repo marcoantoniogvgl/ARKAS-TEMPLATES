@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d16">
+  <title>Memoria &mdash; Arkas Play</title>
+  <link rel="stylesheet" href="../extra-games.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../game-theme.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="game-heading">
+      <a href="../index.html#juegos">&larr; Arkas Arcade</a>
+      <p>ARKAS PLAY <span aria-hidden="true">&#10038;</span> ARCADE</p>
+      <h1 id="gameTitle">Memoria</h1>
+      <p id="gameInstructions" class="game-instructions">Voltea las cartas de dos en dos y busca todas las parejas.</p>
+    </header>
+    <section class="game-panel" id="memoryPanel" aria-labelledby="gameTitle">
+      <div class="game-hud"><span>PAREJAS <b id="memoryPairs">0 / 8</b></span><span>INTENTOS <b id="memoryMoves">0</b></span></div>
+      <div class="memory-board" id="memoryBoard" aria-label="Tablero de memoria"></div>
+      <p class="game-status" id="memoryStatus" role="status" aria-live="polite">Encuentra las ocho parejas.</p>
+      <div class="game-actions"><button class="primary-button" id="memoryReset" type="button">Mezclar y empezar de nuevo</button></div>
+    </section>
+  </main>
+  <script src="game.js"></script>
+  <script src="../game-theme.js"></script>
+</body>
+</html>

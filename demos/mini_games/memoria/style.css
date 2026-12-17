@@ -1,0 +1,8 @@
+.memory-board { display: grid; width: min(100%, 440px); grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(7px, 2vw, 12px); margin: 20px auto; }
+.memory-card { display: grid; aspect-ratio: 1; place-items: center; border: 1px solid rgba(145,119,255,.4); border-radius: 9px; background: #25233c; color: #c6b5ff; font-size: clamp(22px, 7vw, 36px); cursor: pointer; transition: background .15s, transform .15s; }
+.memory-card:hover:not(:disabled) { transform: translateY(-2px); background: #332d50; }
+.memory-card[aria-pressed="true"], .memory-card.is-matched { border-color: #6be6b2; background: #15362f; color: #8af1c6; }
+.memory-card:disabled { cursor: default; }
+@media (min-width: 760px) and (min-height: 800px) {
+.memory-board { width: min(44vh, 440px); gap: 7px; margin-block: 10px; }
+}

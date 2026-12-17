@@ -1,0 +1,12 @@
+#pongCanvas { width: 100%; max-width: 640px; }
+.pong-touch-controls button { min-height: 42px; padding: 0 18px; border: 1px solid rgba(206,225,238,.18); border-radius: 7px; background: #1a2534; color: #eef4f7; cursor: pointer; touch-action: manipulation; }
+.pong-touch-controls button:hover { border-color: #6be6b2; }
+.pong-touch-controls { display: none; justify-content: center; gap: 12px; margin-top: 12px; }
+.pong-touch-controls button { min-width: 60px; font-size: 20px; }
+@media (max-width: 600px) {
+.pong-touch-controls { display: grid; }
+.pong-touch-controls { display: flex; }
+}
+@media (min-width: 760px) and (min-height: 800px) {
+#pongCanvas { width: min(80vw, 64vh); max-width: 100%; }
+}

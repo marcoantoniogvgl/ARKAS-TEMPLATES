@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d16">
+  <title>Tetris — Arkas Play</title>
+  <link rel="stylesheet" href="../extra-games.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../game-theme.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="game-heading">
+      <a href="../index.html#juegos">&larr; Arkas Arcade</a>
+      <p>ARKAS PLAY <span aria-hidden="true">&#10038;</span> ARCADE</p>
+      <h1 id="gameTitle">Tetris</h1>
+      <p class="game-instructions">Gira y encaja las piezas para completar líneas.</p>
+    </header>
+    <section class="game-panel tetris-panel" aria-labelledby="gameTitle">
+      <div class="tetris-layout">
+        <div class="tetris-board" id="tetrisBoard" role="grid" aria-label="Tablero de Tetris" tabindex="0"></div>
+        <aside class="tetris-sidebar">
+          <div class="tetris-score-card"><span>PUNTOS</span><strong id="tetrisScore">0</strong></div>
+          <div class="tetris-score-card"><span>RÉCORD</span><strong id="tetrisBest">0</strong></div>
+          <div class="tetris-next-card">
+            <span>SIGUIENTE</span>
+            <div class="tetris-next" id="tetrisNext" aria-label="Siguiente pieza"></div>
+          </div>
+          <button type="button" class="tetris-pause" id="tetrisPause">Pausar</button>
+        </aside>
+      </div>
+      <p class="tetris-status" id="tetrisStatus" role="status" aria-live="polite">Usa las flechas para mover y girar las piezas.</p>
+      <div class="tetris-touch" aria-label="Controles táctiles">
+        <button type="button" data-tetris-action="left" aria-label="Mover a la izquierda">←</button>
+        <button type="button" data-tetris-action="down" aria-label="Bajar pieza">↓</button>
+        <button type="button" data-tetris-action="right" aria-label="Mover a la derecha">→</button>
+        <button type="button" data-tetris-action="rotate" aria-label="Girar pieza">↻</button>
+        <button type="button" data-tetris-action="drop" aria-label="Soltar pieza">⇊</button>
+      </div>
+      <div class="game-actions tetris-actions"><button class="primary-button" id="tetrisReset" type="button">Nueva partida</button></div>
+      <p class="tetris-hint">← → mover · ↑ girar · ↓ bajar · Espacio soltar · P pausar</p>
+    </section>
+  </main>
+  <script src="game.js"></script>
+  <script src="../game-theme.js"></script>
+</body>
+</html>

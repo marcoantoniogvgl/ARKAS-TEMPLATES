@@ -149,6 +149,8 @@ body.game-mode .hero,body.game-mode .controls,body.game-mode footer{display:none
 body.game-mode .stage-shell{width:100%;height:100vh;height:100dvh;margin:0;padding:0;overflow:hidden;border:0;border-radius:0;background:transparent;box-shadow:none;backdrop-filter:none}
 body.game-mode .stage{width:100%;height:100vh;height:100dvh;min-height:100vh;min-height:100dvh;border-radius:0;cursor:default}
 body.game-mode .stage:before{border-radius:0}
-body.game-mode .stage-fullscreen{top:14px;left:14px}
-@media(max-width:560px){body.game-mode .stage-fullscreen{top:10px;left:10px}}
+body.game-mode .stage-fullscreen{display:none!important}
+body.game-mode .stage{animation:arcade-game-scene-in .65s ease-out both}
+@keyframes arcade-game-scene-in{from{opacity:0;filter:brightness(1.3) saturate(.8)}to{opacity:1;filter:brightness(1) saturate(1)}}
+@media(prefers-reduced-motion:reduce){body.game-mode .stage{animation:none}}
 /* ORBITAS GEOMETRICAS */

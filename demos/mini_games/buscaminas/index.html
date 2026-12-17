@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d16">
+  <title>Buscaminas &mdash; Arkas Play</title>
+  <link rel="stylesheet" href="../extra-games.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../game-theme.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="game-heading">
+      <a href="../index.html#juegos">&larr; Arkas Arcade</a>
+      <p>ARKAS PLAY <span aria-hidden="true">&#10038;</span> ARCADE</p>
+      <h1 id="gameTitle">Buscaminas</h1>
+      <p id="gameInstructions" class="game-instructions">Descubre las casillas seguras y usa las pistas para encontrar las minas.</p>
+    </header>
+    <section class="game-panel" id="minesPanel" aria-labelledby="gameTitle">
+      <div class="game-hud"><span>MINAS <b id="minesRemaining">10</b></span><span>CASILLAS <b id="minesRevealed">0</b></span></div>
+      <div class="mines-board" id="minesBoard" aria-label="Campo de buscaminas"></div>
+      <p class="game-status" id="minesStatus" role="status" aria-live="polite">Descubre todas las casillas seguras.</p>
+      <div class="game-actions"><button class="primary-button" id="minesFlagMode" type="button" aria-pressed="false">Modo bandera: apagado</button><button id="minesReset" type="button">Nueva partida</button></div>
+      <p class="control-hint">Haz clic para revelar. Usa clic derecho o el modo bandera para marcar una mina.</p>
+    </section>
+  </main>
+  <script src="game.js"></script>
+  <script src="../game-theme.js"></script>
+</body>
+</html>

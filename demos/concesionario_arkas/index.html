@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="Descubre vehículos seleccionados y encuentra tu próximo coche en ARKAS Motor.">
+  <title>ARKAS Motor | Encuentra tu próximo coche</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="topline">Vehículos seleccionados <span>·</span> Transparencia, confianza y carretera</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="ARKAS Motor, inicio">
+      <img src="assets/media/logo_concesionario.png" alt="Logo de ARKAS Motor" onerror="this.hidden=true">
+      <span class="brand-copy"><strong>ARKAS MOTOR</strong><small>Concesionario</small></span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#coches">Vehículos</a>
+      <a href="#ventajas">Por qué ARKAS</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <div class="header-actions">
+      <a class="phone-link" href="tel:+34900123456"><span>☎</span> 900 123 456</a>
+      <div class="settings-wrap">
+        <button class="settings-button" id="settingsToggle" type="button" aria-expanded="false" aria-controls="settingsPanel">⚙ Ajustes</button>
+        <div class="settings-panel" id="settingsPanel" hidden>
+          <strong>Ajustes de demostración</strong>
+          <p>Acceso temporal para gestionar el inventario de vehículos.</p>
+          <button class="settings-admin" id="adminOpen" type="button">Vista de administrador</button>
+        </div>
+      </div>
+      <button class="icon-button" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <video class="hero-media" autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=2000&q=85" aria-label="Video de presentación del concesionario">
+        <source src="assets/media/video_intro_concesionario.mp4" type="video/mp4">
+      </video>
+      <div class="hero-shade"></div>
+      <div class="hero-inner">
+        <div class="eyebrow">Tu próximo coche empieza aquí</div>
+        <h1>Conduce lo que<br>te <em>mueve.</em></h1>
+        <p class="hero-copy">Coches seleccionados, historias nuevas por vivir. Encuentra el vehículo que encaja contigo, con la confianza de un equipo que te acompaña.</p>
+        <div class="hero-buttons">
+          <a class="button" href="#coches">Explorar vehículos <span aria-hidden="true">→</span></a>
+          <a class="button button-outline" href="#contacto">Hablemos</a>
+        </div>
+      </div>
+      <div class="hero-video-note">Tu aventura, a un kilómetro de empezar</div>
+      <div class="hero-stats" aria-label="Datos del concesionario">
+        <div class="hero-stat"><strong>+120</strong><span>coches entregados</span></div>
+        <div class="hero-stat"><strong>4,9/5</strong><span>clientes felices</span></div>
+        <div class="hero-stat"><strong>12 meses</strong><span>de garantía</span></div>
+      </div>
+    </section>
+
+    <section class="quick-facts" aria-label="Ventajas de comprar en ARKAS Motor">
+      <div class="fact"><span class="fact-icon" aria-hidden="true">✓</span><div><strong>Revisados</strong><span>Listos para salir</span></div></div>
+      <div class="fact"><span class="fact-icon" aria-hidden="true">⌂</span><div><strong>Garantía incluida</strong><span>Compra con tranquilidad</span></div></div>
+      <div class="fact"><span class="fact-icon" aria-hidden="true">↗</span><div><strong>Financiación a medida</strong><span>Opciones flexibles</span></div></div>
+      <div class="fact"><span class="fact-icon" aria-hidden="true">♡</span><div><strong>Atención cercana</strong><span>Te asesoramos sin presión</span></div></div>
+    </section>
+
+    <section class="inventory" id="coches">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">Selección ARKAS</div>
+          <h2>Encuentra tu próximo coche</h2>
+          <p>Vehículos revisados y listos para acompañarte.</p>
+        </div>
+        <div class="inventory-count"><strong id="resultCount">8</strong> vehículos disponibles</div>
+      </div>
+      <div class="filter-panel" aria-label="Buscar y filtrar vehículos">
+        <label class="search-wrap">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input class="control" id="searchInput" type="search" placeholder="Buscar marca o modelo..." aria-label="Buscar por marca, modelo o versión">
+        </label>
+        <select class="control" id="categoryFilter" aria-label="Filtrar por categoría">
+          <option value="">Todas las categorías</option>
+          <option>SUV</option><option>Berlina</option><option>Deportivo</option><option>Compacto</option><option>Familiar</option>
+        </select>
+        <select class="control" id="yearFilter" aria-label="Filtrar por año">
+          <option value="">Todos los años</option>
+        </select>
+        <select class="control" id="stateFilter" aria-label="Filtrar por estado">
+          <option value="">Todos los estados</option><option>Ocasión</option><option>Seminuevo</option><option>Nuevo</option>
+        </select>
+        <select class="control" id="sortFilter" aria-label="Ordenar vehículos">
+          <option value="featured">Destacados</option><option value="price-low">Precio: menor a mayor</option><option value="price-high">Precio: mayor a menor</option><option value="year">Más recientes</option>
+        </select>
+        <button class="reset-button" id="resetFilters" type="button">Limpiar filtros</button>
+      </div>
+      <div class="car-grid" id="carGrid" aria-live="polite"></div>
+    </section>
+
+    <section class="trust-band" id="ventajas">
+      <div class="trust-inner">
+        <div><div class="eyebrow">La diferencia ARKAS</div><h2>Comprar bien también<br>es parte del viaje.</h2></div>
+        <div class="trust-item"><b>01</b><div><strong>Revisión completa</strong><span>Cada vehículo pasa un control antes de llegar a ti.</span></div></div>
+        <div class="trust-item"><b>02</b><div><strong>Todo claro</strong><span>Historial y condiciones explicados desde el principio.</span></div></div>
+        <div class="trust-item"><b>03</b><div><strong>A tu ritmo</strong><span>Prueba, compara y decide sin prisas.</span></div></div>
+      </div>
+    </section>
+
+    <section class="contact-strip" id="contacto">
+      <div><h2>¿No encuentras lo que buscas?</h2><p>Cuéntanos qué coche tienes en mente y te ayudamos a encontrarlo.</p></div>
+      <a class="button" href="mailto:hola@arkasmotor.es?subject=Busco%20un%20coche">Cuéntanos qué necesitas <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+
+  <footer><span><strong>ARKAS MOTOR</strong> · Conduce lo que te mueve.</span><span>Demo de concesionario · Imágenes de Unsplash</span></footer>
+
+  <div class="modal-backdrop" id="detailBackdrop" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+      <button class="modal-close" type="button" data-close="detailBackdrop" aria-label="Cerrar detalles">×</button>
+      <div id="detailBody"></div>
+    </section>
+  </div>
+  <div class="modal-backdrop" id="adminBackdrop" hidden>
+    <section class="modal admin-modal" role="dialog" aria-modal="true" aria-labelledby="adminTitle">
+      <button class="modal-close" type="button" data-close="adminBackdrop" aria-label="Cerrar administración">×</button>
+      <h2 class="admin-title" id="adminTitle">Añadir vehículo</h2>
+      <p class="admin-intro">Vista de administrador temporal. Los nuevos vehículos se guardan en este navegador.</p>
+      <form class="admin-form" id="carForm">
+        <label class="form-field">Marca<input class="control" name="make" required placeholder="Ej. Audi"></label>
+        <label class="form-field">Modelo<input class="control" name="model" required placeholder="Ej. Q3"></label>
+        <label class="form-field">Versión<input class="control" name="version" required placeholder="Ej. 35 TDI S tronic"></label>
+        <label class="form-field">Categoría<select class="control" name="category" required><option value="">Selecciona</option><option>SUV</option><option>Berlina</option><option>Deportivo</option><option>Compacto</option><option>Familiar</option></select></label>
+        <label class="form-field">Año<input class="control" name="year" type="number" min="1990" max="2035" required></label>
+        <label class="form-field">Kilómetros<input class="control" name="km" type="number" min="0" required placeholder="Ej. 25000"></label>
+        <label class="form-field">Precio (€)<input class="control" name="price" type="number" min="1" required placeholder="Ej. 28900"></label>
+        <label class="form-field">Estado<select class="control" name="state" required><option>Ocasión</option><option>Seminuevo</option><option>Nuevo</option></select></label>
+        <label class="form-field full">URL de la foto<input class="control" name="image" type="url" required placeholder="https://..."></label>
+        <label class="form-field full">Extras y descripción<textarea class="control" name="extras" required placeholder="Describe equipamiento, motor y otros detalles"></textarea></label>
+        <div class="admin-form-actions"><small>Los datos son de demostración y solo se almacenan localmente (localStorage).</small><button class="button" type="submit">Guardar vehículo</button></div>
+      </form>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status" hidden></div>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>

@@ -4,54 +4,53 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#080a14">
-  <meta name="description" content="Juega a la colección Arkas Arcade: cuatro minijuegos interactivos en tu navegador.">
+  <meta name="description" content="Juega a la colección Arkas Arcade: treinta y dos minijuegos interactivos en tu navegador.">
   <title>Arkas Arcade — Minijuegos</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../../css/theme.css">
+  <script src="../../js/theme.js" defer></script>
 </head>
-<body>
+<body class="arcade-page">
   <header class="arcade-nav">
     <a class="arcade-back" href="../../index.html#plantillas"><span aria-hidden="true">←</span> Volver a plantillas</a>
-    <a class="arcade-brand" href="#inicio" aria-label="Arkas Arcade, inicio">ARKAS<span>PLAY</span></a>
-    <span class="arcade-count"><i></i> 4 JUEGOS</span>
+    <a class="arcade-brand" href="#juegos" aria-label="Arkas Arcade, inicio">ARKAS<span>PLAY</span></a>
+    <span class="arcade-count"><i></i> 33 JUEGOS</span>
   </header>
 
   <main class="arcade-shell" id="inicio">
-    <section class="arcade-hero">
-      <div class="arcade-hero-copy">
-        <p class="arcade-kicker"><span>01</span> ARKAS ARCADE <i></i> COLECCIÓN INTERACTIVA</p>
-        <h1>Una partida<br><em>más.</em></h1>
-        <p class="arcade-intro">Cuatro minijuegos para hacer una pausa, poner a prueba tus reflejos y volver a intentarlo.</p>
-        <a class="arcade-scroll" href="#juegos">ELIGE TU JUEGO <span aria-hidden="true">↓</span></a>
+    <nav class="game-category-nav" id="gameCategoryNav" aria-label="Categorías de juegos">
+      <button type="button" data-category-target="action" aria-pressed="true">Juegos de acción</button>
+      <button type="button" data-category-target="intelligence" aria-pressed="false">Juegos de inteligencia</button>
+      <button type="button" data-category-target="classics" aria-pressed="false">Juegos clásicos</button>
+    </nav>
+
+    <section class="game-player" id="gamePlayer" aria-labelledby="playerTitle" hidden>
+      <div class="game-player-heading">
+        <div>
+          <p class="arcade-kicker"><span>01</span> EN JUEGO</p>
+          <h2 id="playerTitle">Tu partida</h2>
+        </div>
+        <div class="player-actions">
+          <button type="button" id="fullscreenGame" hidden aria-pressed="false">Pantalla completa <span aria-hidden="true">⛶</span></button>
+          <button type="button" id="restartGame">Reiniciar <span aria-hidden="true">↻</span></button>
+          <a href="#juegos">Cambiar de juego <span aria-hidden="true">↓</span></a>
+        </div>
       </div>
-      <div class="arcade-hero-art" aria-hidden="true">
-        <div class="arcade-sun"></div>
-        <div class="arcade-ring arcade-ring-one"></div>
-        <div class="arcade-ring arcade-ring-two"></div>
-        <span class="arcade-hero-block block-purple">✦</span>
-        <span class="arcade-hero-block block-cyan">04</span>
-        <span class="arcade-hero-block block-orange">↗</span>
-        <span class="arcade-hero-note">INSERT<br>COIN <b>↗</b></span>
+      <div class="game-frame-wrap">
+        <iframe id="gameFrame" title="Arkas Arcade" scrolling="no" loading="lazy"></iframe>
       </div>
-      <div class="arcade-hero-index"><span>ARKAS PLAY</span><b>001 — 004</b></div>
+      <p class="game-player-status" id="gameStatus" role="status" aria-live="polite">Selecciona un juego para empezar.</p>
     </section>
 
-    <section class="game-gallery" id="juegos" aria-labelledby="games-title">
-      <div class="game-gallery-heading">
-        <div>
-          <p class="arcade-kicker"><span>02</span> LA COLECCIÓN</p>
-          <h2 id="games-title">Elige tu <em>reto.</em></h2>
-        </div>
-        <p>Cuatro maneras distintas de jugar.<br>¿Cuál va primero?</p>
-      </div>
-
+    <section class="game-gallery" id="juegos" aria-label="Catálogo de minijuegos">
       <div class="game-grid">
         <article class="game-card">
           <div class="game-card-top"><span>01 / COMBINA</span><span class="game-card-mark">✳</span></div>
           <div class="game-art game-art-merge" aria-hidden="true">
-            <span class="game-orbit"></span><i class="merge-ball merge-ball-one">2</i><i class="merge-ball merge-ball-two">4</i><i class="merge-ball merge-ball-three">8</i>
+            <span class="game-orbit"></span><span class="merge-loss-line"></span><span class="merge-combo">COMBO ×2</span><i class="merge-ball merge-ball-one">2</i><i class="merge-ball merge-ball-two">2</i><i class="merge-ball merge-ball-three">4</i>
           </div>
           <div class="game-card-copy"><h3>Fusión de bolas</h3><p>Deja caer, combina y persigue la siguiente puntuación.</p></div>
           <button class="game-play" type="button" data-start-game="merge" aria-pressed="false">Jugar <span aria-hidden="true">↗</span></button>
@@ -60,7 +59,8 @@
         <article class="game-card">
           <div class="game-card-top"><span>02 / SUPERA</span><span class="game-card-mark">◌</span></div>
           <div class="game-art game-art-catch" aria-hidden="true">
-            <span class="maze-ring maze-ring-one"></span><span class="maze-ring maze-ring-two"></span><span class="maze-ring maze-ring-three"></span><i class="maze-ball"></i><b class="maze-target">●</b>
+            <span class="maze-ring maze-ring-one"></span><span class="maze-ring maze-ring-two"></span><span class="maze-ring maze-ring-three"></span>
+            <span class="maze-target">✦</span>
           </div>
           <div class="game-card-copy"><h3>Laberinto circular</h3><p>Guía la esfera, esquiva los muros y encuentra la salida.</p></div>
           <button class="game-play" type="button" data-start-game="catch" aria-pressed="false">Jugar <span aria-hidden="true">↗</span></button>
@@ -69,38 +69,490 @@
         <article class="game-card">
           <div class="game-card-top"><span>03 / ROMPE</span><span class="game-card-mark">▦</span></div>
           <div class="game-art game-art-breaker" aria-hidden="true">
-            <span class="brick brick-one"></span><span class="brick brick-two"></span><span class="brick brick-three"></span><span class="brick brick-four"></span><span class="breaker-ball"></span><span class="breaker-paddle"></span>
+            <span class="brick brick-one"></span><span class="brick brick-two"></span><span class="brick brick-three"></span><span class="brick brick-four"></span><span class="brick brick-five"></span><span class="brick brick-six"></span><span class="brick brick-seven"></span><span class="brick brick-eight"></span><span class="brick brick-nine"></span><span class="brick brick-ten"></span><span class="breaker-paddle"></span>
           </div>
           <div class="game-card-copy"><h3>Rompebloques</h3><p>Controla la pala, devuelve la bola y limpia el tablero.</p></div>
           <button class="game-play" type="button" data-start-game="breaker" aria-pressed="false">Jugar <span aria-hidden="true">↗</span></button>
         </article>
 
         <article class="game-card">
-          <div class="game-card-top"><span>04 / ENCAJA</span><span class="game-card-mark">▧</span></div>
-          <div class="game-art game-art-tetris" aria-hidden="true">
-            <span class="tetris-piece piece-one"></span><span class="tetris-piece piece-two"></span><span class="tetris-piece piece-three"></span><span class="tetris-piece piece-four"></span><span class="tetris-floor"></span>
+          <div class="game-card-top"><span>04 / AGRUPA</span><span class="game-card-mark">◉</span></div>
+          <div class="game-art game-art-bubble" aria-hidden="true">
+            <i></i><i></i><i></i><i></i><i></i><span class="bubble-preview-shot bubble-preview-shot-left"></span><span class="bubble-preview-shot bubble-preview-shot-right"></span><span class="bubble-preview-launcher"></span>
           </div>
-          <div class="game-card-copy"><h3>Caída de bloques</h3><p>Completa filas, ordena las piezas y bate tu récord.</p></div>
+          <div class="game-card-copy"><h3>Burbuja Pop</h3><p>Apunta el lanzador y combina burbujas del mismo color para despejar el tablero.</p></div>
+          <button class="game-play" type="button" data-start-game="bubble" aria-pressed="false">Jugar <span aria-hidden="true">↗</span></button>
+        </article>
+
+        <article class="game-card">
+          <div class="game-card-top"><span>04 / DERRAPA</span><span class="game-card-mark">↗</span></div>
+          <div class="game-art game-art-drift" aria-hidden="true">
+            <span class="drift-skyline"></span><span class="drift-sun"></span>
+            <span class="drift-track-loop"><i></i><b></b></span>
+            <span class="drift-skid-mark drift-skid-mark-one"></span><span class="drift-skid-mark drift-skid-mark-two"></span>
+            <span class="drift-smoke drift-smoke-one"></span><span class="drift-smoke drift-smoke-two"></span><span class="drift-smoke drift-smoke-three"></span>
+            <span class="drift-car-zero"><i></i><b></b><em></em><strong></strong></span>
+            <span class="drift-car-rival"><i></i><b></b><em></em><strong></strong></span>
+            <span class="drift-spark drift-spark-one"></span><span class="drift-spark drift-spark-two"></span><span class="drift-spark drift-spark-three"></span>
+          </div>
+          <div class="game-card-copy"><h3>Drift GP</h3><p>Personaliza tu coche, derrapa y reta hasta a 10 rivales CPU en ocho circuitos.</p></div>
+          <button class="game-play" type="button" data-start-game="drift" aria-pressed="false">Jugar <span aria-hidden="true">↗</span></button>
+        </article>
+
+        <article class="game-card">
+          <div class="game-card-top"><span>05 / SOBREVIVE</span><span class="game-card-mark">⌁</span></div>
+          <div class="game-art game-art-snake" aria-hidden="true">
+            <span class="snake-grid"></span><span class="snake-run"><i class="snake-body snake-body-one"></i><i class="snake-body snake-body-two"></i><i class="snake-body snake-body-three"></i></span><b class="snake-food">◆</b>
+          </div>
+          <div class="game-card-copy"><h3>Snake Neon</h3><p>Recoge energía, crece y evita chocar contigo mismo.</p></div>
+          <button class="game-play" type="button" data-start-game="snake" aria-pressed="false">Jugar <span aria-hidden="true">↗</span></button>
+        </article>
+
+        <article class="game-card">
+          <div class="game-card-top"><span>06 / DEVUELVE</span><span class="game-card-mark">◒</span></div>
+          <div class="game-art game-art-pong" aria-hidden="true">
+            <span class="pong-line"></span><span class="pong-score">0 : 0</span><i class="pong-paddle pong-paddle-left"></i><i class="pong-paddle pong-paddle-right"></i>
+          </div>
+          <div class="game-card-copy"><h3>Pong</h3><p>Devuelve la pelota y gana a la máquina a cinco puntos.</p></div>
+          <button class="game-play" type="button" data-start-game="pong" aria-pressed="false">Jugar <span aria-hidden="true">↗</span></button>
+        </article>
+
+        <article class="game-card">
+          <div class="game-card-top"><span>07 / ARENA RETRO</span><span class="game-card-mark">D</span></div>
+          <div class="game-art game-art-doom" aria-hidden="true">
+            <span class="doom-horizon"></span><span class="doom-target doom-target-one"></span><span class="doom-target doom-target-two"></span><span class="doom-reticle"></span>
+            <span class="doom-title">DOOM</span>
+          </div>
+          <div class="game-card-copy"><h3>Doom</h3><p>Explora una arena retro en primera persona y elimina a todos los objetivos.</p></div>
+          <button class="game-play" type="button" data-start-game="doom" aria-pressed="false">Jugar <span aria-hidden="true">↗</span></button>
+        </article>
+
+        <article class="game-card">
+          <div class="game-card-top"><span>08 / DEFIENDE</span><span class="game-card-mark">✦</span></div>
+          <div class="game-art game-art-invaders" aria-hidden="true">
+            <span class="invader-preview invader-preview-one"></span><span class="invader-preview invader-preview-two"></span><span class="invader-preview invader-preview-three"></span>
+            <span class="invader-preview invader-preview-four"></span><span class="invader-preview invader-preview-five"></span><span class="invader-preview invader-preview-six"></span>
+            <span class="invader-preview-ship"></span>
+          </div>
+          <div class="game-card-copy"><h3>Invasores espaciales</h3><p>Defiende tu nave de una formación alienígena que desciende hacia la base.</p></div>
+          <button class="game-play" type="button" data-start-game="invaders" aria-pressed="false">Jugar <span aria-hidden="true">↗</span></button>
+        </article>
+
+        <article class="game-card">
+          <div class="game-card-top"><span>09 / EXPLORA</span><span class="game-card-mark">⌖</span></div>
+          <div class="game-art game-art-maze-chase" aria-hidden="true">
+            <span class="maze-chase-path"></span><i class="maze-chase-drone"></i><b class="maze-chase-sentry"></b>
+          </div>
+          <div class="game-card-copy"><h3>Laberinto voraz</h3><p>Recolecta todos los núcleos del laberinto mientras evitas a los centinelas.</p></div>
+          <button class="game-play" type="button" data-start-game="maze" aria-pressed="false">Jugar <span aria-hidden="true">↗</span></button>
+        </article>
+
+        <article class="game-card">
+          <div class="game-card-top"><span>10 / VUELA</span><span class="game-card-mark">◇</span></div>
+          <div class="game-art game-art-dragon-sky" aria-hidden="true">
+            <span class="dragon-sky-sun"></span><span class="dragon-sky-cloud dragon-sky-cloud-one"></span>
+            <span class="dragon-sky-cloud dragon-sky-cloud-two"></span><span class="dragon-sky-peaks"></span>
+            <span class="dragon-sky-dragon"></span>
+          </div>
+          <div class="game-card-copy"><h3>Dragon Sky</h3><p>Vuela por cinco reinos, esquiva enemigos y enfréntate al guardián final.</p></div>
+          <button class="game-play" type="button" data-start-game="dragonSky" aria-pressed="false">Jugar <span aria-hidden="true">↗</span></button>
+        </article>
+
+        <article class="game-card">
+          <div class="game-card-top"><span>07 / RECUERDA</span><span class="game-card-mark">▦</span></div>
+          <div class="game-art game-art-memory" aria-hidden="true">
+            <i>✦</i><i class="memory-card-back">?</i><i class="memory-card-back">?</i><i>●</i>
+            <i class="memory-card-back">?</i><i>◆</i><i class="memory-card-back">?</i><i class="memory-card-back">?</i>
+            <i class="memory-card-back">?</i><i>✦</i><i class="memory-card-back">?</i><i>●</i>
+            <i class="memory-card-back">?</i><i class="memory-card-back">?</i><i>◆</i><i class="memory-card-back">?</i>
+          </div>
+          <div class="game-card-copy"><h3>Memoria</h3><p>Encuentra las ocho parejas con el menor número de intentos.</p></div>
+          <button class="game-play" type="button" data-start-game="memory" aria-pressed="false">Jugar <span aria-hidden="true">↗</span></button>
+        </article>
+
+        <article class="game-card">
+          <div class="game-card-top"><span>08 / CONQUISTA</span><span class="game-card-mark">×</span></div>
+          <div class="game-art game-art-tictactoe" aria-hidden="true">
+            <span>×</span><i>○</i><span>×</span><i>○</i><b>×</b><i>○</i><span>○</span><b>×</b><span>×</span>
+          </div>
+          <div class="game-card-copy"><h3>Tres en raya</h3><p>Piensa tus jugadas y reta a una máquina que no se rinde.</p></div>
+          <button class="game-play" type="button" data-start-game="tictactoe" aria-pressed="false">Jugar <span aria-hidden="true">↗</span></button>
+        </article>
+
+        <article class="game-card">
+          <div class="game-card-top"><span>09 / COMBINA</span><span class="game-card-mark">▦</span></div>
+          <div class="game-art game-art-2048" aria-hidden="true">
+            <i>2</i><i></i><i>4</i><i></i>
+            <i></i><i>8</i><i></i><i></i>
+            <i></i><i></i><i>2</i><i></i>
+            <i></i><i></i><i></i><i></i>
+          </div>
+          <div class="game-card-copy"><h3>2048</h3><p>Une fichas iguales, suma potencias y alcanza la casilla 2048.</p></div>
+          <button class="game-play" type="button" data-start-game="2048" aria-pressed="false">Jugar <span aria-hidden="true">↗</span></button>
+        </article>
+
+        <article class="game-card">
+          <div class="game-card-top"><span>10 / GIRA Y ENCAJA</span><span class="game-card-mark">▥</span></div>
+          <div class="game-art game-art-tetris" aria-hidden="true">
+            <div class="tetris-well">
+              <div class="tetris-stack">
+                <i class="tetris-block tetris-block-cyan" style="left:0;bottom:0"></i><i class="tetris-block tetris-block-cyan" style="left:12px;bottom:0"></i><i class="tetris-block tetris-block-cyan" style="left:24px;bottom:0"></i><i class="tetris-block tetris-block-cyan" style="left:36px;bottom:0"></i>
+                <i class="tetris-block tetris-block-orange" style="left:96px;bottom:0"></i><i class="tetris-block tetris-block-orange" style="left:96px;bottom:12px"></i><i class="tetris-block tetris-block-orange" style="left:96px;bottom:24px"></i><i class="tetris-block tetris-block-orange" style="left:84px;bottom:24px"></i>
+                <i class="tetris-block tetris-block-yellow" style="left:48px;bottom:12px"></i><i class="tetris-block tetris-block-yellow" style="left:60px;bottom:12px"></i><i class="tetris-block tetris-block-yellow" style="left:48px;bottom:24px"></i><i class="tetris-block tetris-block-yellow" style="left:60px;bottom:24px"></i>
+                <i class="tetris-block tetris-block-green" style="left:12px;bottom:12px"></i><i class="tetris-block tetris-block-green" style="left:24px;bottom:12px"></i><i class="tetris-block tetris-block-green" style="left:24px;bottom:24px"></i><i class="tetris-block tetris-block-green" style="left:36px;bottom:24px"></i>
+              </div>
+              <div class="tetris-active-piece"><i class="tetris-block tetris-block-purple"></i><i class="tetris-block tetris-block-purple"></i><i class="tetris-block tetris-block-purple"></i><i class="tetris-block tetris-block-purple"></i></div>
+            </div>
+            <div class="tetris-side-panel"><b>NEXT</b><span class="tetris-next-piece"><i></i><i></i><i></i><i></i></span><small>000240</small><small>LINES&nbsp; 04</small></div>
+          </div>
+          <div class="game-card-copy"><h3>Tetris</h3><p>Gira y encaja las piezas; completa líneas antes de que suban.</p></div>
           <button class="game-play" type="button" data-start-game="tetris" aria-pressed="false">Jugar <span aria-hidden="true">↗</span></button>
         </article>
-      </div>
-    </section>
 
-    <section class="game-player" id="gamePlayer" aria-labelledby="playerTitle" hidden>
-      <div class="game-player-heading">
-        <div>
-          <p class="arcade-kicker"><span>03</span> EN JUEGO</p>
-          <h2 id="playerTitle">Tu partida</h2>
-        </div>
-        <div class="player-actions">
-          <button type="button" id="restartGame">Reiniciar <span aria-hidden="true">↻</span></button>
-          <a href="#juegos">Cambiar de juego <span aria-hidden="true">↑</span></a>
-        </div>
+        <article class="game-card">
+          <div class="game-card-top"><span>11 / LLENA Y ELIMINA</span><span class="game-card-mark">▦</span></div>
+          <div class="game-art game-art-block-blast" aria-hidden="true">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          </div>
+          <div class="game-card-copy"><h3>Block Blast</h3><p>Coloca piezas en el tablero y despeja filas y columnas.</p></div>
+          <button class="game-play" type="button" data-start-game="blockblast" aria-pressed="false">Jugar <span aria-hidden="true">↗</span></button>
+        </article>
+
+        <article class="game-card">
+          <div class="game-card-top"><span>12 / DESCUBRE</span><span class="game-card-mark">⌕</span></div>
+          <div class="game-art game-art-mines" aria-hidden="true">
+            <div class="mines-preview-square">
+              <i>1</i><i></i><i>2</i><i></i><i>✹</i><i>1</i><i></i><i>1</i><i></i>
+            </div>
+          </div>
+          <div class="game-card-copy"><h3>Buscaminas</h3><p>Despeja el campo, cuenta las pistas y marca las minas.</p></div>
+          <button class="game-play" type="button" data-start-game="mines" aria-pressed="false">Jugar <span aria-hidden="true">↗</span></button>
+        </article>
+
+        <article class="game-card">
+          <div class="game-card-top"><span>13 / REPITE</span><span class="game-card-mark">◉</span></div>
+          <div class="game-art game-art-simon" aria-hidden="true">
+            <div class="simon-preview-square">
+              <i></i><i></i><i></i><i></i><span class="simon-center"></span>
+            </div>
+          </div>
+          <div class="game-card-copy"><h3>Simon</h3><p>Memoriza la secuencia de luces y repítela sin equivocarte.</p></div>
+          <button class="game-play" type="button" data-start-game="simon" aria-pressed="false">Jugar <span aria-hidden="true">↗</span></button>
+        </article>
+
+        <article class="game-card">
+          <div class="game-card-top"><span>14 / ATRAPA</span><span class="game-card-mark">✦</span></div>
+          <div class="game-art game-art-whack" aria-hidden="true">
+            <svg class="whack-cover-art" viewBox="0 0 520 370" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+              <defs>
+                <linearGradient id="whack-cover-sky" x2="0" y2="1">
+                  <stop stop-color="#93d8e3"/>
+                  <stop offset="1" stop-color="#e1f1c0"/>
+                </linearGradient>
+                <linearGradient id="whack-cover-grass" x2="0" y2="1">
+                  <stop stop-color="#8fcb5f"/>
+                  <stop offset="1" stop-color="#347b47"/>
+                </linearGradient>
+                <radialGradient id="whack-cover-hole">
+                  <stop stop-color="#172519"/>
+                  <stop offset=".72" stop-color="#30291f"/>
+                  <stop offset="1" stop-color="#76523a"/>
+                </radialGradient>
+                <linearGradient id="whack-cover-fur" x2=".8" y2="1">
+                  <stop stop-color="#9a6346"/>
+                  <stop offset="1" stop-color="#593b32"/>
+                </linearGradient>
+                <filter id="whack-cover-shadow" x="-.3" y="-.3" width="1.6" height="1.8">
+                  <feGaussianBlur in="SourceAlpha" stdDeviation="5"/>
+                  <feOffset dy="5"/>
+                  <feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer>
+                  <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+                </filter>
+              </defs>
+              <rect width="520" height="370" fill="url(#whack-cover-sky)"/>
+              <circle cx="74" cy="61" r="27" fill="#ffe58a"/>
+              <path d="M0 164Q76 123 150 157T300 149t220 3v210H0Z" fill="#aed78d"/>
+              <path d="M0 195Q93 158 184 191t166-2q83-40 170 6v175H0Z" fill="url(#whack-cover-grass)"/>
+              <g fill="#e1f49a" opacity=".8">
+                <path d="m43 157 6-14 6 14 14-5-9 12 9 10-15-3-7 13-2-15-14-4z"/>
+                <path d="m464 181 5-12 5 12 12-4-8 10 8 9-13-3-6 12-2-13-12-4z"/>
+              </g>
+              <g fill="url(#whack-cover-hole)" stroke="#b48b58" stroke-width="5">
+                <ellipse cx="92" cy="204" rx="43" ry="19"/>
+                <ellipse cx="260" cy="204" rx="43" ry="19"/>
+                <ellipse cx="428" cy="204" rx="43" ry="19"/>
+                <ellipse cx="92" cy="294" rx="43" ry="19"/>
+                <ellipse cx="260" cy="294" rx="43" ry="19"/>
+                <ellipse cx="428" cy="294" rx="43" ry="19"/>
+                <ellipse cx="92" cy="368" rx="43" ry="19"/>
+                <ellipse cx="260" cy="368" rx="43" ry="19"/>
+                <ellipse cx="428" cy="368" rx="43" ry="19"/>
+              </g>
+              <g class="whack-cover-mole" filter="url(#whack-cover-shadow)">
+                <ellipse cx="260" cy="265" rx="46" ry="40" fill="url(#whack-cover-fur)"/>
+                <circle cx="228" cy="231" r="19" fill="#704737"/>
+                <circle cx="292" cy="231" r="19" fill="#704737"/>
+                <circle cx="228" cy="231" r="10" fill="#eaa49a"/>
+                <circle cx="292" cy="231" r="10" fill="#eaa49a"/>
+                <ellipse cx="260" cy="253" rx="47" ry="43" fill="url(#whack-cover-fur)"/>
+                <ellipse cx="243" cy="251" rx="4" ry="6" fill="#241b1b"/>
+                <ellipse cx="277" cy="251" rx="4" ry="6" fill="#241b1b"/>
+                <ellipse cx="260" cy="269" rx="17" ry="12" fill="#e7b6a0"/>
+                <ellipse cx="260" cy="264" rx="6" ry="4" fill="#61383a"/>
+                <path d="M254 278q6 7 12 0" fill="none" stroke="#432a29" stroke-linecap="round" stroke-width="3"/>
+              </g>
+              <g class="whack-cover-hammer" filter="url(#whack-cover-shadow)" transform="translate(385 64) rotate(28)">
+                <rect x="-7" y="9" width="14" height="81" rx="7" fill="#9b5b32"/>
+                <path d="M-31 3h62v28q0 8-8 8h-46q-8 0-8-8V11q0-8 8-8Z" fill="#d9e2e5" stroke="#596f78" stroke-width="5"/>
+                <path d="M-25 12h50v10h-50Z" fill="#f7fbef"/>
+              </g>
+              <g fill="#2c7140">
+                <path d="M26 333q12-25 23-39 1 24 11 42-16-9-34-3Z"/>
+                <path d="M469 334q10-26 22-41 0 24 10 42-15-10-32-1Z"/>
+              </g>
+            </svg>
+          </div>
+          <div class="game-card-copy"><h3>Golpea al topo</h3><p>Atrapa tantos topos como puedas antes de que acabe el tiempo.</p></div>
+          <button class="game-play" type="button" data-start-game="whack" aria-pressed="false">Jugar <span aria-hidden="true">↗</span></button>
+        </article>
+
+        <article class="game-card">
+          <div class="game-card-top"><span>15 / BATALLA PIRATA</span><span class="game-card-mark">✳</span></div>
+          <div class="game-art game-art-mutiny" aria-hidden="true">
+            <iframe class="game-cover-frame" src="mutiny/index.html?cover=1" loading="lazy" title="" tabindex="-1" aria-hidden="true"></iframe>
+            <div class="pirate-cover-foreground" aria-hidden="true">
+              <img class="pirate-cover-skull" src="mutiny/calavera-pirata.png" alt="">
+              <span class="pirate-bomb pirate-bomb-one"><i></i><b class="pirate-explosion"></b></span>
+              <span class="pirate-bomb pirate-bomb-two"><i></i><b class="pirate-explosion"></b></span>
+              <span class="pirate-bomb pirate-bomb-three"><i></i><b class="pirate-explosion"></b></span>
+            </div>
+            <span class="mutiny-sun"></span>
+            <span class="mutiny-sand"></span>
+            <span class="mutiny-sea"></span>
+            <span class="mutiny-palm mutiny-palm-left">🌴</span>
+            <span class="mutiny-palm mutiny-palm-right">🌴</span>
+            <svg class="mutiny-skull" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg">
+              <g fill="none" stroke="#f5e8ce" stroke-linecap="round" stroke-width="14">
+                <path d="m12 100 156 70M168 100 12 170"/>
+              </g>
+              <g fill="#f5e8ce">
+                <circle cx="9" cy="99" r="10"/><circle cx="171" cy="99" r="10"/>
+                <circle cx="9" cy="171" r="10"/><circle cx="171" cy="171" r="10"/>
+                <path d="M90 20c-37 0-62 27-62 63 0 21 10 34 24 46v27c0 8 6 13 14 13h48c8 0 14-5 14-13v-27c14-12 24-25 24-46 0-36-25-63-62-63Z"/>
+              </g>
+              <path fill="#102b37" d="M54 82c0-11 8-19 19-19 10 0 17 8 17 19s-7 18-17 18c-11 0-19-7-19-18Zm39 0c0-11 7-19 17-19 11 0 19 8 19 19s-8 18-19 18c-10 0-17-7-17-18Zm-9 24-11 20h22Z"/>
+              <path fill="#9e3742" d="M32 62c12-26 32-40 58-40 23 0 43 12 56 34-32 19-78 20-114 6Z"/>
+              <path fill="#f5e8ce" d="M61 139h58v17H61z"/>
+              <path fill="#102b37" d="M75 139h5v17h-5zm17 0h5v17h-5zm17 0h5v17h-5z"/>
+              <path fill="#9e3742" d="m142 53 18 7-17 13z"/>
+            </svg>
+          </div>
+          <div class="game-card-copy"><h3>Pirate King</h3><p>Lidera a tu tripulación, saquea islas y enfréntate a otras bandas.</p></div>
+          <button class="game-play" type="button" data-start-game="mutiny" aria-pressed="false">Jugar <span aria-hidden="true">↗</span></button>
+        </article>
+
+        <article class="game-card">
+          <div class="game-card-top"><span>16 / HOYO A HOYO</span><span class="game-card-mark">⚑</span></div>
+          <div class="game-art game-art-golf" aria-hidden="true">
+            <iframe class="game-cover-frame" src="mini-golf/index.html?cover=1" loading="lazy" title="" tabindex="-1" aria-hidden="true"></iframe>
+          </div>
+          <div class="game-card-copy"><h3>Mini Golf</h3><p>Recorre paisajes, supera hoyos y colecciona pelotas únicas.</p></div>
+          <button class="game-play" type="button" data-start-game="golf" aria-pressed="false">Jugar <span aria-hidden="true">↗</span></button>
+        </article>
+
+        <article class="game-card">
+          <div class="game-card-top"><span>17 / DERRUMBE</span><span class="game-card-mark">◆</span></div>
+          <div class="game-art game-art-mine" aria-hidden="true">
+            <iframe class="game-cover-frame" src="mine/index.html?cover=1" loading="lazy" title="" tabindex="-1" aria-hidden="true"></iframe>
+            <svg class="mine-cover-art" viewBox="0 0 520 370" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="mine-cover-cave" x2="0" y2="1">
+                  <stop stop-color="#29233f"/>
+                  <stop offset="1" stop-color="#10121f"/>
+                </linearGradient>
+                <radialGradient id="mine-cover-glow">
+                  <stop stop-color="#ffd873" stop-opacity=".85"/>
+                  <stop offset="1" stop-color="#ff9e38" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="mine-cover-rock" x2=".8" y2="1">
+                  <stop stop-color="#77618b"/>
+                  <stop offset="1" stop-color="#352944"/>
+                </linearGradient>
+                <filter id="mine-cover-light" x="-.5" y="-.5" width="2" height="2">
+                  <feGaussianBlur stdDeviation="12"/>
+                </filter>
+              </defs>
+              <rect width="520" height="370" fill="url(#mine-cover-cave)"/>
+              <ellipse cx="273" cy="204" rx="162" ry="127" fill="url(#mine-cover-glow)" filter="url(#mine-cover-light)"/>
+              <path d="M0 0h520v112l-58 15-37-35-43 35-38-50-47 57-43-42-49 57-52-43-50 38-42-26-61 25Z" fill="#171626"/>
+              <path d="m0 236 57-24 34 31 49-46 44 31 53-56 46 39 40-45 38 39 58-50 40 33 53-24 68 47v159H0Z" fill="url(#mine-cover-rock)"/>
+              <path d="m0 301 78-18 54 28 54-19 65 21 51-29 63 24 61-20 62 21 32-8v69H0Z" fill="#211e34"/>
+              <path d="M78 311h365" fill="none" stroke="#f1bf69" stroke-opacity=".65" stroke-width="4" stroke-dasharray="14 12"/>
+              <g fill="#72e4dc" stroke="#d7ffec" stroke-width="2">
+                <path d="m154 247 13-27 13 27-13 24z"/>
+                <path d="m367 221 10-22 11 22-11 20z"/>
+              </g>
+              <g transform="translate(255 227)">
+                <path d="m-20 31 5-35 30-11 21 16 7 31z" fill="#f3a83c" stroke="#ffe0a2" stroke-width="3"/>
+                <path d="m-15-5q13-33 42-11" fill="none" stroke="#ffdc79" stroke-width="8" stroke-linecap="round"/>
+                <rect x="-7" y="10" width="8" height="9" rx="3" fill="#27223a"/>
+                <rect x="14" y="10" width="8" height="9" rx="3" fill="#27223a"/>
+                <path d="m5 21 7 2" stroke="#6b3b37" stroke-width="3" stroke-linecap="round"/>
+                <path d="m-25 34 11 13m49-13L23 47" stroke="#b76639" stroke-width="9" stroke-linecap="round"/>
+              </g>
+              <g transform="translate(381 103)" fill="none" stroke="#ffd873" stroke-linecap="round">
+                <path d="M0 22 21 1m-15 0h15v15" stroke-width="6"/>
+                <path d="M21 1 4 18" stroke="#fff1ba" stroke-width="2"/>
+              </g>
+            </svg>
+          </div>
+          <div class="game-card-copy"><h3>Derrumbe</h3><p>Explora las galerías, supera sus niveles y domina los controles.</p></div>
+          <button class="game-play" type="button" data-start-game="mine" aria-pressed="false">Jugar <span aria-hidden="true">↗</span></button>
+        </article>
+
+        <article class="game-card">
+          <div class="game-card-top"><span>18 / PRÓXIMAMENTE</span><span class="game-card-mark">↗</span></div>
+          <div class="game-art" aria-hidden="true"></div>
+          <div class="game-card-copy"><h3>Swing</h3><p>Balancea a Baba Botín, recoge las gemas y llega hasta el cofre.</p></div>
+          <button class="game-play" type="button" data-start-game="swing" aria-pressed="false">Jugar <span aria-hidden="true">↗</span></button>
+        </article>
+
+        <article class="game-card">
+          <div class="game-card-top"><span>19 / DESCIFRA</span><span class="game-card-mark">⌨</span></div>
+          <div class="game-art game-art-wordle" aria-hidden="true">
+            <i class="wordle-tile-absent">C</i><i class="wordle-tile-present">A</i><i class="wordle-tile-correct">S</i><i class="wordle-tile-absent">A</i><i class="wordle-tile-absent">S</i>
+            <i class="wordle-tile-empty"></i><i class="wordle-tile-empty"></i><i class="wordle-tile-empty"></i><i class="wordle-tile-empty"></i><i class="wordle-tile-empty"></i>
+            <i class="wordle-tile-empty"></i><i class="wordle-tile-empty"></i><i class="wordle-tile-empty"></i><i class="wordle-tile-empty"></i><i class="wordle-tile-empty"></i>
+            <i class="wordle-tile-empty"></i><i class="wordle-tile-empty"></i><i class="wordle-tile-empty"></i><i class="wordle-tile-empty"></i><i class="wordle-tile-empty"></i>
+            <i class="wordle-tile-empty"></i><i class="wordle-tile-empty"></i><i class="wordle-tile-empty"></i><i class="wordle-tile-empty"></i><i class="wordle-tile-empty"></i>
+            <i class="wordle-tile-empty"></i><i class="wordle-tile-empty"></i><i class="wordle-tile-empty"></i><i class="wordle-tile-empty"></i><i class="wordle-tile-empty"></i>
+          </div>
+          <div class="game-card-copy"><h3>Palabra oculta</h3><p>Adivina la palabra de cinco letras en seis intentos.</p></div>
+          <button class="game-play" type="button" data-start-game="wordle" aria-pressed="false">Jugar <span aria-hidden="true">↗</span></button>
+        </article>
+
+        <article class="game-card">
+          <div class="game-card-top"><span>SOLITARIO</span><span class="game-card-mark">♠</span></div>
+          <div class="game-art game-art-klondike" aria-hidden="true">
+            <div class="klondike-top-row">
+              <i class="klondike-card klondike-card-back"><span>✦</span></i>
+              <i class="klondike-card klondike-card-face klondike-red"><b>Q</b><span>♥</span><em>♥</em></i>
+              <span class="klondike-foundation">♠</span><span class="klondike-foundation">♥</span><span class="klondike-foundation">♣</span><span class="klondike-foundation">♦</span>
+            </div>
+            <div class="klondike-columns">
+              <div class="klondike-column"><i class="klondike-card klondike-card-face"><b>A</b><span>♠</span><em>♠</em></i></div>
+              <div class="klondike-column"><i class="klondike-card klondike-card-back"><span>✦</span></i><i class="klondike-card klondike-card-face klondike-red"><b>6</b><span>♦</span><em>♦</em></i></div>
+              <div class="klondike-column"><i class="klondike-card klondike-card-back"><span>✦</span></i><i class="klondike-card klondike-card-back"><span>✦</span></i><i class="klondike-card klondike-card-face"><b>J</b><span>♣</span><em>♣</em></i></div>
+              <div class="klondike-column"><i class="klondike-card klondike-card-back"><span>✦</span></i><i class="klondike-card klondike-card-back"><span>✦</span></i><i class="klondike-card klondike-card-back"><span>✦</span></i><i class="klondike-card klondike-card-face klondike-red"><b>9</b><span>♥</span><em>♥</em></i></div>
+              <div class="klondike-column"><i class="klondike-card klondike-card-back"><span>✦</span></i><i class="klondike-card klondike-card-back"><span>✦</span></i><i class="klondike-card klondike-card-back"><span>✦</span></i><i class="klondike-card klondike-card-back"><span>✦</span></i><i class="klondike-card klondike-card-face"><b>8</b><span>♠</span><em>♠</em></i></div>
+              <div class="klondike-column"><i class="klondike-card klondike-card-back"><span>✦</span></i><i class="klondike-card klondike-card-back"><span>✦</span></i><i class="klondike-card klondike-card-back"><span>✦</span></i><i class="klondike-card klondike-card-back"><span>✦</span></i><i class="klondike-card klondike-card-back"><span>✦</span></i><i class="klondike-card klondike-card-face klondike-red"><b>5</b><span>♦</span><em>♦</em></i></div>
+              <div class="klondike-column"><i class="klondike-card klondike-card-back"><span>✦</span></i><i class="klondike-card klondike-card-back"><span>✦</span></i><i class="klondike-card klondike-card-back"><span>✦</span></i><i class="klondike-card klondike-card-back"><span>✦</span></i><i class="klondike-card klondike-card-back"><span>✦</span></i><i class="klondike-card klondike-card-back"><span>✦</span></i><i class="klondike-card klondike-card-face"><b>K</b><span>♣</span><em>♣</em></i></div>
+            </div>
+          </div>
+          <div class="game-card-copy"><h3>Solitario</h3><p>Ordena las cartas por palo y descubre las siete columnas.</p></div>
+          <button class="game-play" type="button" data-start-game="klondike" aria-pressed="false">Jugar <span aria-hidden="true">↗</span></button>
+        </article>
+
+        <article class="game-card">
+          <div class="game-card-top"><span>MAHJONG</span><span class="game-card-mark">萬</span></div>
+          <div class="game-art game-art-mahjong" aria-hidden="true">
+            <i></i><i></i><i></i><i></i>
+            <i></i><i></i><i></i><i></i>
+            <i></i><i></i><i></i><i></i>
+          </div>
+          <div class="game-card-copy"><h3>Mahjong</h3><p>Retira las fichas libres por parejas y despeja el tablero.</p></div>
+          <button class="game-play" type="button" data-start-game="mahjong" aria-pressed="false">Jugar <span aria-hidden="true">↗</span></button>
+        </article>
+
+        <article class="game-card">
+          <div class="game-card-top"><span>SUDOKU</span><span class="game-card-mark">▦</span></div>
+          <div class="game-art game-art-sudoku" aria-hidden="true">
+            <div class="sudoku-preview-square"><i>1</i><i>4</i><i>7</i><i>2</i><i>5</i><i>8</i><i>3</i><i>6</i><i>9</i></div>
+          </div>
+          <div class="game-card-copy"><h3>Sudoku</h3><p>Completa la cuadrícula sin repetir cifras en filas ni columnas.</p></div>
+          <button class="game-play" type="button" data-start-game="sudoku" aria-pressed="false">Jugar <span aria-hidden="true">↗</span></button>
+        </article>
+
+        <article class="game-card">
+          <div class="game-card-top"><span>AJEDREZ</span><span class="game-card-mark">♞</span></div>
+          <div class="game-art game-art-chess" aria-hidden="true">
+            <div class="chess-preview-square">
+              <i>♜</i><i>♞</i><i>♝</i><i>♛</i><i>♚</i><i>♝</i><i>♞</i><i>♜</i>
+              <i>♖</i><i>♘</i><i>♗</i><i>♕</i><i>♔</i><i>♗</i><i>♘</i><i>♖</i>
+              <span class="chess-pawn chess-pawn-top">♟</span><span class="chess-pawn chess-pawn-top">♟</span><span class="chess-pawn chess-pawn-top">♟</span><span class="chess-pawn chess-pawn-top">♟</span><span class="chess-pawn chess-pawn-top">♟</span><span class="chess-pawn chess-pawn-top">♟</span><span class="chess-pawn chess-pawn-top">♟</span><span class="chess-pawn chess-pawn-top">♟</span>
+              <span class="chess-pawn chess-pawn-bottom">♟</span><span class="chess-pawn chess-pawn-bottom">♟</span><span class="chess-pawn chess-pawn-bottom">♟</span><span class="chess-pawn chess-pawn-bottom">♟</span><span class="chess-pawn chess-pawn-bottom">♟</span><span class="chess-pawn chess-pawn-bottom">♟</span><span class="chess-pawn chess-pawn-bottom">♟</span><span class="chess-pawn chess-pawn-bottom">♟</span>
+            </div>
+          </div>
+          <div class="game-card-copy"><h3>Ajedrez</h3><p>Juega por turnos, captura piezas y protege al rey.</p></div>
+          <button class="game-play" type="button" data-start-game="chess" aria-pressed="false">Jugar <span aria-hidden="true">↗</span></button>
+        </article>
+
+        <article class="game-card">
+          <div class="game-card-top"><span>CRUZA PALABRAS</span><span class="game-card-mark">✚</span></div>
+          <div class="game-art game-art-crosswords" aria-hidden="true">
+            <i>P</i><i>E</i><i>R</i><i>A</i><i></i>
+            <i>F</i><i>L</i><i>O</i><i>T</i><i>A</i>
+            <i>N</i><i>O</i><i>C</i><i>H</i><i>E</i>
+            <i>P</i><i>L</i><i>A</i><i>T</i><i>O</i>
+          </div>
+          <div class="game-card-copy"><h3>Palabras cruzadas</h3><p>Descifra palabras y colócalas para que se crucen en el tablero.</p></div>
+          <button class="game-play" type="button" data-start-game="crosswords" aria-pressed="false">Jugar <span aria-hidden="true">↗</span></button>
+        </article>
+
+        <article class="game-card">
+          <div class="game-card-top"><span>BUSCA PALABRAS</span><span class="game-card-mark">⌕</span></div>
+          <div class="game-art game-art-wordsearch" aria-hidden="true">
+            <i>G</i><i>A</i><i>T</i><i>O</i><i>R</i><i>S</i>
+            <i>L</i><i>U</i><i>N</i><i>A</i><i>E</i><i>O</i>
+            <i>C</i><i>A</i><i>S</i><i>A</i><i>L</i><i>P</i>
+            <i>N</i><i>U</i><i>B</i><i>E</i><i>F</i><i>L</i>
+            <i>S</i><i>O</i><i>L</i><i>R</i><i>O</i><i>R</i>
+            <i>A</i><i>M</i><i>I</i><i>G</i><i>O</i><i>S</i>
+          </div>
+          <div class="game-card-copy"><h3>Sopa de letras</h3><p>Encuentra todas las palabras escondidas en la cuadrícula.</p></div>
+          <button class="game-play" type="button" data-start-game="wordsearch" aria-pressed="false">Jugar <span aria-hidden="true">↗</span></button>
+        </article>
+
+        <article class="game-card">
+          <div class="game-card-top"><span>RESUELVE LAS PISTAS</span><span class="game-card-mark">▦</span></div>
+          <div class="game-art game-art-crossword" aria-hidden="true">
+            <i>A</i><i>M</i><i>O</i><i>R</i>
+            <i>M</i><i>O</i><i>R</i><i>A</i>
+            <i>O</i><i>R</i><i>A</i><i>R</i>
+            <i>R</i><i>A</i><i>R</i><i>A</i>
+          </div>
+          <div class="game-card-copy"><h3>Crucigrama</h3><p>Resuelve las pistas y completa las palabras que se cruzan.</p></div>
+          <button class="game-play" type="button" data-start-game="crossword" aria-pressed="false">Jugar <span aria-hidden="true">↗</span></button>
+        </article>
+
+        <article class="game-card">
+          <div class="game-card-top"><span>COLOREA POR NÚMEROS</span><span class="game-card-mark">▧</span></div>
+          <div class="game-art game-art-colorbynumber" aria-hidden="true">
+            <i>1</i><i>1</i><i>2</i><i>2</i><i>1</i><i>1</i>
+            <i>1</i><i>2</i><i>2</i><i>2</i><i>2</i><i>1</i>
+            <i>2</i><i>2</i><i>3</i><i>3</i><i>2</i><i>2</i>
+            <i>1</i><i>2</i><i>2</i><i>3</i><i>2</i><i>1</i>
+            <i>1</i><i>1</i><i>4</i><i>4</i><i>1</i><i>1</i>
+            <i>1</i><i>4</i><i>4</i><i>4</i><i>4</i><i>1</i>
+          </div>
+          <div class="game-card-copy"><h3>Pintar por número</h3><p>Elige un color y pinta cada casilla según su número.</p></div>
+          <button class="game-play" type="button" data-start-game="colorbynumber" aria-pressed="false">Jugar <span aria-hidden="true">↗</span></button>
+        </article>
+
+        <article class="game-card game-card--ice">
+          <div class="game-card-top"><span>NUEVO MINIJUEGO</span><span class="game-card-mark" aria-hidden="true">❄</span></div>
+          <div class="game-art game-art-ice" aria-hidden="true"><span>ICE</span></div>
+          <div class="game-card-copy"><h3>Ice</h3><p>Una nueva aventura helada. Próximamente.</p></div>
+          <button class="game-play" type="button" data-start-game="ice" aria-pressed="false">Jugar <span aria-hidden="true">↗</span></button>
+        </article>
       </div>
-      <div class="game-frame-wrap">
-        <iframe id="gameFrame" title="Arkas Arcade" allow="fullscreen" loading="lazy"></iframe>
-      </div>
-      <p class="game-player-status" id="gameStatus" role="status" aria-live="polite">Selecciona un juego para empezar.</p>
     </section>
 
     <footer class="arcade-footer"><a class="arcade-brand" href="../../index.html#inicio">ARKAS<span>PLAY</span></a><span>HECHO PARA JUGAR <b>✳</b> ARKAS TEMPLATES</span></footer>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d16">
+  <title>Tres en raya &mdash; Arkas Play</title>
+  <link rel="stylesheet" href="../extra-games.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../game-theme.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="game-heading">
+      <a href="../index.html#juegos">&larr; Arkas Arcade</a>
+      <p>ARKAS PLAY <span aria-hidden="true">&#10038;</span> ARCADE</p>
+      <h1 id="gameTitle">Tres en raya</h1>
+      <p id="gameInstructions" class="game-instructions">Alinea tres X antes de que la m&#225;quina consiga tres O.</p>
+    </header>
+    <section class="game-panel" id="tictactoePanel" aria-labelledby="gameTitle">
+      <div class="game-hud"><span>VICTORIAS <b id="tttWins">0</b></span><span>EMPATES <b id="tttDraws">0</b></span><span>RIVAL <b id="tttLosses">0</b></span></div>
+      <div class="tic-tac-toe-board" id="ticTacToeBoard" aria-label="Tablero de tres en raya"></div>
+      <p class="game-status" id="tttStatus" role="status" aria-live="polite">Tu turno: juega con X.</p>
+      <div class="game-actions"><button class="primary-button" id="tttReset" type="button">Nueva partida</button></div>
+      <p class="control-hint">El rival responde con O. ¡Intenta conseguir tres en línea!</p>
+    </section>
+  </main>
+  <script src="game.js"></script>
+  <script src="../game-theme.js"></script>
+</body>
+</html>

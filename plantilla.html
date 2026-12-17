@@ -9,9 +9,13 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <script src="js/template-order.js" defer></script>
     <script src="js/i18n.js" defer></script>
+    <script src="js/template-animations.js" defer></script>
     <script src="js/plantilla.js" defer></script>
     <script src="js/demo-transition.js" defer></script>
+    <script src="js/theme.js" defer></script>
 </head>
 <body class="viewer-page">
     <div class="viewer-shell" id="viewer-main">
@@ -36,6 +40,10 @@
                     <button class="viewer-control" id="next-demo" type="button" aria-label="Siguiente demo" data-i18n-aria="nextDemo">→</button>
                 </div>
             </div>
+            <button class="theme-toggle viewer-theme-toggle" type="button" data-theme-toggle aria-pressed="false">
+                <span data-theme-icon aria-hidden="true">☾</span>
+                <span data-theme-label>Tema oscuro</span>
+            </button>
             <button class="viewer-control viewer-fullscreen button-demo" id="fullscreen-button" type="button" aria-label="Ver demo en pantalla completa" data-i18n-aria="fullscreen">
                 <span aria-hidden="true">⛶</span>
                 <span data-i18n="fullscreenButton">Pantalla completa</span>

@@ -176,7 +176,7 @@ function hexToRgba(hex,alpha=1){
 }
 
 function getEffectHueRotation(key=current){
-  if(["particles","bubbles","waves","grid","sunset","network","ocean","sakura","prism","orbits","tetris","merge","catch"].includes(key))
+  if(["particles","bubbles","waves","grid","sunset","network","ocean","sakura","prism","orbits","drift","merge","catch"].includes(key))
     return 0;
   const settings=getEffectSettings(key);
   const baseHue=hexToHue(customizationDefaults[key].color);
@@ -210,7 +210,7 @@ function renderCustomizationControls(){
   const settings=getEffectSettings();
   const effectOptions=customizationOptions[current];
   const controls=[
-    ...("color" in settings&&current!=="merge"&&current!=="tetris"?[
+    ...("color" in settings&&current!=="merge"?[
       {key:"color",label:"Color principal",type:"color"},
       {key:"secondaryColor",label:"Color secundario",type:"color"}
     ]:[]),
@@ -327,7 +327,7 @@ function randomizeCurrentCustomization(){
   const settings=getEffectSettings();
   const hue=Math.floor(Math.random()*360);
   const separation=100+Math.floor(Math.random()*100);
-  if("color" in settings&&current!=="merge"&&current!=="tetris"){
+  if("color" in settings&&current!=="merge"){
     settings.color=hslToHex(hue,.8,.58);
     settings.secondaryColor=hslToHex((hue+separation)%360,.78,.66);
   }
@@ -366,7 +366,7 @@ function updateCustomizationOverlay(){
   }
   const hasCustomColors=
     "color" in settings&&
-    !["particles","bubbles","waves","grid","network","ocean","sakura","orbits","tetris"].includes(current);
+    !["particles","bubbles","waves","grid","network","ocean","sakura","orbits","drift"].includes(current);
   customColorOverlay.hidden=!hasCustomColors;
 }
 
@@ -408,8 +408,8 @@ function setEffect(key){
     resetCatchDodgeGame();
   if(key==="breaker")
     resetBlockBreaker();
-  if(key==="tetris")
-    resetTetrisGame();
+  if(key==="drift")
+    resetDriftGame();
   updatePageAtmosphere();
   updateCustomizationOverlay();
   updateCanvasFilter();
@@ -557,7 +557,7 @@ const gameModeNames={
   merge:"Fusión de bolas",
   catch:"Laberinto circular",
   breaker:"Rompebloques",
-  tetris:"Caída de bloques"
+  drift:"Drift GP"
 };
 const requestedGame=new URLSearchParams(window.location.search).get("game");
 if(Object.hasOwn(gameModeNames,requestedGame)){

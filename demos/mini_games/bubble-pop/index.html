@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#20153c">
+  <title>Burbuja Pop — Arkas Play</title>
+  <link rel="stylesheet" href="../extra-games.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../game-theme.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="game-heading">
+      <a href="../index.html#juegos">&larr; Arkas Arcade</a>
+      <p>ARKAS PLAY <span aria-hidden="true">&#10038;</span> ARCADE</p>
+      <h1>Burbuja Pop</h1>
+      <p class="game-instructions">Supera tableros cambiantes y esquiva los circuitos espirales que avanzan hacia el lanzador.</p>
+    </header>
+    <section class="game-panel bubble-panel" aria-label="Lanzador de burbujas">
+      <div class="bubble-hud">
+        <span>NIVEL <strong id="bubbleLevel">1</strong></span>
+        <span>PUNTOS <strong id="bubbleScore">0</strong></span>
+      </div>
+      <canvas id="bubbleCanvas" width="760" height="560" tabindex="0" aria-label="Lanzador de burbujas. Apunta con el ratón o usa las flechas y espacio para disparar."></canvas>
+      <p class="game-status bubble-status" id="bubbleStatus" role="status" aria-live="polite">Apunta al grupo y dispara una burbuja.</p>
+      <div class="game-actions bubble-actions">
+        <button class="primary-button" id="bubbleFire" type="button">Disparar</button>
+        <button id="bubbleRestart" type="button">Nueva partida</button>
+      </div>
+      <div class="bubble-controls" aria-label="Controles táctiles">
+        <button type="button" data-bubble-key="ArrowLeft" aria-label="Apuntar a la izquierda">◀</button>
+        <button type="button" data-bubble-key="space" aria-label="Disparar">●</button>
+        <button type="button" data-bubble-key="ArrowRight" aria-label="Apuntar a la derecha">▶</button>
+      </div>
+      <p class="control-hint">Mueve el ratón para apuntar · ← → ajusta la dirección · Espacio o clic dispara.</p>
+    </section>
+  </main>
+  <script src="game.js"></script>
+  <script src="../game-theme.js"></script>
+</body>
+</html>

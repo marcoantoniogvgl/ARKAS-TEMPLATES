@@ -1,0 +1,189 @@
+.theme-toggle {
+  display: inline-flex;
+  min-height: 38px;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 0 11px;
+  border: 1px solid var(--border, var(--arcade-line));
+  border-radius: 4px;
+  background: var(--white, var(--arcade-ink));
+  color: var(--black, var(--arcade-text));
+  font: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color .2s ease, background .2s ease, border-color .2s ease, transform .2s ease;
+}
+
+.theme-toggle:hover {
+  border-color: var(--green, var(--arcade-cyan));
+  transform: translateY(-1px);
+}
+
+.theme-toggle [data-theme-icon] {
+  color: var(--green, var(--arcade-cyan));
+  font-size: 15px;
+}
+
+.navbar-tools {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --white: #101512;
+  --black: #eef4f0;
+  --green: #42bd84;
+  --dark-green: #55d397;
+  --gold: #e6c45f;
+  --light: #171e1a;
+  --gray: #a4b0a9;
+  --border: #2a352e;
+}
+
+:root[data-theme="dark"] body {
+  background: var(--white);
+  color: var(--black);
+  transition: background-color .25s ease, color .25s ease;
+}
+
+:root[data-theme="dark"] .navbar {
+  background: rgba(16, 21, 18, .94);
+}
+
+:root[data-theme="dark"] .nav-button {
+  background: #e9f1ec;
+  color: #101512;
+}
+
+:root[data-theme="dark"] .nav-button:hover {
+  background: var(--green);
+  color: #07120c;
+}
+
+:root[data-theme="dark"] .nav-button.button-demo:hover,
+:root[data-theme="dark"] .nav-button.button-demo:focus-visible {
+  background: transparent;
+}
+
+:root[data-theme="dark"] .button-primary {
+  color: #07120c;
+}
+
+:root[data-theme="dark"] .button-demo:hover,
+:root[data-theme="dark"] .button-demo:focus-visible {
+  color: #07120c;
+}
+
+:root[data-theme="dark"] .language-toggle,
+:root[data-theme="dark"] .language-menu {
+  border-color: var(--border);
+  background: #151c18;
+  color: var(--black);
+}
+
+:root[data-theme="dark"] .language-option {
+  color: var(--black);
+}
+
+:root[data-theme="dark"] .language-option:hover,
+:root[data-theme="dark"] .language-option[aria-pressed="true"] {
+  background: #202b24;
+  color: var(--green);
+}
+
+:root[data-theme="dark"] .nav-menu.mobile-active {
+  border-color: var(--border);
+  background: #101512;
+}
+
+:root[data-theme="dark"] .nav-menu.mobile-active a {
+  border-color: var(--border);
+}
+
+:root[data-theme="dark"] .template-card {
+  border-color: var(--border);
+  background: #151b18;
+}
+
+:root[data-theme="dark"] .template-filter-toggle,
+:root[data-theme="dark"] .template-show-all {
+  border-color: var(--border);
+  background: #151c18;
+  color: var(--black);
+}
+
+:root[data-theme="dark"] .template-filter-toggle:hover,
+:root[data-theme="dark"] .template-show-all:hover {
+  border-color: var(--green);
+  background: #202b24;
+  color: #78dfa9;
+}
+
+:root[data-theme="dark"] .template-details h3,
+:root[data-theme="dark"] .category-card h3,
+:root[data-theme="dark"] .process-step h3,
+:root[data-theme="dark"] .cta h2,
+:root[data-theme="dark"] .section-header h2,
+:root[data-theme="dark"] .process h2 {
+  color: var(--black);
+}
+
+:root[data-theme="dark"] .category-card {
+  border-color: var(--border);
+  background: #151b18;
+  color: var(--black);
+}
+
+:root[data-theme="dark"] .template-category-button.active,
+:root[data-theme="dark"] .template-category-group:hover .template-category-button,
+:root[data-theme="dark"] .template-category-group:focus-within .template-category-button {
+  border-color: #34443a;
+  background: #202b24;
+  color: #78dfa9;
+}
+
+:root[data-theme="dark"] .template-category-option:hover,
+:root[data-theme="dark"] .template-category-option:focus-visible,
+:root[data-theme="dark"] .template-category-option[aria-pressed="true"] {
+  background: #202b24;
+  color: #78dfa9;
+}
+
+:root[data-theme="dark"] .template-category-ripple {
+  background: rgba(66, 189, 132, .22);
+}
+
+:root[data-theme="dark"] .about {
+  background: #080b09;
+  color: #f5f7f5;
+}
+
+:root[data-theme="dark"] .about h2 {
+  color: #f5f7f5;
+}
+
+:root[data-theme="dark"] footer {
+  background: #070a08;
+}
+
+:root[data-theme="dark"] .cta .button-secondary {
+  border-color: var(--border);
+  color: var(--black);
+}
+
+@media (max-width: 700px) {
+  .theme-toggle {
+    min-height: 34px;
+    gap: 5px;
+    padding: 0 8px;
+    font-size: 10px;
+  }
+
+  .navbar-tools { gap: 5px; }
+  .navbar-tools .theme-toggle [data-theme-label] { display: none; }
+}

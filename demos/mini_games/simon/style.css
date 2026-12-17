@@ -1,0 +1,11 @@
+.simon-board { display: grid; width: min(100%, 340px); aspect-ratio: 1; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 20px auto; }
+.simon-board button { border: 2px solid rgba(255,255,255,.1); cursor: pointer; transition: filter .12s, transform .12s, box-shadow .12s; }
+.simon-board button:nth-child(1) { border-radius: 100% 12px 12px 12px; background: #16875d; }
+.simon-board button:nth-child(2) { border-radius: 12px 100% 12px 12px; background: #a83d51; }
+.simon-board button:nth-child(3) { border-radius: 12px 12px 12px 100%; background: #b28a2f; }
+.simon-board button:nth-child(4) { border-radius: 12px 12px 100% 12px; background: #3a66a1; }
+.simon-board button:hover { filter: brightness(1.2); }
+.simon-board button.is-lit { filter: brightness(1.9); transform: scale(.97); box-shadow: 0 0 32px currentColor; }
+@media (min-width: 760px) and (min-height: 800px) {
+.simon-board { width: min(50vh, 450px); margin-block: 10px; }
+}

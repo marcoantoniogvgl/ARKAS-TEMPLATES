@@ -1,0 +1,18 @@
+.invaders-panel { display: grid; justify-items: center; gap: 8px; }
+.invaders-hud { display: flex; width: min(100%, 960px); justify-content: space-between; gap: 12px; color: #b7d5da; font-size: 10px; font-weight: 850; letter-spacing: .14em; }
+.invaders-hud strong { margin-left: 5px; color: #7ef0d2; font-size: 15px; }
+#invadersCanvas { width: min(100%, 960px); aspect-ratio: 8 / 5; border: 1px solid #67e9d277; border-radius: 7px; background: #07131d; image-rendering: pixelated; }
+.invaders-status { width: min(100%, 960px); margin: 3px 0; color: #c3d9dc; }
+.invaders-actions { flex-wrap: wrap; }
+.invaders-actions .primary-button { border-color: #56d9bd; background: #56d9bd; color: #08201c; }
+.invaders-controls { display: grid; grid-template-columns: repeat(3, 54px); gap: 7px; }
+.invaders-controls button { min-height: 38px; border: 1px solid #72dfc366; border-radius: 7px; background: #0e2d38; color: #c5fff2; font-weight: 900; touch-action: none; }
+.invaders-controls button:active { background: #1b6c66; }
+.arcade-board-area #invadersCanvas { width: min(100%, 1100px); max-height: 84dvh; }
+.arcade-game-sidebar .invaders-hud { flex-direction: column; gap: 8px; }
+.arcade-game-sidebar .invaders-actions { display: grid; grid-template-columns: 1fr; }
+.arcade-game-sidebar .invaders-controls { grid-template-columns: repeat(3,minmax(32px,1fr)); }
+@media (max-width: 700px) {
+  .invaders-controls { grid-template-columns: repeat(3,minmax(45px,1fr)); width: min(100%,220px); }
+  .arcade-board-area #invadersCanvas { max-height: 65dvh; }
+}

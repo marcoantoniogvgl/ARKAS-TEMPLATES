@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d16">
+  <title>Sopa de letras — Arkas Play</title>
+  <link rel="stylesheet" href="../extra-games.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../game-theme.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="game-heading">
+      <a href="../index.html#juegos">&larr; Arkas Arcade</a>
+      <p>ARKAS PLAY <span aria-hidden="true">&#10038;</span> ARCADE</p>
+      <h1>Sopa de letras</h1>
+      <p class="game-instructions">Selecciona la primera y la última letra de cada palabra.</p>
+    </header>
+    <section class="game-panel word-search-panel" aria-label="Sopa de letras">
+      <p class="game-status word-search-status" id="wordSearchStatus" role="status" aria-live="polite">
+        Encuentra las palabras del nivel en la cuadrícula.
+      </p>
+      <div class="word-search-board" id="wordSearchBoard" role="grid" aria-label="Cuadrícula de letras"></div>
+      <ul class="word-search-list" id="wordSearchList" aria-label="Palabras por encontrar"></ul>
+      <div class="game-actions word-search-actions">
+        <label for="wordSearchLevel">Nivel
+          <select id="wordSearchLevel"></select>
+        </label>
+        <button id="wordSearchReset" type="button">Mezclar tablero</button>
+        <button class="primary-button" id="wordSearchNext" type="button">Siguiente nivel</button>
+      </div>
+    </section>
+  </main>
+  <script src="game.js"></script>
+  <script src="../game-theme.js"></script>
+</body>
+</html>

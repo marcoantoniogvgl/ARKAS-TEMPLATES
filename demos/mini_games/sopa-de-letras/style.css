@@ -1,0 +1,44 @@
+.word-search-panel { flex-direction: column; gap: 12px; }
+.word-search-status { max-width: 500px; }
+.word-search-board {
+  display: grid;
+  width: min(92vw, 76dvh, 760px);
+  aspect-ratio: 1;
+  grid-template-columns: repeat(var(--word-search-size, 12), minmax(0, 1fr));
+  gap: clamp(2px, .7vmin, 7px);
+}
+.word-search-cell {
+  display: grid;
+  min-width: 0;
+  aspect-ratio: 1;
+  place-items: center;
+  border: 1px solid color-mix(in srgb, var(--arcade-accent) 25%, #ffffff2a);
+  border-radius: clamp(3px, .8vmin, 9px);
+  background: color-mix(in srgb, #101526 76%, var(--arcade-accent));
+  color: #f7f8ff;
+  font-size: clamp(11px, 3.4vmin, 31px);
+  font-weight: 850;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: background .15s ease, border-color .15s ease, scale .15s ease;
+}
+.word-search-cell:hover,
+.word-search-cell[data-selected="true"] { border-color: var(--arcade-accent); background: color-mix(in srgb, var(--arcade-accent) 65%, #172136); }
+.word-search-cell[data-found="true"] { border-color: #7cf0b7; background: #247855; color: #fff; }
+.word-search-list { display: grid; width: min(100%, 270px); grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; margin: 0; padding: 0; list-style: none; }
+.word-search-list li { padding: 6px 9px; border: 1px solid #ffffff24; border-radius: 8px; color: color-mix(in srgb, currentColor 78%, transparent); font-size: 11px; font-weight: 800; text-align: center; }
+.word-search-list li[data-found="true"] { border-color: #72dfa6; color: #78e8ad; text-decoration: line-through; }
+.word-search-actions { align-items: stretch; flex-direction: column; }
+.word-search-actions label { display: grid; gap: 5px; color: color-mix(in srgb, currentColor 76%, transparent); font-size: 10px; font-weight: 800; }
+.word-search-actions select { min-height: 36px; padding: 0 9px; border: 1px solid #ffffff30; border-radius: 8px; background: color-mix(in srgb, #111526 78%, var(--arcade-accent)); color: #fff; font: inherit; }
+.word-search-actions button { min-height: 36px; }
+.word-search-actions button:disabled { opacity: .48; cursor: not-allowed; }
+@media (max-width: 720px) {
+  .word-search-panel { gap: 6px; }
+  .word-search-board { width: min(88vw, 62dvh, 600px); gap: 2px; }
+  .word-search-list { width: min(100%, 220px); gap: 4px; }
+  .word-search-list li { padding: 3px 6px; font-size: 9px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .word-search-cell { transition: none; }
+}

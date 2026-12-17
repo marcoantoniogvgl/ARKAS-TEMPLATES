@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081923">
+  <title>Invasores espaciales — Arkas Play</title>
+  <link rel="stylesheet" href="../extra-games.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../game-theme.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="game-heading">
+      <a href="../index.html#juegos">&larr; Arkas Arcade</a>
+      <p>ARKAS PLAY <span aria-hidden="true">&#10038;</span> CLÁSICOS</p>
+      <h1>Invasores espaciales</h1>
+      <p class="game-instructions">Defiende tu nave y detén la formación antes de que alcance la base.</p>
+    </header>
+    <section class="game-panel invaders-panel" aria-label="Defensa espacial">
+      <div class="invaders-hud">
+        <span>OLEADA <strong id="invadersWave">1</strong></span>
+        <span>PUNTOS <strong id="invadersScore">0</strong></span>
+        <span>V-IDAS <strong id="invadersLives">3</strong></span>
+      </div>
+      <canvas id="invadersCanvas" width="960" height="600" tabindex="0" aria-label="Campo de defensa espacial. Usa las flechas para moverte y espacio para disparar."></canvas>
+      <p class="game-status invaders-status" id="invadersStatus" role="status" aria-live="polite">La formación se acerca. ¡Defiende la base!</p>
+      <div class="game-actions invaders-actions">
+        <button class="primary-button" id="invadersFire" type="button">Disparar</button>
+        <button id="invadersRestart" type="button">Nueva partida</button>
+      </div>
+      <div class="invaders-controls" aria-label="Controles táctiles">
+        <button type="button" data-invaders-key="ArrowLeft" aria-label="Mover a la izquierda">◀</button>
+        <button type="button" data-invaders-key="space" aria-label="Disparar">●</button>
+        <button type="button" data-invaders-key="ArrowRight" aria-label="Mover a la derecha">▶</button>
+      </div>
+      <p class="control-hint">← → para moverte · Espacio para disparar · También puedes usar los controles táctiles.</p>
+    </section>
+  </main>
+  <script src="game.js"></script>
+  <script src="../game-theme.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10251d">
+  <title>Clásicos de Windows — Arkas Play</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../game-theme.css">
+</head>
+<body>
+  <main class="classic-shell">
+    <header class="classic-header">
+      <a class="classic-back" href="../index.html#juegos">&larr; Arkas Arcade</a>
+      <div class="classic-title">
+        <p>ARKAS PLAY <span aria-hidden="true">✦</span> CLÁSICOS</p>
+        <h1 id="classicTitle">Juego clásico</h1>
+      </div>
+      <button class="classic-new-game" id="classicNewGame" type="button">Nueva partida <span aria-hidden="true">↻</span></button>
+    </header>
+    <p class="classic-status" id="classicStatus" role="status" aria-live="polite"></p>
+    <section class="classic-board" id="classicBoard" aria-label="Tablero del juego"></section>
+    <div class="classic-controls" id="classicControls"></div>
+  </main>
+  <script src="shared.js"></script>
+  <script src="cards.js"></script>
+  <script src="mahjong.js"></script>
+  <script src="sudoku.js"></script>
+  <script src="chess.js"></script>
+  <script src="launcher.js"></script>
+  <script src="../game-theme.js"></script>
+</body>
+</html>

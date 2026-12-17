@@ -1,0 +1,16 @@
+.maze-panel { display: grid; justify-items: center; gap: 8px; }
+.maze-hud { display: flex; width: min(100%, 608px); justify-content: space-between; gap: 12px; color: #c9c4ef; font-size: 10px; font-weight: 850; letter-spacing: .14em; }
+.maze-hud strong { margin-left: 5px; color: #ffc96f; font-size: 15px; }
+#mazeCanvas { width: min(100%, 608px); aspect-ratio: 19 / 15; border: 1px solid #a68cff77; border-radius: 8px; background: #101028; image-rendering: pixelated; }
+.maze-status { width: min(100%, 608px); margin: 3px 0; color: #d7d2ef; }
+.maze-controls { display: grid; grid-template-columns: repeat(4, 48px); gap: 6px; }
+.maze-controls button { min-height: 36px; border: 1px solid #a68cff66; border-radius: 8px; background: #29254d; color: #eee8ff; font-weight: 900; touch-action: none; }
+.maze-controls button:active { background: #55418e; }
+.arcade-board-area #mazeCanvas { width: min(100%, 76dvh, 750px); max-height: 82dvh; }
+.arcade-game-sidebar .maze-hud { flex-direction: column; gap: 8px; }
+.arcade-game-sidebar .maze-actions { display: grid; }
+.arcade-game-sidebar .maze-controls { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 700px) {
+  .maze-controls { grid-template-columns: repeat(4, minmax(38px, 1fr)); width: min(100%,220px); }
+  .arcade-board-area #mazeCanvas { width: min(100%, 58dvh); }
+}

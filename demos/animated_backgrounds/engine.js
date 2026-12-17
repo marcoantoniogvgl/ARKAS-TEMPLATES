@@ -110,8 +110,8 @@ function resize(){
   if(current === "breaker")
     resizeBlockBreaker();
 
-  if(current === "tetris")
-    resizeTetrisGame();
+  if(current === "drift")
+    resizeDriftGame();
 }
 
 
@@ -532,8 +532,8 @@ function animate(
   if(current==="breaker")
     drawBlockBreaker(dt);
 
-  if(current==="tetris")
-    drawTetrisGame(dt);
+  if(current==="drift")
+    drawDriftGame(dt);
 
   animation=0;
   scheduleAnimation();

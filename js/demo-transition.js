@@ -4,23 +4,26 @@
     const storageKey = "arkas-demo-transition";
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const demoInfo = {
-        instituto: { title: { es: "Plantilla Instituto", en: "Institute Template", de: "Institut-Vorlage", it: "Template Istituto", fr: "Modèle Institut", hi: "संस्थान टेम्पलेट" }, colors: ["#5da5ff", "#d4af37"] },
-        restaurante: { title: { es: "Plantilla Restaurante", en: "Restaurant Template", de: "Restaurant-Vorlage", it: "Template Ristorante", fr: "Modèle Restaurant", hi: "रेस्तरां टेम्पलेट" }, colors: ["#e6a85c", "#f06f4f"] },
-        merchandising: { title: { es: "Plantilla Merchandising", en: "Merchandising Template", de: "Merchandising-Vorlage", it: "Template Merchandising", fr: "Modèle Produits dérivés", hi: "मर्चेंडाइज़ टेम्पलेट" }, colors: ["#d6ae54", "#f4dc9a"] },
-        landing: { title: { es: "Plantilla Landing Page", en: "Landing Page Template", de: "Landingpage-Vorlage", it: "Template Landing Page", fr: "Modèle Page d’atterrissage", hi: "लैंडिंग पेज टेम्पलेट" }, colors: ["#9b7bff", "#22d3ee"] },
-        gimnasio: { title: { es: "Plantilla Templo Coba", en: "Templo Coba Template", de: "Vorlage Templo Coba", it: "Template Templo Coba", fr: "Modèle Templo Coba", hi: "Templo Coba टेम्पलेट" }, colors: ["#ff704d", "#ffc857"] },
-        "fondos-animados": { title: { es: "Fondos Animados", en: "Animated Backgrounds", de: "Animierte Hintergründe", it: "Sfondi animati", fr: "Arrière-plans animés", hi: "एनिमेटेड बैकग्राउंड" }, colors: ["#21d6c2", "#8b5cf6"] },
-        cv: { title: { es: "Currículum de Marco Antonio", en: "Marco Antonio's Resume", de: "Lebenslauf von Marco Antonio", it: "CV di Marco Antonio", fr: "CV de Marco Antonio", hi: "Marco Antonio का रिज़्यूमे" }, colors: ["#36c98b", "#91e7bb"] }
+        instituto: { title: { es: "Plantilla Instituto", en: "Institute Template", de: "Institut-Vorlage", it: "Template Istituto", fr: "Modèle Institut" }, colors: ["#5da5ff", "#d4af37"] },
+        restaurante: { title: { es: "Plantilla Restaurante", en: "Restaurant Template", de: "Restaurant-Vorlage", it: "Template Ristorante", fr: "Modèle Restaurant" }, colors: ["#e6a85c", "#f06f4f"] },
+        merchandising: { title: { es: "Plantilla Merchandising", en: "Merchandising Template", de: "Merchandising-Vorlage", it: "Template Merchandising", fr: "Modèle Produits dérivés" }, colors: ["#d6ae54", "#f4dc9a"] },
+        landing: { title: { es: "Plantilla Landing Page", en: "Landing Page Template", de: "Landingpage-Vorlage", it: "Template Landing Page", fr: "Modèle Page d’atterrissage" }, colors: ["#9b7bff", "#22d3ee"] },
+        gimnasio: { title: { es: "Plantilla Templo Coba", en: "Templo Coba Template", de: "Vorlage Templo Coba", it: "Template Templo Coba", fr: "Modèle Templo Coba" }, colors: ["#ff704d", "#ffc857"] },
+        "fondos-animados": { title: { es: "Fondos Animados", en: "Animated Backgrounds", de: "Animierte Hintergründe", it: "Sfondi animati", fr: "Arrière-plans animés" }, colors: ["#21d6c2", "#8b5cf6"] },
+        concesionario: { title: { es: "Plantilla Concesionario", en: "Dealership Template", de: "Autohaus-Vorlage", it: "Modello Concessionario", fr: "Modèle Concessionnaire" }, colors: ["#df3b3b", "#f4a261"] },
+        "cursos-online": { title: { es: "Plantilla Cursos online", en: "Online Courses Template", de: "Online-Kursvorlage", it: "Modello Corsi online", fr: "Modèle de cours en ligne" }, colors: ["#3d82db", "#36c99b"] },
+        "eventos-conciertos": { title: { es: "Eventos y conciertos", en: "Events & Concerts", de: "Events & Konzerte", it: "Eventi e concerti", fr: "Événements et concerts" }, colors: ["#f04b91", "#8057ff"] },
+        "mini-juegos": { title: { es: "Arkas Arcade", en: "Arkas Arcade", de: "Arkas Arcade", it: "Arkas Arcade", fr: "Arkas Arcade" }, colors: ["#7565f4", "#22d3c5"] },
+        cv: { title: { es: "Currículum de Marco Antonio", en: "Marco Antonio's Resume", de: "Lebenslauf von Marco Antonio", it: "CV di Marco Antonio", fr: "CV de Marco Antonio" }, colors: ["#36c98b", "#91e7bb"] }
     };
     demoInfo.gimnasio.title = {
         es: "Plantilla Gimnasio",
         en: "Gym Template",
         de: "Fitnessstudio-Vorlage",
         it: "Template Palestra",
-        fr: "Modèle Salle de sport",
-        hi: "जिम टेम्पलेट"
+        fr: "Modèle Salle de sport"
     };
-    const demoKeys = Object.keys(demoInfo);
+    const demoKeys = [...window.arkasTemplateOrder, "cv"];
 
     function getDemoInfo(demo) {
         const index = demoKeys.indexOf(demo);
@@ -36,7 +39,7 @@
         const [accent, secondary] = info.colors;
         const captions = {
             es: "Nueva vista previa", en: "A new preview", de: "Eine neue Vorschau",
-            it: "Una nuova anteprima", fr: "Un nouvel aperçu", hi: "एक नया प्रीव्यू"
+            it: "Una nuova anteprima", fr: "Un nouvel aperçu"
         };
         curtain.style.setProperty("--transition-color", accent);
         curtain.style.setProperty("--transition-secondary", secondary);

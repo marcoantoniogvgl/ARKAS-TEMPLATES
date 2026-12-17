@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d16">
+  <title>Palabras cruzadas — Arkas Play</title>
+  <link rel="stylesheet" href="../extra-games.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../game-theme.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="game-heading">
+      <a href="../index.html#juegos">&larr; Arkas Arcade</a>
+      <p>ARKAS PLAY <span aria-hidden="true">&#10038;</span> ARCADE</p>
+      <h1>Palabras cruzadas</h1>
+      <p class="game-instructions">Descifra los grupos de letras y completa las palabras que se cruzan.</p>
+    </header>
+    <section class="game-panel word-cross-panel" aria-label="Tablero de palabras cruzadas">
+      <p class="game-status word-cross-status" id="wordCrossStatus" role="status" aria-live="polite">
+        Resuelve las pistas, completa las palabras y descubre la palabra vertical.
+      </p>
+      <div class="word-cross-board" id="wordCrossBoard" role="grid" aria-label="Cuadrícula de palabras cruzadas"></div>
+      <ol class="word-cross-clues" id="wordCrossClues" aria-label="Pistas horizontales"></ol>
+      <div class="game-actions word-cross-actions">
+        <label for="wordCrossLevel">Nivel
+          <select id="wordCrossLevel"></select>
+        </label>
+        <button id="wordCrossReset" type="button">Borrar tablero</button>
+        <button class="primary-button" id="wordCrossNext" type="button">Siguiente nivel</button>
+      </div>
+    </section>
+  </main>
+  <script src="game.js"></script>
+  <script src="../game-theme.js"></script>
+</body>
+</html>
