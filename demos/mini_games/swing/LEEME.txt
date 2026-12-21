@@ -1,0 +1,20 @@
+BABA BOTÍN
+==========
+
+Abre index.html con doble clic (funciona sin conexión ni servidor).
+
+index.html        la página: lienzo, menús y botones
+css/estilo.css    todos los estilos de la interfaz
+fuentes/          tipografías (Lilita One y Nunito)
+js/niveles.js     mundos y salas (los mapas en texto)
+js/sim.js         física y reglas del juego
+js/util.js        utilidades
+js/mundos.js      dibujo de cada mundo (piedra, cielos, luces)
+js/arte.js        la baba, gemas, enemigos y partículas
+js/idolo.js       las estatuillas, el saco y las zonas rojas
+js/coleccion.js  la vitrina de estatuillas y su animación
+js/audio.js       música y efectos de sonido
+js/juego.js       bucle del juego, cámara, menús y progreso
+js/fallo.js       aviso si algo falla al cargar
+
+Los scripts se cargan en ese orden (de arriba abajo en index.html).
